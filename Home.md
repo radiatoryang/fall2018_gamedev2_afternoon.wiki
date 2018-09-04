@@ -1,8 +1,8 @@
-<!--Class Slack: https://fall2018intermediate2.slack.com
+Class Slack: https://fall2018intermediate2.slack.com
  - we will use this to communicate instead of e-mail
 - click the "signup" link at the bottom of the page, use your @nyu.edu email address
 - use your preferred first name / last name
-- highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/-->
+- highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
  ### HOW TO MAKE YOUR DEVLOG PAGE
 - click the green "New Page" button in the upper-right
 - title your new wiki page with your name, e.g. "Devlog: Robert"
