@@ -5,7 +5,7 @@ Sup.
 > Which industry role(s) sound the best and/or worst to you?
 
 My initial picks for 'best industry roles' easily went to FX Artist (love me some particle systems), Gameplay Programmer (so satisfying when stuff actually works), AI Programmer (AI is so cool), Level Designer (obvs), UI Designer (UI is so important! Big fact right there, yet so many games have a lame UI), and Combat Designer (interesting combat scenarios: easily in the top 10 ways I enjoy games).
-As for the worst, easily Network Programmer. Oof. I've played many a game with shite netcode (looking at you Hidetaka Miyazaki), and it seems an absolute pain to work with. Dealing with so many moving parts, and the terminology! Stuff like client-side, server-side, packet routing, ugh, it just sounds boring.
+As for the worst, easily Network Programmer. Oof. I've played many a game with shite netcode (looking at you FromSoftware), and it seems an absolute pain to work with. Dealing with so many moving parts, and the terminology! Stuff like client-side, server-side, packet routing, ugh, it just sounds boring.
 
 
 > Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
