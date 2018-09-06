@@ -4,4 +4,4 @@ According to the article I think the best role within the industry is the Creati
 
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
-I like the role of Legal within this example. But I can imagine that within other contexts finding copyright or ip issues they'll need to be more pedantic than noticing a Starbucks logo on a door. The QA tester has the most fun role, I like the idea of attempting to break a game and messing around with the created systems. 
+I like the role of Legal within this example. But I can imagine within other contexts, finding copyright or ip issues, they'll need to be more pedantic than noticing a Starbucks logo on a door. The QA tester has the most fun role, I like the idea of attempting to break a game and messing around with the created systems. 
