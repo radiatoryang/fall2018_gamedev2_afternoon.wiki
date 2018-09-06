@@ -1,1 +1,5 @@
-//
+// The Door Problem:
+     The industry role that sounds the best for me might be in between concept artist and art director. I would like to do pretty drawings of a concept that is in need (in this case, doors) and would also like to direct the whole concept or visual aspect of a door. So I will say that these two roles sound the best for me in the industry.
+     The role that sounds the worst might be (thought I really do not like programming and really bad at it) Combat Designer. I choose it because it just sounds a lot of work to do and lot of logical things to consider about. For someone who has not take any math course after high school junior year, things that require extra brain calculation is really too hard for me.
+     For surprising role, I would say "Lighter". I thought there will not be a "lighting controller" in the game industry, but there is ! 
+     Another role that I found would be hard, or require extra concentration might be the QA testers, cause they will have to check every door in consideration of visuals, sounds, functions...etc. 
