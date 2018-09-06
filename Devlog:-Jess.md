@@ -1,7 +1,7 @@
-# Devlog_01
-# THE DOOR PROBLEM
+## # Devlog_01
+## # THE DOOR PROBLEM
 
-## Which industry role(s) sound the best and/or worst to you?
-ldkfjls
+Which industry role(s) sound the best and/or worst to you?
 
-## Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
+
+Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
