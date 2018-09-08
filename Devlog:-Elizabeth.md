@@ -6,4 +6,5 @@ Out of all the roles that England listed, I believe the best sounding roles that
 What I found surprising and confusing about England's interpretation of roles is how the distinct the Game Designer, Level Designer, Combat Designer, and Systems Designer are. She mentions in the first part of her essay that her role as a game designer is to decide:
 > Where do enemies come from? Do they run in from doors? Do those doors lock afterwards?
 > How does the player open a door? Do they just walk up to it and it slides open? Does it swing open? Does the player have to press a button to open it? 
+
 I'd imagine that these problems must be discussed and collaborative with the level, combat, and systems designer to the point where their roles indefinitely blend together. Who has the superiority in making decisions then and how does this process actually go down? 
