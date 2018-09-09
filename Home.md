@@ -40,3 +40,4 @@ paste links to your WebGL player on itch.io below here!
  - Ariana: https://alb886.itch.io/apartment-model
  - Andrew: https://sushismooth.itch.io/the-met
  - Rowan: https://rowanqueue.itch.io/room-model
+ - Mattias: https://0x90ml.itch.io/mattias-bedroom
