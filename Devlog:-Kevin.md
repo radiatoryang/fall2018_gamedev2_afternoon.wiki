@@ -1,4 +1,5 @@
 **A Door Problem Response**
+
 Which industry role(s) sound the best and/or worst to you?
 
 Out of the roles Liz England listed several seem like not only things that interest me personally, but things that I feel confident in my capability to do or at least one day learn to do. The roles that sound the best to me were
