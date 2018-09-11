@@ -44,3 +44,4 @@ paste links to your WebGL player on itch.io below here!
  - Elizabeth: https://fransu.itch.io/magnet-room //password: nyu
  - Nick : ^) https://nickchirico.itch.io/120wallst-staticunitymodel 
 - Kevin: https://kevingarcia.itch.io/nyu-broome-street-room-505
+- Teague: https://teague.itch.io/intermediate-dev-assignment-1
