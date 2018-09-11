@@ -41,3 +41,4 @@ paste links to your WebGL player on itch.io below here!
  - Andrew: https://sushismooth.itch.io/the-met
  - Rowan: https://rowanqueue.itch.io/room-model
  - Mattias: https://0x90ml.itch.io/mattias-bedroom
+ - Elizabeth: https://fransu.itch.io/magnet-room //password: nyu
