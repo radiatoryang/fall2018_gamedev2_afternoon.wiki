@@ -17,8 +17,11 @@ PR
 These roles are mostly different from one another however, I am actively interested in each one. Besides PR, all other roles have an influence in the creative direction the game goes in or how it will function which is something that is very important to me. I have lots of ideas about games and their designs and having my voice heard or being a part of it makes those roles very appealing. The roles that sound the worst to me were
 
 Animator
+
 Composer
+
 Sound Designer
+
 These three roles are the worst to me because I find animation very tedious and frustrating, and anything to do with sound or music I have no talent in and get flustered easily.
 
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
