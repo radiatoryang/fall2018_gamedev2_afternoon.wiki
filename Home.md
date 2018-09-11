@@ -51,3 +51,4 @@ paste links to your WebGL player on itch.io below here!
 - Oliver: https://trans-osaurus.itch.io/intermediategamedev-3dlocal
 - Jon: https://jonp.itch.io/wsq-dog-park
 - Alex: https://alexandralu.itch.io/my-dorm-room
+- Sisa: https://sisa-chiang.itch.io/ny-subway
