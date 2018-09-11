@@ -47,3 +47,4 @@ paste links to your WebGL player on itch.io below here!
 - Teague: https://teague.itch.io/intermediate-dev-assignment-1
 - Connor: https://connor-allen-kilpatrick.itch.io/intgamedev-room
 - McKenna: https://mckennaflanagan.itch.io/a-room-with-a-door
+- Emma: https://rainekind.itch.io/southern-cross-exercise
