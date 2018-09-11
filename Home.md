@@ -39,7 +39,7 @@ paste links to your WebGL player on itch.io below here!
  - Jess: https://jeyuzu.itch.io/3d-bedroom-model
  - Ariana: https://alb886.itch.io/apartment-model
  - Andrew: https://sushismooth.itch.io/the-met
- - Rowan: https://rowanqueue.itch.io/room-model
+ - Rowan: https://rowanqueue.itch.io/room-model -password: room
  - Mattias: https://0x90ml.itch.io/mattias-bedroom
  - Elizabeth: https://fransu.itch.io/magnet-room //password: nyu
  - Nick : ^) https://nickchirico.itch.io/120wallst-staticunitymodel 
