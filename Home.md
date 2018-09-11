@@ -48,3 +48,4 @@ paste links to your WebGL player on itch.io below here!
 - Connor: https://connor-allen-kilpatrick.itch.io/intgamedev-room
 - McKenna: https://mckennaflanagan.itch.io/a-room-with-a-door
 - Emma: https://rainekind.itch.io/southern-cross-exercise
+- Oliver: https://trans-osaurus.itch.io/intermediategamedev-3dlocal
