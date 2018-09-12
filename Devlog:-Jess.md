@@ -1,3 +1,20 @@
+## Devlog_02
+3D GRAPHICS: CRASH COURSE CS #27
+
+Why do we rely on triangles instead of quads (squares) in 3D graphics?
+* Polygons are used to create complex shapes and meshes, but meshes can get very dense and complicated. When they're too dense, they can actually slow down the frame rate of your computer. As such, triangles are used because they are a simpler shape than quads.  They have three points, which allows you to draw a plane through the triangle in a 3D space.
+
+What's the difference between Painter's Algorithm vs Z-Buffer?
+* The Painter's Algorithm is when you render things furthest away first, just like how a painter starts painting the background first before the middle and foreground.
+* Z-Buffering achieves the same output as Painter's Algorithm but through a different method. It keeps track of the closest difference to a polygon for every pixel in the scene. It maintains a Z-Buffer, which is the matrix of values for every pixel in the scene. First, it initializes every pixel to a value of infinity, then checks the distance of the polygon versus what's in it's z-buffer. If the polygon is in front, then it's coloured. Otherwise, it stays the same.
+
+Look at a physical surface near you. What is its surface normal in Vector3? Why?
+* The direction a polygon faces is called the surface normal; the direction is perpendicular to the polygon's surface. 
+* The surface normal of my mousepad would be directly up. It's a rectangular piece of metal lying flat on my desk; the direction it points would be on the Y-axis.
+
+***
+
+
 ## Devlog_01
 THE DOOR PROBLEM
 
