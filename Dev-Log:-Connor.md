@@ -4,18 +4,17 @@ Sup.
 
 > Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
-"Simplicity. Three points in space unambiguously define a plane. If three points are given in a 3D space, a plane can be drawn through them, meaning there is only one single answer."
-This is a loose quote from the video, but this could mean that within a 3D space, since 3 coordinates are necessary to define a position, a triangle makes the most sense, being a shape with three defining points as well, something that isn't 100% guaranteed for shapes with more or less than 3.
+"Simplicity. Three points in space unambiguously define a plane. If three points are given in a 3D space, a plane can be drawn through them, meaning there is only one single answer." This is a loose quote from the video, but this could mean that within a 3D space, since 3 coordinates are necessary to define a position, a triangle makes the most sense, being a shape with three defining points as well, something that isn't 100% guaranteed for shapes with more or less than 3.
 
 > What’s the difference between Painter’s Algorithm vs Z-Buffer?
 
-Painter's Algorithm: Render from the back to front.
-Z-Buffering: Draws from infinity to a lower value, and draws the lower value to the screen. But this technique can cause flickering when two objects have the same value.
+Painter's Algorithm: Render from the back to front. Z-Buffering: Draws from infinity to a lower value, and draws the lower value to the screen. But this technique can cause flickering when two objects have the same value.
 
 > Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
 
 > Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
-Back-face culling is a little bit of both to be honest. I mean, I get it, it makes sense to cull vertices that aren't view able by the player to save processing power.
+
+Back-face culling is a little bit of both to be honest. I mean, I get it, it makes sense to cull vertices that aren't view-able by the player to save processing power. But at the same time, it seems wasteful somehow. Like there's still work put into the culled part of the objects, and I dunno, AAA industry games can probably afford the sacrifice but to me it just seems off.
 
 # Dev Log 01: "The Door Problem"
 
@@ -23,7 +22,6 @@ Back-face culling is a little bit of both to be honest. I mean, I get it, it mak
 
 My initial picks for 'best industry roles' easily went to FX Artist (love me some particle systems), Gameplay Programmer (so satisfying when stuff actually works), AI Programmer (AI is so cool), Level Designer (obvs), UI Designer (UI is so important! Big fact right there, yet so many games have a lame UI), and Combat Designer (interesting combat scenarios: easily in the top 10 ways I enjoy games).
 As for the worst, easily Network Programmer. Oof. I've played many a game with shite netcode (looking at you FromSoftware), and it seems an absolute pain to work with. Dealing with so many moving parts, and the terminology! Stuff like client-side, server-side, packet routing, ugh, it just sounds boring.
-
 
 > Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
