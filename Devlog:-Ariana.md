@@ -6,3 +6,7 @@
 * As I'm still relatively new to code, having only learned C# a year ago, so Gameplay/AI/Engine Programmers are all the ones I'd consider hardest to do. Of course, coding is something I want to be good at, which takes time and practice, but there is no way I could achieve that at my current level. My focus has mainly been on design rather than development, though I would love to become the best that I can in both. 
 
 # Devlog: Week 2
+* We rely on triangles because they are able to create more complex shapes while maintaining simplicity.
+* Painter's Algorithm is when you take all the polygons in the scene from furthest to nearest and render them in that order. Z-Buffering keeps track of the closest distance to a polygon for every pixel in the scene. It records the lower of the 2 values and then moves on to the next polygon without any form of sorting. 
+* A table would be (0, 1f, 0) as the light shines directly above it without partially illuminating its sides. 
+* Back-Face Culling was a part that made me realize it made so much sense, as I have on numerous occassions glitched through the map, and now understand its because the developers cut the back of the polygons to save processing time.
