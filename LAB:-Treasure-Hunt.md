@@ -8,11 +8,12 @@ make a player object that we can control with WASD and/or Arrow Keys
 
 you choose the complexity:
 
-__OPTION A: if you don't need collision in your game,__ you can reuse the simple CubeMove.cs controller we made in class
+__OPTION A: if you don't need collision in your game,__ you can **reuse the simple CubeMove.cs controller we made in class**
 
-but you will probably want to write a TopDownCamera.cs script, and put it on your Main Camera so that it will follow your player object
+you can also write a TopDownCamera.cs script, and put it on your Main Camera so that it will follow your player object (like in Diablo)
 
-     // put this script on your Main Camera, and make sure your Main Camera is already pointed down
+     // put this script on your Main Camera
+     // and make sure your Main Camera is already pointed down
      declare a public variable of type Transform called "myPlayer"; // make sure to assign in Inspector
 
      UPDATE:
@@ -31,7 +32,6 @@ __OPTION B: if you need collision detection,__ you will have to use [CharacterCo
 
     UPDATE:
 	// TODO: make sure to multiply directions and values with speed values
-	// TODO: make sure to make each value FRAMERATE-INDEPENDENT by multiplying with Time.deltaTime
 
 	if player holds W, call cc.Move( transform.forward )
 	if player holds S, call cc.Move( this transform's negative forward direction )
