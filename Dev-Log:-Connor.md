@@ -11,6 +11,7 @@ Sup.
 Painter's Algorithm: Render from the back to front. Z-Buffering: Draws from infinity to a lower value, and draws the lower value to the screen. But this technique can cause flickering when two objects have the same value.
 
 > Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+I'm looking at the table under my laptop, it's a white table, the same kind that we use in Room 830. Since the table is perpendicular to the ground, it's surface normal would be (0, 90f, 0). Now I'm not 100% sure about this, but I'm betting it's the aforementioned since the arrow would be drawn straight up at a right angle.
 
 > Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
