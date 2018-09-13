@@ -1,5 +1,20 @@
 Sup.
 
+# Dev Log 02: "3D Graphics: Crash Course CS #27"
+
+> Why do we rely on triangles instead of quads (squares) in 3D graphics?
+"Simplicity. Three points in space unambiguously define a plane. If three points are given in a 3D space, a plane can be drawn through them, meaning there is only one single answer."
+This is a loose quote from the video, but this could mean that within a 3D space, since 3 coordinates are necessary to define a position, a triangle makes the most sense, being a shape with three defining points as well, something that isn't 100% guaranteed for shapes with more or less than 3.
+
+> What’s the difference between Painter’s Algorithm vs Z-Buffer?
+Painter's Algorithm: Render from the back to front.
+Z-Buffering: Draws from infinity to a lower value, and draws the lower value to the screen. But this technique can cause flickering when two objects have the same value.
+
+> Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+
+> Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+Back-face culling is a little bit of both to be honest. I mean, I get it, it makes sense to cull vertices that aren't view able by the player to save processing power.
+
 # Dev Log 01: "The Door Problem"
 
 > Which industry role(s) sound the best and/or worst to you?
