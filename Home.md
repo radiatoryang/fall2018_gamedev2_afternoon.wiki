@@ -72,6 +72,7 @@ paste links to your WebGL player on itch.io below here!
  - Ariana: https://alb886.itch.io/apartment-model
  - Andrew: https://sushismooth.itch.io/the-met
  - Rowan: https://rowanqueue.itch.io/room-model -password: room
+ - Inno: https://innoart.itch.io/my-bathroom-in-gramercy -password: room
  - Mattias: https://0x90ml.itch.io/mattias-bedroom
  - Elizabeth: https://fransu.itch.io/magnet-room //password: nyu
  - Nick : ^) https://nickchirico.itch.io/120wallst-staticunitymodel 
