@@ -33,7 +33,7 @@ __OPTION B: if you need collision detection,__ you will have to use [CharacterCo
 	// TODO: make sure to multiply directions and values with speed values
 	// TODO: make sure to make each value FRAMERATE-INDEPENDENT by multiplying with Time.deltaTime
 
-	if player holds W, call cc.Move( this transform's forward direction )
+	if player holds W, call cc.Move( transform.forward )
 	if player holds S, call cc.Move( this transform's negative forward direction )
 	if player holds A, rotate this transform to the left
 	if player holds D, rotate this transform to the right
@@ -58,6 +58,6 @@ if you need to review how to use Text UI in Unity, [here's a video tutorial](htt
 
 ## 5. art pass your prototype
 when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2 hours in Maya to model some assets
-     - Model a [“Basic Boat”](https://youtube.com/watch?v=4XknV_B9bno) in Maya (if you can make something better without a tutorial, then do that)
-     - Model at least 4 more objects in Maya: 3 landmarks and 1 treasure object (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
+- Model a [“Basic Boat”](https://youtube.com/watch?v=4XknV_B9bno) in Maya (if you can make something better without a tutorial, then do that)
+- Model at least 4 more objects in Maya: 3 landmarks and 1 treasure object (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
 - NOTE: when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholder renderer... e.g. if you had a capsule character controller, then just parent your new Maya model onto the player object, then turn off the capsule's mesh renderer... **do NOT remake the entire object from scratch!**
