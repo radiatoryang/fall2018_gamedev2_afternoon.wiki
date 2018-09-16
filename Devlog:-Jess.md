@@ -12,6 +12,9 @@ Look at a physical surface near you. What is its surface normal in Vector3? Why?
 * The direction a polygon faces is called the surface normal; the direction is perpendicular to the polygon's surface. 
 * The surface normal of my mousepad would be directly up. It's a rectangular piece of metal lying flat on my desk; the direction it points would be on the Y-axis.
 
+Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+* To me, anti-aliasing was the most intriguing part of the video, and the part that made the most sense. It's interesting to think how much people like to have smooth edges. Even text has anti-aliasing! You would think that simple lines or text would be more rigid, but they have also been smoothed out for the pleasure of our eyes. That's definitely something I will keep in mind when going forward in design and art.
+
 ***
 
 
