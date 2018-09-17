@@ -1,4 +1,4 @@
-"3D Graphics: Crash Course"
+## "3D Graphics: Crash Course"
 
 In 3D graphics, models and their surfaces are created using many planes. Triangles are used in 3D graphics since 3 points is the perfect number of points to define a single plane. 2 points only define a line, while 4 or more points may yield more than one plane.
 
@@ -8,7 +8,7 @@ The table that I am currently working on is flat and rectangular. If it were in 
 
 The one part of the video that really surprised me and made me think "this makes perfect sense" is when it explained why 3D surfaces are composed of triangles and not other shapes. I had expected a more complicated explanation, but after hearing the reasoning it almost seemed obvious.
 
-"The Door Problem"
+## "The Door Problem"
 
 After reading the mock quotes of the different possible roles at a big company, the role that seemed the best to me is the role of the concept artist. The concept artist's role is the most interesting to me as it appears to depend the least on the work of the other roles. Their work seems the most original as a result of being independent of others. The concept artist creates his own design for the door which the environment artist may ultimately use as a reference.
 
