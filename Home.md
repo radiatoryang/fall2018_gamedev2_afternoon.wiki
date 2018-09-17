@@ -39,6 +39,7 @@ write 100+ words total, answering the following:
 paste links to your WebGL player on itch.io below here!
 ***
 Rowan: https://rowanqueue.itch.io/sea-friend-search
+Ariana: https://alb886.itch.io/treasure-hunt
     
      
      
