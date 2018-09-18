@@ -44,6 +44,7 @@ paste links to your WebGL player on itch.io below here!
  - Jess: https://jeyuzu.itch.io/mouse-hunt
  - Elizabeth: https://fransu.itch.io/lil-lost-birb
  - Nick: https://nickchirico.itch.io/strandedinspace
+ - Sisa: https://sisa-chiang.itch.io/what-does-the-sea-seal-want
 
      
      
