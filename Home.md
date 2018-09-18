@@ -96,5 +96,5 @@ paste links to your WebGL player on itch.io below here!
 - Alex: https://alexandralu.itch.io/my-dorm-room
 - Sisa: https://sisa-chiang.itch.io/ny-subway
 - Christian https://haveacookie.itch.io/room2
--Emma: https://rainekind.itch.io/once-in-a-lifetime
+
 
