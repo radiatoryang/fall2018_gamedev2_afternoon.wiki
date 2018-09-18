@@ -49,7 +49,7 @@ paste links to your WebGL player on itch.io below here!
  - Andrew: https://sushismooth.itch.io/treasure-hunt
  - Mattias: https://0x90ml.itch.io/gears
  - Christian: https://haveacookie.itch.io/treasure-hunt-hw
-     
+ - McKenna: https://mckennaflanagan.itch.io/tooth-fairy-treasure-hunt     
      
 ***
 # WEEK 1 HOMEWORK, due Sept 11
