@@ -48,6 +48,7 @@ paste links to your WebGL player on itch.io below here!
  - Kevin: https://kevingarcia.itch.io/treasure-hunt
  - Andrew: https://sushismooth.itch.io/treasure-hunt
  - Mattias: https://0x90ml.itch.io/gears
+ - Christian: https://haveacookie.itch.io/treasure-hunt-hw
      
      
 ***
