@@ -7,7 +7,7 @@ I was surprised to find so many different "artist" roles. Obviously there are di
 
 # Week 2
 **3D Graphics**
-_ 1. Why do we rely on triangles instead of quads (squares) in 3D graphics?_
+\n1. Why do we rely on triangles instead of quads (squares) in 3D graphics?_
   - We use Triangles over other shapes for simplicity. Only three points are necessary to determine a plane in 3D space, and of course a triangle is made of only three points. Using shapes with more points would be unnecessary and would hence slow down the game/animation/3D rendering.
 
 _ 2. What’s the difference between Painter’s Algorithm vs Z-Buffer? _ 
