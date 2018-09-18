@@ -41,6 +41,7 @@ paste links to your WebGL player on itch.io below here!
  - Rowan: https://rowanqueue.itch.io/sea-rch
  - Ariana: https://alb886.itch.io/treasure-hunt
  - Inno: https://innoart.itch.io/looming
+ - Jess: https://jeyuzu.itch.io/mouse-hunt
 
      
      
