@@ -42,6 +42,7 @@ paste links to your WebGL player on itch.io below here!
  - Ariana: https://alb886.itch.io/treasure-hunt
  - Inno: https://innoart.itch.io/looming
  - Jess: https://jeyuzu.itch.io/mouse-hunt
+ - Elizabeth: https://fransu.itch.io/lost-birb
 
      
      
