@@ -1,4 +1,5 @@
 # Week 1
+
 **Homework 1 - The Door Problem:**
 The industry role that sounds the best to me is Combat Designer, as well as UX Engineer; which is funny since those are two very different jobs. Combat design would be the most fun for me to do, and it holds the most significant bearing towards the actual gameplay, as I see it. The work of a UX Designer, however, goes mostly unnoticed by the player, but nevertheless it is one of the most important roles since they are coming up with and testing the fundamental reasons why certain elements should be in the game. As to say they determine what aspects of the user's experience actually have purpose vs. what is just for show or additive flair, and that really resonates with me. 
 
