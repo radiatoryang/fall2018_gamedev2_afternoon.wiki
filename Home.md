@@ -52,6 +52,7 @@ paste links to your WebGL player on itch.io below here!
  - McKenna: https://mckennaflanagan.itch.io/tooth-fairy-treasure-hunt    
  - Alex: https://alexandralu.itch.io/hungry-penguin 
  - Teague: https://teague.itch.io/intermediate-dev-assignment-2
+ - Emma: https://rainekind.itch.io/once-in-a-lifetime
      
 ***
 # WEEK 1 HOMEWORK, due Sept 11
