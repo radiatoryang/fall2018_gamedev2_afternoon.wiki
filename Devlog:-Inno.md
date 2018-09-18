@@ -6,3 +6,20 @@ Out of all the industry roles to pick from I'm pretty conflicted, I'd hate to gi
 * Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
 There's probably not a single job in the game development industry that I'd call easy (except for the CEO), but for most of my life I though game "design" wasn't something that was important.  I never realized how much time and effort went into making sure that every mechanic properly worked with each other to create a cohesive experience.  I always thought that I could just circumvent actually trying to design games by copying from other people. But then I ended up convincing myself that my platformer game required a stamina bar from dark souls.  Good design is a must.
+
+### 3D Graphics
+* Why do we rely on triangles instead of quads (squares) in 3D graphics?
+
+Because drawing polygons with more and more vertices is taxing on computers we want our basic unit of polygon rendering to take up as little space as possible. A polygon made up of three points has the lowest amount of points to still be considered a polygon and is an ideal candidate to use for 3D objects.
+
+* What’s the difference between Painter’s Algorithm vs Z-Buffer?
+
+The painter’s algorithm arranges all the 3D objects in a scene from their distance from the screen and draws each object from the farthest to the closest. The Z buffering technique creates a matrix of values for the screen that checks the distance for each object, going through each objects and determining if it will draw the pixels from that object if it has a closer distance to the screen by checking with the matrix.
+
+* Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+
+I’m currently next to a sink underneath a bunch of lights. Because the object’s surface is directly facing a light source, in a 3D game it’s surface normal would be incredibly light because it reflects the light shining on it.
+
+* Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+I didn’t realize that Z buffering would actually save time but now that I think about it, using a matrix and not going through a series of objects to list them from farthest to closest actually does save time. Although I don’t really care about efficiency because it’s never been a problem for me but I’m still really impressed people figured out how to do that!
