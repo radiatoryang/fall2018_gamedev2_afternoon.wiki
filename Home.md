@@ -53,6 +53,7 @@ paste links to your WebGL player on itch.io below here!
  - Alex: https://alexandralu.itch.io/hungry-penguin 
  - Teague: https://teague.itch.io/intermediate-dev-assignment-2
  - Emma: https://rainekind.itch.io/once-in-a-lifetime
+ - Connor: https://connor-allen-kilpatrick.itch.io/treasure-hunt-pirate-adventure
      
 ***
 # WEEK 1 HOMEWORK, due Sept 11
