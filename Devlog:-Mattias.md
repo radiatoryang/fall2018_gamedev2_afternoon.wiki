@@ -6,3 +6,15 @@ I think that PR, Monetization Design, Project Manager, Producer, and Publisher s
 
 Out of all of the roles, the CEO sounds by far the easiest. Granted, I'm sure they have to make super "big" decisions for the company and have to make the share-holders "happy" all the time, their actual day-to-day labor seems minimal.
 Being a concept artist sounds really tough, as one must create multiple detailed iterations/versions of a door, knowing that only one of them (hopefully) will get chosen. The role of a system's designer also sounds pretty tough, as you constantly have to weigh things against everything else in the game. "What's the xp gain of a door opening in comparison to beating a boss, discovering a new area, making a friend, etc."
+
+### Intro to Computer Graphics ###
+
+Triangles are Used instead of Quad's (or other shapes) due to their simplicity. It is just enough points to be able to
+draw a plane through it. Additionally, it allows for more detailed shapes, due to having less vertices.
+
+Z-buffering is a more computer science-y way to handle depth in graphics. Painter's algorithm starts by sorting the polygons by furthest-to-nearest, whereas z-buffering stores distance values in each pixel, and only z-value pixels lower than the current set value are painted. Using this, you often get to skip painting certian pixels.
+
+The normal Vector of the top of my desk would be (0, 1, 0) ... I think,
+
+When she talked about anti-aliasing, it was definitely a big "AHA" moment for me. It's super clever and explains so much
+about 2d textures, fonts, etc.
