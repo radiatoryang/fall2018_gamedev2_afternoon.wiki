@@ -46,7 +46,7 @@ paste links to your WebGL player on itch.io below here!
  - Nick: https://nickchirico.itch.io/strandedinspace
  - Sisa: https://sisa-chiang.itch.io/what-does-the-sea-seal-want
  - Kevin: https://kevingarcia.itch.io/treasure-hunt
-     
+ - Andrew: https://sushismooth.itch.io/treasure-hunt
      
      
 ***
