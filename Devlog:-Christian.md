@@ -7,3 +7,22 @@ I personally find the Sound Designer, Audio Engineer, Composer, Gameplay Program
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
 The role of Core Engine Programmer or Tools Programmer sound very difficult. They do look interesting but sound like they require a large amount of long difficult conceptual work. I enjoy programming but making the engine sounds like it would be a long monotonous amount of work (I would still be open to trying either out but I'm not sure they would be my first choices). QA testing sounds hard and monotonous, and I probably wouldn't want to work in QA at all. 
+
+Week 2: 3D Graphics:
+
+Why do we rely on triangles instead of quads (squares) in 3D graphics?
+
+Rendering shapes with many vertices is very taxing. Triangles have fewer vertices than other primitive shapes and are less CPU/GPU expensive. 
+
+What’s the difference between Painter’s Algorithm vs Z-Buffer?
+
+The Painter's Algorithm renders far away objects first. Z Buffering uses a value matrix to determine what to render in what order. 
+
+Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+
+I'm at my glossy hardwood desk, which would be a shiny surface normal as it reflects some light.
+
+Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+WireFraming seems to be a very efficient method that does make a lot of sense when thinking about it. It's a powerful method to take a look at everything.
+
