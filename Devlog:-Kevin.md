@@ -1,3 +1,4 @@
+**Devlog 1:**
 **A Door Problem Response**
 
 Which industry role(s) sound the best and/or worst to you?
@@ -27,3 +28,23 @@ These three roles are the worst to me because I find animation very tedious and 
 Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 
 What was both surprising and boring was how Liz England expanded so thoroughly on the minute difference between roles like Gameplay Programmer and AI Programmer. It is really impressive to visually see the amount of roles that come together to make big projects or how many different hats an indie dev has to wear in order to make a successful game. The most surprising thing was that none of the roles seemed too easy however, there were large differences in difficulty between the roles. Although it is obvious the difficulty depends on an individual's talent and skills the PR team must have an easier and more fun time than a Network Programmer. Overall making a game is hard work, but seems rewarding.
+
+**Devlog 2**
+
+** Crash Course CS **
+
+_Why do we rely on triangles instead of quads (squares) in 3D graphics?_
+
+We rely on triangles instead of quads in 3D graphics because it is simpler to have three points in space unambiguously define a plane. Two points is not enough to define a plane, so in order to keep maximum efficiency/simplicity triangles are the best shapes to use in 3D graphics. Triangles/Polygons combine together to form what is called a mesh. The more polygons something is made out of the more realistic/smooth it looks, however it also makes it more graphically intensive. 
+
+_What’s the difference between Painter’s Algorithm vs Z-Buffer?_
+
+The painter's algorithm arranges all the polygons in a scene from farthest to nearest and render them in that order. Z-Buffering scans a scene for polygons with a range to infinity, but unlike the painter's algorithm it checks to see if the polygon will even be visible and if not, then it doesn't waste efficiency by rendering it in the first place.
+
+_Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?_
+
+A physical surface near me is a hard wood floor. Its surface normal in vector3 would be shiny and smooth because in real life the light source above is reflecting off it slightly, but not with an overwhelming amount of intensity because it is a darker surface. 
+
+_Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
+
+A part that was just genuinely cool to me was seeing how big of a difference the shading/lighting on the teapot mesh made. It makes things look so much more realistic, and I feel like at least for me lighting/shading is one of the hardest things to get right in making realistic looking game assets/games.
