@@ -12,13 +12,13 @@ I'd imagine that these problems must be discussed and collaborative with the lev
 # Devlog 2: Crash Course CS
 
 ### Why do we rely on triangles instead of quads (squares) in 3D graphics?
-The triangle is simpler to draw and more flexible in making other shapes. 
+The triangle is the simplest way to draw a plane and more flexible in making other shapes. 
 
 ### What’s the difference between Painter’s Algorithm vs Z-Buffer?
 The Painter's Algorithm renders from the background to the foreground. Z-buffer checks the value of the distance of a graphic/shape and determines what color is in front of another before coloring it. 
 
 ### Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
-My table would be perpendicular to the Y axis, so the surface normal would be (0, 1, 0)/ 
+My table would be facing the Y axis, so the surface normal would be (0, 1, 0)/ 
 
 ### Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?
 The concept of Anti-Aliasing was intriguing and useful for me outside of the concept of 3D graphics. Even when I make 2D art, games, and fonts, this is something that I can consider to make my game look smoother and nicer on a computer screen. In fact, its almost amazing how our eyes enjoy this simple act of smoothing/blurring an edge and perceive it as better graphics. 
