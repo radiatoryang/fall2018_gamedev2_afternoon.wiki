@@ -1,3 +1,19 @@
+## Devlog_03
+MESSEING AROUND IN 3D STUDIO R4
+
+Why do you think the user makes renders at 2:22 and 3:18? Why do you think we don't regularly make renders when working in Maya today?
+* So that they can actually see what the object would look like in game, instead of just the white lines that they see as they are modeling.
+* Because the models we make in Maya already look like how they will be seen in game (or at least very similar).
+
+Which functions/buttons from 3DS 4 are in Maya too?
+* Surface modeling buttons by face/object
+* Buttons to make objects (box, sphere, cone, vertex, etc.)
+* Modifying buttons to model/move objects (scale, move, rotate, etc.)
+
+What year is 3DS 4 from? Google/name two 3D games from that year.
+* 1994, Tekken, SimCity 2000
+
+
 ## Devlog_02
 3D GRAPHICS: CRASH COURSE CS #27
 
