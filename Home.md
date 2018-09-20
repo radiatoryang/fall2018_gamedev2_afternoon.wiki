@@ -55,7 +55,7 @@ paste links to your WebGL player on itch.io below here!
  - Emma: https://rainekind.itch.io/once-in-a-lifetime
  - Connor: https://connor-allen-kilpatrick.itch.io/treasure-hunt-pirate-adventure
  - Oliver: https://trans-osaurus.itch.io/treasurehunt-homework
-
+ - Jon: https://jonp.itch.io/treasure-game
      
 ***
 # WEEK 1 HOMEWORK, due Sept 11
