@@ -13,6 +13,9 @@ Which functions/buttons from 3DS 4 are in Maya too?
 What year is 3DS 4 from? Google/name two 3D games from that year.
 * 1994, Tekken, SimCity 2000
 
+Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+* definitely very thankful to be learning 3D now!
+
 
 ## Devlog_02
 3D GRAPHICS: CRASH COURSE CS #27
