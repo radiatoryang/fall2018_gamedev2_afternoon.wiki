@@ -15,3 +15,18 @@ Z-Buffer begins by checking through the list of polygons, and making comparisons
 
 
 -Anti-aliasing seems like such a simple concept, but it’s one I hadn’t really heard of before. I never really considered, but it makes sense that a simple alteration in color for a “feathering” look would remove the harsh pixelated feel of an object into something smoother without making the object blurred due to its small size anyway. 
+
+**Week Three**
+
+-From the look of it, rendering seems necessary in order to view the actual model how it will normally appear. In the workspace, the object always has the wireframe appearance. In Maya, this doesn't become so necessary because the model looks exactly the way it will appear simply by deselecting both tools and the object. 
+
+
+-1) At one point while working in Maya, I accidentally hit a key that split the workspace into four sections with each one highlighting a different perspective of the model at the same time. I smashed random buttons until it went back, because it gave me too much to look at, and I hated it. It also  resembled the kind of set up displayed in the video. 
+2) There is a vaguely similar panel for just selecting shapes and creating them in the workspace, though all of the options included are strictly for 2D shapes.
+3) To remove the ridges along the outside of the glass, they selected the entire object and used an auto-smoothing option that went through the entirety of the selected area. Honestly, I can’t really tell how successful it because the before/after to a lot of the things done here look the same to me. 
+
+
+-1994 (I think); Donkey Kong Country and Doom 2
+
+-This is painful to watch and I would never willingly subject myself to using this program. I zoned out multiple times while watching the video and I would like to not see it anymore. :)
+
