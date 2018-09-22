@@ -1,14 +1,14 @@
 // Messing Around in 3D Studio R4
-1. 
+**1. **
 The reason why the user is constantly rendering in 3D Studio R4 is because they want to check if the light/shadow they set are correct according to reality.In the surface of 3D Studio R4, everything is 2D until the user render. There is no such preview quality as in Maya where we can simply see what the object is going to be in light, shadow, wireframe...etc. This is the reason why we do not need to constantly render in Maya, cause the object we are creating and viewing is already in 3D. 
-2. 
+**2. **
  a) the line tool in 3D Studio R4 is a little bit similar to the EP curve tool that you make points to create the lines/curves you want.
  b) the display window is kind of similar to what we have in Maya today where you press SPACE to see top, front user and shape. (In maya is perspective, top-Y, front-Z, side-X). 
  c) The move tool is similar too, where in both programs you simply click on the move tool and move your object. the only and the biggest differences is that in 3D Studio R4 is moving in 2 dimensions whereas in Maya you can move in 3 dimensions.
 This is the same as scale and rotate, but one thing is that I notice in 3D Studio R4, you move/scale/rotate in different perspectives.
-3. 
+**3. **
 3D Studio R4 is from 1994. Daytona USA and Killer Instinct is developed in year 1994.
-4. 
+**4. **
 I am extremely thankful that I am learning 3D in 2018. I could not image how much more time that I have to spend to create one single object back then, sounds exhausted. 
 
 // The Door Problem:
