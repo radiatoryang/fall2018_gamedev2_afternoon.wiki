@@ -1,4 +1,5 @@
-## Week 1: The Door Problem
+# Week 1 
+##The Door Problem
 
 ### Which industry role(s) sound the best and/or worst to you?
 Level designer seems like one of the better jobs, at least how the article portrays it. Rather than having to meddle in too detailed specifics or too broad generalizations, they have to figure out how the actual tools and features of the game are implemented. However, this does place the responsibility of accurately representing the systems, assets, and many other features of a game on them. This makes it a rather daunting proposition, as you are designing the way in which the player will experience the game on a fundamental level. But then you have to consider that UI/UX is even more responsible for this, so if they don't pass the buck, a level designer won't be able to do too well.
@@ -7,7 +8,8 @@ Level designer seems like one of the better jobs, at least how the article portr
 
 I was surprised at the difference between a sound designer and an audio engineer. I had just sort of assumed that the implementation of sound in a game would go hand in hand with the creation of that sound, but looking at the jobs split up like this it makes it much more obvious that these are really two separate tasks. It would be interesting to be really good at audio engineering but not be able to create proper sounds in the first place. I guess that's the audio equivalent of not being able to draw but being amazing at composing a scene artistically.
 
-## Week 2: 3D Graphics: Crash Course CS #27
+# Week 2 
+##3D Graphics: Crash Course CS #27
 
 ### Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
