@@ -1,3 +1,13 @@
+## "3D Studio R4"
+
+I believe the user is making renders during the production process to check that his work is appearing properly. Maybe he is making sure the shape of his object or the lighting/shading is correct. For us, in Maya, we don't have to regularly do this as Maya provides a constant 3D preview of our work space.
+
+From looking at the functions that are available in 3D Studio R4, many of them seem similar to what is available in Maya. These functions are likely conventions of 3D modelling that have been established. Most simply, the ability to move, rotate, and scale objects are available in both programs. Also, like in Maya, you can create a spotlight in 3D Studio R4 to illuminate a particular area of your scene. Lastly, the user created a camera that determined the perspective of his render.
+
+3D Studio 4 was released in 1994, the same year that the original Warcraft game was released as well as Doom II.
+
+From watching this video, I am glad that I am modelling with Maya now rather than older software. Maya seems much more intuitive to use and less tedious. 
+
 ## "3D Graphics: Crash Course"
 
 In 3D graphics, models and their surfaces are created using many planes. Triangles are used in 3D graphics since 3 points is the perfect number of points to define a single plane. 2 points only define a line, while 4 or more points may yield more than one plane.
