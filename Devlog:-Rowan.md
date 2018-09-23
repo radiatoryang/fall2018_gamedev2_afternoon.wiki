@@ -1,4 +1,5 @@
 # Week 1 
+
 ##The Door Problem
 
 ### Which industry role(s) sound the best and/or worst to you?
@@ -9,6 +10,7 @@ Level designer seems like one of the better jobs, at least how the article portr
 I was surprised at the difference between a sound designer and an audio engineer. I had just sort of assumed that the implementation of sound in a game would go hand in hand with the creation of that sound, but looking at the jobs split up like this it makes it much more obvious that these are really two separate tasks. It would be interesting to be really good at audio engineering but not be able to create proper sounds in the first place. I guess that's the audio equivalent of not being able to draw but being amazing at composing a scene artistically.
 
 # Week 2 
+
 ##3D Graphics: Crash Course CS #27
 
 ### Why do we rely on triangles instead of quads (squares) in 3D graphics?
