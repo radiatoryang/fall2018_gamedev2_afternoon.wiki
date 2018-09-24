@@ -23,3 +23,20 @@ I’m currently next to a sink underneath a bunch of lights. Because the object�
 * Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
 I didn’t realize that Z buffering would actually save time but now that I think about it, using a matrix and not going through a series of objects to list them from farthest to closest actually does save time. Although I don’t really care about efficiency because it’s never been a problem for me but I’m still really impressed people figured out how to do that!
+
+### Messing Around in 3D Studio
+* Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+
+Because 3D studio was very limited and hardware wasn't powerful enough, the user could only see the object they were creating from a few angles.  In order to know how the final object would look like they would need to render the object to be sure how it would look in the scene.  Nowadays 3D programs like Maya can show objects being created with their tools from multiple different angles which means the user doesn't have to render the image to accurately see what it will look like.
+
+* Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+
+Creating primitives, rotate, move, scale, how the vertices are individually moved.
+
+* What year is 3DS 4 from? Google / name two 3D games from that year.
+
+It's from 1994, Donkey Kong Country and Doom 2 came out that same year.
+
+* Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+Why would anyone wish something so cruel on themselves? Heck yeah I'm thankful ;^;
