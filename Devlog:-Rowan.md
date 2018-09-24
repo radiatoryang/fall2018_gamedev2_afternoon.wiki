@@ -29,3 +29,24 @@ The surface normal of the wall is (0,0,1) because it is facing the horizontal, a
 
 I was most surprised at how simple scanline rendering was. While its output isn't the best quality without anti-aliasing (which again seemed like magic before this video), I just never tried to think about it so seeing that its as simple as just coloring in on the screen is just so weird to think about. It also inspires me to make some FPS with the least number of pixels as possible.
 
+# Week 3
+
+## Messing Around in 3D Studio R4
+
+
+### Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+
+The user has to make a render so they can have any idea what the 3D object looks like at any other angles. We don't need to make regular renders in Maya because we can easily rotate the view of the object, but back then when they didn't have the processing power they needed the object rendered to be static so they could view it.
+
+### Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+
+Both have rotate, move vertex, and my favorite button, bevel. There are actually more similarities than I thought there would be.
+
+### What year is 3DS 4 from? Google / name two 3D games from that year.
+
+This version is from 1994. Doom II, the first Elder Scrolls, and Marathon all came out that year.
+
+### Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+No, I am so very, very glad that I am as spoiled to have been making 3D now. Time travel is trash.
+
