@@ -53,7 +53,7 @@ A part that was just genuinely cool to me was seeing how big of a difference the
 
 _Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?_
 
-The user does this to see what the model looks like rendered because it takes so long to render. Now we do not render regularly be
+The user does this to see what the model looks like rendered because it takes so long to render. Now we do not render regularly because in programs like Maya and Unity we can readily see what it looks rendered already.
 
 _Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities. bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc_
 
