@@ -8,8 +8,10 @@ Sup.
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
 
 > What year is 3DS 4 from? Google / name two 3D games from that year.
+3D Studio R4 ran on Windows 95, so I'm guessing 1995 is when the program was in use. For two games, Elder Scrolls Arena and Tekken both used Studio R4.
 
 > Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+Oh god no, haha. If Maya is obtuse, Studio R4 looks frustrating in comparison, not to mention the lack of features. 
 
 # Dev Log 02: "3D Graphics: Crash Course CS #27"
 
