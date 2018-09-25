@@ -48,3 +48,12 @@ A physical surface near me is a hard wood floor. Its surface normal in vector3 w
 _Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"_
 
 A part that was just genuinely cool to me was seeing how big of a difference the shading/lighting on the teapot mesh made. It makes things look so much more realistic, and I feel like at least for me lighting/shading is one of the hardest things to get right in making realistic looking game assets/games.
+
+**Devlog 3**
+_Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?_
+
+_Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities. bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc_
+
+_What year is 3DS 4 from? Google / name two 3D games from that year._
+
+_Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
