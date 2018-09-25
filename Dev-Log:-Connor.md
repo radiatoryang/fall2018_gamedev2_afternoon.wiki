@@ -7,6 +7,8 @@ Sup.
 > Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
 
+What I immediately noticed was the 'Path' tool, and from there, the rest of the menu bears several similarities to Maya's own toolkit. Deform was the next overlapping tool, and of course, the move, rotate, and scale tools are basics in every 3D modelling program.
+
 > What year is 3DS 4 from? Google / name two 3D games from that year.
 
 3D Studio R4 ran on Windows 95, so I'm guessing 1995 is when the program was in use. For two games, Elder Scrolls Arena and Tekken both used Studio R4.
