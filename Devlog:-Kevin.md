@@ -57,7 +57,7 @@ The user does this to see what the model looks like rendered because it takes so
 
 _Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities. bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc_
 
-
+Creating primitives and models. Three similarities are the ability to move, rotate, and scale the object.
 
 _What year is 3DS 4 from? Google / name two 3D games from that year._
 
