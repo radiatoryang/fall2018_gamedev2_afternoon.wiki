@@ -47,6 +47,7 @@ add links to Rube Goldberg WebGL players below here
  - Jess: https://jeyuzu.itch.io/rube-goldberg-machine
  - Sisa: https://sisa-chiang.itch.io/rube-goldberg-machine
  - Oliver: https://trans-osaurus.itch.io/rube-goldberg // I have a bug w/ my camera script so my first camera/stage kept getting skipped 
+ - Christian: https://haveacookie.itch.io/goldberg-machine // Still some technical errors :(
  - McKenna: https://mckennaflanagan.itch.io/rube-goldberg
  - Teague: https://teague.itch.io/intermediate-dev-assignment-3
  - Emma: https://rainekind.itch.io/cat-landing
