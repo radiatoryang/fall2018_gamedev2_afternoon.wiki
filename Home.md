@@ -43,10 +43,10 @@ add links to Rube Goldberg WebGL players below here
  - Mattias: https://0x90ml.itch.io/cycle
  - Nick: https://nickchirico.itch.io/rube-goldberg
  - Elizabeth: https://fransu.itch.io/bathtime //password: nyu
- - Oliver: https://trans-osaurus.itch.io/rube-goldberg // I have a bug w/ my camera script so my first camera/stage kept getting skipped 
- - McKenna: https://mckennaflanagan.itch.io/rube-goldberg
  - Jess: https://jeyuzu.itch.io/rube-goldberg-machine
  - Sisa: https://sisa-chiang.itch.io/rube-goldberg-machine
+ - Oliver: https://trans-osaurus.itch.io/rube-goldberg // I have a bug w/ my camera script so my first camera/stage kept getting skipped 
+ - McKenna: https://mckennaflanagan.itch.io/rube-goldberg
 ***
    
 # WEEK 2 HOMEWORK, due Sept 18
