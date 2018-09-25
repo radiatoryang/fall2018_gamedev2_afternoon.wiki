@@ -26,3 +26,12 @@ Pick a part of the video where you thought either "wow that makes so much sense"
 
 WireFraming seems to be a very efficient method that does make a lot of sense when thinking about it. It's a powerful method to take a look at everything.
 
+Week 3, 3D Modelling:
+
+I think they're prerendering their object in the editor to see how it looks as 3DS isnt capable of creating a full object on the fly while you work.
+
+The Camera controllers are similar and there are similar object manipulation tools in their menus.
+
+3DS four is from 1994. Titles that came out that year include Elder Scrolls Arena and Donkey Kong Country.
+
+While it may have been interesting to learn 3d in 1994 Im happy I'm learning now as I have access to a substantially more powerful tool thats more user friendly.
