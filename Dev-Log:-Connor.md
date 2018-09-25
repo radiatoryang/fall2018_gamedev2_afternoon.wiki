@@ -4,6 +4,8 @@ Sup.
 
 > Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
 
+To light the object. The first render is to view the model fully rendered, the second is to view the how it's lit after adding a light source to the scene. 
+
 > Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
 
