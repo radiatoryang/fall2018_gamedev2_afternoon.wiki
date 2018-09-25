@@ -23,4 +23,10 @@ I was surprised to find so many different "artist" roles. Obviously there are di
 # Week 3
 **3D Studio R4**
 
-1. jahdka
+1. With this software, in order to even view the object with a 3D perspective, a render is necessary. It would have been necessary to render very often, whereas in Maya, the editor itself is able to process a 3D perspective view, so constant renders are not needed just to view your object. I'd imagine you'd only render in Maya to see how the object looks with textures, light, animations, etc. Maybe in a few years we'll have software that can do even all that without a necessary render. 
+
+2. 3DS4 and Maya have several similarities. For one, the view options (top, front, side, and perspective/user view), as well as many of the features like selecting vertices and moving, duplicating, jointing, or snapping them. It also has similar options for lighting, while of course Maya is much more in depth. I think the way in which modelers/animators think about a 3D space hasn't changed much from the time when 3DS4 was relevant to now, it is just the extreme software improvements allow that them to work much more quickly and efficiently.
+
+3. This version of 3DS came out in 1994, along with Doom II, Donkey Kong Country, and Tekken. Also a shoutout to the Home Improvement game starring Tim Allen for SNES. Not 3D, but a classic. Great year for games. 
+
+4. I think it would have been pretty cool to experience the dawn of 3D graphics, but I'm certainly grateful for the leaps in technology since then and I personally wouldn't have it any other way. Everything before this has led up to right now, so I don't wanna go back! You can't make me!  >:) 
