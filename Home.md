@@ -45,6 +45,7 @@ add links to Rube Goldberg WebGL players below here
  - Nick: https://nickchirico.itch.io/rube-goldberg
  - Sisa: https://sisa-chiang.itch.io/rube-goldberg-machine
  - Elizabeth: https://fransu.itch.io/bathtime //password: nyu
+ - Oliver: https://trans-osaurus.itch.io/rube-goldberg // I have a bug w/ my camera script so my first camera/stage kept getting skipped 
 
 ***
    
