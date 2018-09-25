@@ -64,3 +64,5 @@ _What year is 3DS 4 from? Google / name two 3D games from that year._
 1994, Doom 2 and Donkey Kong Country
 
 _Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
+
+I am so thankful for the advances in creative technology that enables us to make beautiful stories and interactive narratives.
