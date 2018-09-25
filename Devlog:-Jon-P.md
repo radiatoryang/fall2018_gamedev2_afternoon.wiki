@@ -18,6 +18,7 @@ The object manipulation tools in 3DS are pretty much the same in many ways to th
 **What year is 3DS 4 from? Google / name two 3D games from that year.**
 
 Released in 1996, 3DS was around during the release of games like Quake and Super Mario 64.
+(1994*, Games like Doom II, Super Metroid and Final Fantasy VI were released this year.)
 
 **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?**
 
