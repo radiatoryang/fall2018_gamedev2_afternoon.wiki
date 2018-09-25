@@ -40,6 +40,7 @@ add links to Rube Goldberg WebGL players below here
  - Jess: https://jeyuzu.itch.io/rube-goldberg-machine
  - Andrew: https://sushismooth.itch.io/rube-goldberg
  - Inno: https://innoart.itch.io/rudegoldberg
+ -Ariana: https://alb886.itch.io/rube-goldberg-thingy
 
 
 ***
