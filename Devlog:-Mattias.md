@@ -18,3 +18,13 @@ The normal Vector of the top of my desk would be (0, 1, 0) ... I think,
 
 When she talked about anti-aliasing, it was definitely a big "AHA" moment for me. It's super clever and explains so much
 about 2d textures, fonts, etc.
+
+### Old School 3D Software ###
+
+I think the user makes multiple renders because maybe there isn't the luxury of switching between un-rendered and rendered views so they are saving a copy of a render they know they're okay with before they keep moving forward.
+
+There are a bunch of similarities between 3ds and Maya. Notably, the usage of different camera angles like perspective, top, side, and front. Additionally, you have the option to place and move vertices. Like 3DS, Maya also has an auto-smooth function.
+
+This version came out in 1994, along with Doom 2 and Bungie's Marathon, one of the first FPS for mac.
+
+I think it would have been cool to have kind of grown up with the early progression of 3d computer graphics, but the power of maya (and a lot of other things) make me quite happy to be alive and doing 3D modeling in 2018.
