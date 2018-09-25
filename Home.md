@@ -44,7 +44,7 @@ add links to Rube Goldberg WebGL players below here
  - Jess: https://jeyuzu.itch.io/rube-goldberg-machine
  - Nick: https://nickchirico.itch.io/rube-goldberg
  - Sisa: https://sisa-chiang.itch.io/rube-goldberg-machine
- - Elizabeth: https://fransu.itch.io/bathtime
+ - Elizabeth: https://fransu.itch.io/bathtime //password: nyu
 
 ***
    
