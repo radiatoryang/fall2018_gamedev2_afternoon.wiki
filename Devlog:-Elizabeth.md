@@ -29,7 +29,6 @@ The concept of Anti-Aliasing was intriguing and useful for me outside of the con
 They had to check if the 3D object works and looks right. They can't always imagine what the white lines look like.
 
 ### Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
-bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
 The UX is pretty similar as Maya also has the top, front, left down views. Rotation and camera movement looks the same. There are also buttons to make certain primitives
 
 ### What year is 3DS 4 from? Google / name two 3D games from that year.
