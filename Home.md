@@ -43,6 +43,7 @@ add links to Rube Goldberg WebGL players below here
  - Mattias: https://0x90ml.itch.io/cycle
  - Jess: https://jeyuzu.itch.io/rube-goldberg-machine
 -  Nick: https://nickchirico.itch.io/rube-goldberg
+ - Sisa: https://sisa-chiang.itch.io/rube-goldberg-machine
 
 ***
    
