@@ -22,3 +22,18 @@ My table would be facing the Y axis, so the surface normal would be (0, 1, 0)/
 
 ### Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?
 The concept of Anti-Aliasing was intriguing and useful for me outside of the concept of 3D graphics. Even when I make 2D art, games, and fonts, this is something that I can consider to make my game look smoother and nicer on a computer screen. In fact, its almost amazing how our eyes enjoy this simple act of smoothing/blurring an edge and perceive it as better graphics. 
+
+# Devlog 3: Messing around in 3D Studio R4
+
+### Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+They had to check if the 3D object works and looks right. They can't always imagine what the white lines look like.
+
+### Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
+The UX is pretty similar as Maya also has the top, front, left down views. Rotation and camera movement looks the same. There are also buttons to make certain primitives
+
+### What year is 3DS 4 from? Google / name two 3D games from that year.
+1994: Doom 2, Elder Scrolls Arena
+
+### Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+If i was alive back then I'd probably stick to 2D games
