@@ -38,7 +38,7 @@ add links to Rube Goldberg WebGL players below here
 ***
  - Rowan: [Late](https://rowanqueue.itch.io/late)
  - Andrew: https://sushismooth.itch.io/rube-goldberg
- - Inno: https://innoart.itch.io/rudegoldberg
+ - Inno: A [rude](https://innoart.itch.io/rudegoldberg) goldberg machine
  - Ariana: https://alb886.itch.io/rube-goldberg-thingy
  - Mattias: https://0x90ml.itch.io/cycle
  - Jess: https://jeyuzu.itch.io/rube-goldberg-machine
