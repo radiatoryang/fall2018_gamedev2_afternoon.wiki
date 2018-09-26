@@ -6,7 +6,7 @@ According to the article I think the best role within the industry is the Creati
   B. Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
 I like the role of Legal within this example. But I can imagine within other contexts, finding copyright or ip issues, they'll need to be more pedantic than noticing a Starbucks logo on a door. The QA tester has the most fun role, I like the idea of attempting to break a game and messing around with the created systems.
 
-**2. **
+**2.**
 
 **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 
@@ -24,8 +24,7 @@ _**Pick a part of the video where you thought either "wow that makes so much sen
 
 I thought using Z-buffering to only render/draw/color the side of objects currently in perspective makes a lot of sense and is incredibly efficient.
 
-
-**3. **
+**3.**
 
 **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
 
