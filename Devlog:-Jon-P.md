@@ -7,6 +7,7 @@ According to the article I think the best role within the industry is the Creati
 I like the role of Legal within this example. But I can imagine within other contexts, finding copyright or ip issues, they'll need to be more pedantic than noticing a Starbucks logo on a door. The QA tester has the most fun role, I like the idea of attempting to break a game and messing around with the created systems.
 
 _**2. **_
+
 **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 
 Due to their minimal amount of vertices and combinations that create a variety of various other shapes. It also has the minimal amount of vertices needed to create a plane.
