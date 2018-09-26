@@ -52,6 +52,7 @@ add links to Rube Goldberg WebGL players below here
  - Teague: https://teague.itch.io/intermediate-dev-assignment-3
  - Emma: https://rainekind.itch.io/cat-landing
  - Connor: https://connor-allen-kilpatrick.itch.io/rube-goldberg-night-of-fire
+ - Jon: https://jonp.itch.io/bouncing-around
 ***
    
 # WEEK 2 HOMEWORK, due Sept 18
