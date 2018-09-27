@@ -66,3 +66,21 @@ _What year is 3DS 4 from? Google / name two 3D games from that year._
 _Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?_
 
 I am so thankful for the advances in creative technology that enables us to make beautiful stories and interactive narratives.
+
+**Devlog 4:**
+
+_which of Michael Brough's steps seem most important to you? why?_
+
+Step 5: "Play with it lots". This may seem obvious, but in order to find what is fun in the game, what you need to change, and what you really need to drop, you should constantly be playtesting.
+
+_so... what is your midterm game concept? (2-3 sentences maximum)_
+
+My midterm project game is about the struggle I had driving a manual transmission car across northern France and it constantly dying and getting me in trouble.
+
+_what will happen in it? how big will your game world be? can you build all that?_
+
+In the game the player has to press a series of buttons to get the car started and drive while its on, but if the player accelerates too fast or slows down too much the car dies again. The player has to get from point A to point B. The world will not be too big or complicated, just a road and some landscape. I hope so.
+
+_what will be hard to make? foresee any difficulties? what do you need to learn to do?_
+
+The hardest part of the game to make will be coding the car to die if the player accelerates too fast or slows down too much. I need to learn how to setup a series of inputs to enable a GameObject.
