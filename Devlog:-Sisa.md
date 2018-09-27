@@ -1,4 +1,9 @@
-// Messing Around in 3D Studio R4
+**// How to do a Game Jam by Michael Brough**
+
+1. 
+
+**// Messing Around in 3D Studio R4**
+
 **1. **
 The reason why the user is constantly rendering in 3D Studio R4 is because they want to check if the light/shadow they set are correct according to reality.In the surface of 3D Studio R4, everything is 2D until the user render. There is no such preview quality as in Maya where we can simply see what the object is going to be in light, shadow, wireframe...etc. This is the reason why we do not need to constantly render in Maya, cause the object we are creating and viewing is already in 3D. 
 **2. **
@@ -11,7 +16,9 @@ This is the same as scale and rotate, but one thing is that I notice in 3D Studi
 **4. **
 I am extremely thankful that I am learning 3D in 2018. I could not image how much more time that I have to spend to create one single object back then, sounds exhausted. 
 
-// The Door Problem:
+
+**// The Door Problem:**
+
      The industry role that sounds the best for me might be in between concept artist and art director. I would like to do pretty drawings of a concept that is in need (in this case, doors) and would also like to direct the whole concept or visual aspect of a door. So I will say that these two roles sound the best for me in the industry.
      The role that sounds the worst might be (thought I really do not like programming and really bad at it) Combat Designer. I choose it because it just sounds a lot of work to do and lot of logical things to consider about. For someone who has not take any math course after high school junior year, things that require extra brain calculation is really too hard for me.
      For surprising role, I would say "Lighter". I thought there will not be a "lighting controller" in the game industry, but there is ! 
