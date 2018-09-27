@@ -42,3 +42,20 @@ Released in 1996, 3DS was around during the release of games like Quake and Supe
 **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?**
 
 No, I’m glad I’m around in 2018 where our programs are much more streamlined and user friendly. 
+4.
+**A.which of Michael Brough's steps seem most important to you? Why?**
+
+	I think believing that its a real game in order to conceptualize and put some form of abstract physicality to it is helpful in understanding some of the core underlying interactions. But this could become a slippery slope if we stay too close to our original conception.
+
+** B. so... what is your midterm game concept? (2-3 sentences maximum)**
+
+You get a camera and exit into a bland non descript world. Players move towards certain indicated locations and pull out the camera to reveal another world/image in front of them. 
+
+**C. What will happen in it? how big will your game world be? can you build all that?**
+
+The player is able to navigate themselves in a virtual space and use the viewfinder to see the reality of the environment they are in. It will only involve a few locations and I think I can build them. 
+
+**D. what will be hard to make? foresee any difficulties? what do you need to learn to do?**
+
+I think it’ll be a little bit harder than I think. I should tackle the main focus of the game first, dichotomy between player perspective and their framed perspective through the camera. If I am able to achieve this then I think the rest will be fall into place around the limitations of the main action. 
+
