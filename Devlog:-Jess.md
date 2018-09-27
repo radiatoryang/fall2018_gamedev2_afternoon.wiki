@@ -1,13 +1,18 @@
 ## Devlog_04
 HOW TO DO A GAME JAM
 
-Which steps are the most important, and which are you going to ignore?
+which of Michael Brough's steps seem most important to you? why?
 * I think the steps that are most important are conceptualizing the idea of your game, actually making it into a game, and definitely playtesting it a lot (also get others to playtest it and give feedback) so that it can feel as real and good as possible.
-* Hopefully I'll be able to ignore step 9 (throwing away the game and starting over). The goal is to make a coherent enough game that I will never get to that point! :)
 
-Keeping steps 1-3 in mind, what's your midterm project idea and work plan?
-* I used to have a cat back when I lived in Malaysia and Singapore that we had to give up for adoption when I graduated high school. He was a foster cat, whose parents were initially stray cats, and so he really liked to spend time outside (and occasionally fight with random stray cats to assert his dominance or something). One time, he left and didn't come back for a few months. My mum and I were so worried, and almost gave up on hope of finding him or having him back. So for my autobiographical game, the player will be searching for my cat: putting out food/water bowls, leaving the door open, searching around the apartment complex for clues, etc. I hope to make it a sentimental and emotional game, that has a happy ending (finding the cat again!).
-* I'm going to start by making a list/plan of what I need, and what additions would be nice if I have extra time, to make the game. And since this is more of a narrative game, it's really important for me to map out the layout of the game, and determine where the player can go and what they can do (finalize storyline). Then, as step 3 stays, I'll start with the most basic player controls (moving, looking, maybe small interactions with food bowls, etc.) and making some models in Maya, and then the rest of the game! :)
+so... what is your midterm game concept? (2-3 sentences maximum)
+* I used to have a cat back in Singapore that loved to go outdoors, and would often disappear for various amounts of time. One time, we didn't see him for a few months and got really concerned, so the game is the player looking for the cat and interacting with the environment to do so (putting up posters, leaving out food, searching around, etc).
+
+what will happen in it? how big will your game world be? can you build all that?
+* It'll mostly be a narrative game, where the player just walks around and has simple interactions with the environment. I think I'm going to focus mostly on creating the environment and atmosphere to accurately reflect the stressful emotional state I was in when searching for my lost cat! 
+* I'm going to try to make my old apartment, plus maybe some limited areas in the parking garage and apartment complex field/pool area. Hopefully it's do-able? The most important would be the entrance to my apartment and some areas outside, so the player can move between the two. If I have time, I'll try to model it all but I know what I can cut if necessary.
+
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
+* I don't think the mechanics and overall structure of the game will be too difficult -- it might just be slightly time consuming to model large areas. But I think the most challenging part will be creating my narrative accurately to reflect the atmosphere, mood and emotion of the time. It was a pretty personal time for me so I hope I can get that idea across seriously.
 
 
 ## Devlog_03
