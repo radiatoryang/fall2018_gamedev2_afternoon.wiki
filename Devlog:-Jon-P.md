@@ -48,7 +48,7 @@ No, I’m glad I’m around in 2018 where our programs are much more streamlined
 
 I think believing that its a real game in order to conceptualize and put some form of abstract physicality to it is helpful in understanding some of the core underlying interactions. But this could become a slippery slope if we stay too close to our original conception.
 
-** B. so... what is your midterm game concept? (2-3 sentences maximum)**
+**B. so... what is your midterm game concept?**
 
 You get a camera and exit into a bland non descript world. Players move towards certain indicated locations and pull out the camera to reveal another world/image in front of them. 
 
