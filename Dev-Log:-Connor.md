@@ -1,5 +1,21 @@
 Sup.
 
+> Which of Michael Brough's steps seem most important to you? Why?
+
+In a practical sense, the third step Brough describes seems the most important. And unlike the rest of steps (which are mostly satirical), the third step is often one of the first steps that a game developer takes when creating a game from scratch.
+
+> So... what is your midterm game concept? (2-3 sentences maximum)
+
+My game concept is a recreation of a riptide I experienced when I was a little kid. I don't really remember what happened, just fuzzy bits, and I want to reflect that feel through the aesthetics of the game, like maybe have some sort of shader overlay? I'm still not sure how I'll go about it.
+
+> What will happen in it? how big will your game world be? can you build all that?
+
+The player controls younger me at the beach. You can walk around, but not very far. If the player approaches the water, I want it to start rising, eventually covering everything. And from there, I'm not sure. Maybe a mini-game of some kind?  BUT I DEFINITELY want the player to be able to look at a sandcastle and appreciate it. That's the most important.
+
+> What will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+Heck yeah this is gonna be hard as hell. For starters, making a model of a human being is nuts already, but making it move? With bones? Wild. But I'm excited to try! There's also the models for the lifeguard station I remember, and background models for people and umbrellas. I definitely think modelling is the hardest part about this assignment. Definitely.
+
 # Dev Log 03: "Messing Around in 3D Studio R4"
 
 > Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
