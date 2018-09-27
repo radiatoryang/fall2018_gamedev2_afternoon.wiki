@@ -1,3 +1,15 @@
+## Devlog_04
+HOW TO DO A GAME JAM
+
+Which steps are the most important, and which are you going to ignore?
+* I think the steps that are most important are conceptualizing the idea of your game, actually making it into a game, and definitely playtesting it a lot (also get others to playtest it and give feedback) so that it can feel as real and good as possible.
+* Hopefully I'll be able to ignore step 9 (throwing away the game and starting over). The goal is to make a coherent enough game that I will never get to that point! :)
+
+Keeping steps 1-3 in mind, what's your midterm project idea and work plan?
+* I used to have a cat back when I lived in Asia that we had to give up for adoption when I graduated high school. He was a foster cat, whose parents were initially stray cats, and so he really liked to spend time outside (and occasionally fight with random stray cats to assert his dominance or something). One time, he left and didn't come back for a few months. My mum and I were so worried, and almost gave up on hope of finding him or having him back. So for my autobiographical game, the player will be searching for my cat: putting out food/water bowls, leaving the door open, searching around the apartment complex for clues, etc. I hope to make it a sentimental and emotional game, that has a happy ending (finding the cat again!).
+* I'm going to start by making a list/plan of what I need, and what additions would be nice if I have extra time, to make the game. And since this is more of a narrative game, it's really important for me to map out the layout of the game, and determine where the player can go and what they can do (finalize storyline). Then, as step 3 stays, I'll start with the most basic player controls (moving, looking, maybe small interactions with food bowls, etc.) and making some models in Maya, and then the rest of the game! :)
+
+
 ## Devlog_03
 MESSEING AROUND IN 3D STUDIO R4
 
