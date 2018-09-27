@@ -43,9 +43,10 @@ Released in 1996, 3DS was around during the release of games like Quake and Supe
 
 No, I’m glad I’m around in 2018 where our programs are much more streamlined and user friendly. 
 4.
+
 **A.which of Michael Brough's steps seem most important to you? Why?**
 
-	I think believing that its a real game in order to conceptualize and put some form of abstract physicality to it is helpful in understanding some of the core underlying interactions. But this could become a slippery slope if we stay too close to our original conception.
+I think believing that its a real game in order to conceptualize and put some form of abstract physicality to it is helpful in understanding some of the core underlying interactions. But this could become a slippery slope if we stay too close to our original conception.
 
 ** B. so... what is your midterm game concept? (2-3 sentences maximum)**
 
