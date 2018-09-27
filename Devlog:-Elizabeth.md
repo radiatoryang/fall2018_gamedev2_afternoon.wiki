@@ -36,3 +36,18 @@ The UX is pretty similar as Maya also has the top, front, left down views. Rotat
 
 ### Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
 If i was alive back then I'd probably stick to 2D games
+
+# Devlog 4: How to do a GameJam
+
+### which of Michael Brough's steps seem most important to you? why?
+I think concept is most important to me, because a good and exciting concept will result to me having more passion to work on it. Getting stuck with a concept that doesn't really excite me does not motivate me to work. 
+
+### so... what is your midterm game concept? (2-3 sentences maximum)
+
+
+### what will happen in it? how big will your game world be? can you build all that?
+
+
+### what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+
