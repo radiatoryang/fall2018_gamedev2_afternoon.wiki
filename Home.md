@@ -51,7 +51,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm)
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018)
 - Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm)
-     
+- Rowan: [GitHub Repo](https://github.com/rowanqueue/drunktext)
 
 
      
