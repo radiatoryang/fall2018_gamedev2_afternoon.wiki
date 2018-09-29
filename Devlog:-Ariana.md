@@ -17,6 +17,6 @@
 * 3DS 4 is from 1994. Two games from the year are The Elder Scrolls: Arena and Tekken
 * I'm thankful I'm learning 3D in 2018, the 90s seem like a wild time. 
 
-# Devlog: Week 3
+# Devlog: Week 4
 * Step 5: Playing with it. A lot. If you don't play the game, or get others to play it, you will never know if it actually works out or not, or if its enjoyable, etc. Playing the game is the only way to get answers. 
 * My midterm concept is going to be based on memories of me losing my mom in stores and trying to find her again. It will essentially be a maze, however I want to implement a system to collect items on your way back, and if I'm feeling adventurous, a time limit. I don't plan on making the world too big, just enough to make an adept maze with items hidden throughout. I plan on keeping things simple so that I can spend more time figuring out the code and making sure I complete the requirements on time. The hardest thing for me I assume will be the coding, particularly for the time limit as that is new to me. I will need to research that and ask around for help if it comes up. 
