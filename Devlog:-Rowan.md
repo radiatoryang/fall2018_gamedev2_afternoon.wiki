@@ -50,3 +50,21 @@ This version is from 1994. Doom II, the first Elder Scrolls, and Marathon all ca
 
 No, I am so very, very glad that I am as spoiled to have been making 3D now. Time travel is trash.
 
+# Week 4
+
+## First week of Midterm and gamejam reading
+
+### Which of Michael Brough's steps seem most important to you? why?
+
+I'd say the most important step is to always keep playing your game so that you don't find yourself up late working on a system that doesn't only not fit with the rest of the game, but drags the rest down with it. 
+### so... what is your midterm game concept? (2-3 sentences maximum)
+
+My midterm game is Drunk Text Your Mom Simulator 2017, a game where you have to awkwardly move thumbs about to input buttons on an in-game phone with your (actually my) mom. You are walking down the street at the same time, drunkenly avoiding tripping over fire hydrants and running into cars at crosswalks.
+
+### what will happen in it? how big will your game world be? can you build all that?
+
+Since it's a scripted series of texts that the player gets and can write, the length of the game isn't too worrying. With some prefabs and quick perlin proc gen I can throw together a street that will last far longer than the short conversation the player will be having.
+
+### what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+The biggest issue is probably going to be modelling it all, but I need the Maya practice. Also making sure that all info in the game is telegraphed to the player in the best way possible, so they're not super confused about what is going on.
