@@ -1,6 +1,12 @@
 **// How to do a Game Jam by Michael Brough**
 
-1. 
+1. I think "start with the smallest things" will be the most important part for me. Logically, that works better for me, make it clear of what should I do and know how to organize the next step for me. So like in this article he wrote if it is a game that requires player movement, so start with the player movement. These basic stuffs will work will when thinking about the next step. When all the smallest things are finished, then a basic game can be more visualized. 
+
+2. My midterm concept will be buying milkshake for your exhausted friends (real story) on the opposite side of the hill within a time limit. With some obstacles appear that might block the player to get it in time.
+
+3. Things will happen like an NPC is appearing, blocking the player's way. The world will not be too big, will just be like a little one way hill with several stores. I think it will not take forever to build everything so I will be able to build it. 
+
+4. For modeling, it will not be too hard to build but I think it really takes time to finish all. For coding, I do not think it will be difficult coding, just need basic player movement (first person perspective), a collect or select function and  the npc blocking movements. Difficulties might be the time settings and other calculation in the coding part. I might have to learn those difficulties.
 
 **// Messing Around in 3D Studio R4**
 
