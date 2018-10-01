@@ -30,3 +30,17 @@ Z-Buffer begins by checking through the list of polygons, and making comparisons
 
 -This is painful to watch and I would never willingly subject myself to using this program. I zoned out multiple times while watching the video and I would like to not see it anymore. :)
 
+
+**Week Four**
+-Which of Michael Brough's steps seem most important to you? Why?
+Step 7 - Where Brough suggests tying everything together by condensing and combining different aspects, the designer has to be willing to pull away from their  initial idea and move in a different direction. In this, design challenges must be seen as providing a different scope/focus rather than being viewed strictly as limitations (which is both considerably more frustrating and disheartening). 
+
+-So... what is your midterm game concept?
+My game is going to be based off of packing for college and will essentially be a 3D search and find throughout my bedroom. It’ll be of “last minute” items and will include a timer.
+
+-What will happen in it? How big will your game world be? Can you build all that?
+Since it’ll likely just be one main room, it “shouldn’t” be too difficult to build, but much of the time will likely be spent in detailing objects in the room. Since making the game difficult isn’t something I’m really concerned with for this project, I’ll add in extra objects and details as I have the time for it, but I won’t be driving myself up the wall trying to model hundreds and hundreds of Random Things for the sake of having an over the top intense search and find. 
+
+-What will be hard to make? Foresee any difficulties? What do you need to learn to do?
+The bulk of the project’s work will likely be in modeling, which I find enjoyable, but happen to be rather slow at. I do want to include a list of things to find so that the player has a more specific task to complete within the time limit, and working with text tends to be a bit of a challenge for me. 
+
