@@ -43,11 +43,12 @@ If i was alive back then I'd probably stick to 2D games
 I think concept is most important to me, because a good and exciting concept will result to me having more passion to work on it. Getting stuck with a concept that doesn't really excite me does not motivate me to work. 
 
 ### so... what is your midterm game concept? (2-3 sentences maximum)
-
+I think I'm going to recreate the horrific memory of high school me, experiencing a power outage the night before a big IB project was due. The player needs to find enough candles in my bedroom for me to be able to work on the project.
 
 ### what will happen in it? how big will your game world be? can you build all that?
-
+It will only be my bedroom, which is quite a medium-sized room. The player needs to dig underneath pillows, look in drawers, and go through shelves in order to find the small candles and lighter. 
 
 ### what will be hard to make? foresee any difficulties? what do you need to learn to do?
+I think the hardest part would to be making the cluster of furniture and making them have physics that work. I need to also learn how to make the player grab things and throw them.
 
 
