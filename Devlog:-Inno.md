@@ -40,3 +40,20 @@ It's from 1994, Donkey Kong Country and Doom 2 came out that same year.
 * Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
 
 Why would anyone wish something so cruel on themselves? Heck yeah I'm thankful ;^;
+
+### Game Jam Reading
+*which of Michael Brough's steps seem most important to you? why?
+
+I like trying to conceptualize a game first and then creating the game from a schematic for something that technically doesn't exist.  I think it helps with the process because it allows for you to not focus on minute design issues and instead asks how the mechanics could come together.
+
+*so... what is your midterm game concept? (2-3 sentences maximum)
+
+A game about sailing and funerals. You sail across Santa Barbra's coast and spread the ashes of a deceased family member while reflecting on it.
+
+*what will happen in it? how big will your game world be? can you build all that?
+
+You can talk to a few family members, but it really is about feeling lonely and lost.  The game seems big because of the ocean but it really is small in scope.  After finishing the ocean, I just need to make a boat and the dialogue systems.
+
+*what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+Because it's meant for my grandma I want it to be as hard as a walking sim, so not really hard at all.  It's more about choosing the right dialogue to talk to the family members.
