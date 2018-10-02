@@ -51,7 +51,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Rowan: [GitHub Repo](https://github.com/rowanqueue/drunktext), [Drunk Text Your Mom Simulator 2017](https://rowanqueue.itch.io/drunk-text-your-mom-simulator-2017)
 - Elizabeth : [GitHub Repo](https://github.com/fransku/Gamedev_Midterm); [Prototype](https://fransu.itch.io/blackout) //password: nyu
 - Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm); [Prototype](https://jeyuzu.itch.io/midterm-prototype) - password: cat
-- Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)
+- Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)[Week01 Prototype](https://teague.itch.io/midtermmilestone)
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); [Week01 Prototype](https://mckennaflanagan.itch.io/adventure-landing-trial-run)
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
