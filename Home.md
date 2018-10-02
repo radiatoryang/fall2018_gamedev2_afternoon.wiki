@@ -58,6 +58,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
 - Inno: [Github Repo](https://github.com/williamchendev/Transit) [Prototype](https://innoart.itch.io/prototype)
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm)
+- Sisa: [Github Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project)
 
      
 
