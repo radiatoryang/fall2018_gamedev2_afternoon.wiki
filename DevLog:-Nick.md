@@ -31,7 +31,7 @@ I was surprised to find so many different "artist" roles. Obviously there are di
 
 4. I think it would have been pretty cool to experience the dawn of 3D graphics, but I'm certainly grateful for the leaps in technology since then and I personally wouldn't have it any other way. Everything before this has led up to right now, so I don't wanna go back! You can't make me!  >:) 
 
-# Week 3
+# Week 4
 **Midterm part 1, Oct 2**
 
 **Which of Michael Brough's steps seem most important to you? why?**
