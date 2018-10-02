@@ -51,7 +51,6 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Rowan: [GitHub Repo](https://github.com/rowanqueue/drunktext), [Drunk Text Your Mom Simulator 2017](https://rowanqueue.itch.io/drunk-text-your-mom-simulator-2017)
 - Elizabeth : [GitHub Repo](https://github.com/fransku/Gamedev_Midterm); [Prototype](https://fransu.itch.io/blackout) //password: nyu
 - Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm); [Prototype](https://jeyuzu.itch.io/midterm-prototype) - password: cat
-- Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm); [Prototype](https://alb886.itch.io/midterm-prototype)
 - Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); [Week01 Prototype](https://mckennaflanagan.itch.io/adventure-landing-trial-run)
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
@@ -59,6 +58,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Inno: [Github Repo](https://github.com/williamchendev/Transit) [Prototype](https://innoart.itch.io/prototype) password:1234
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm)
 - Sisa: [Github Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project) [Prototype](https://sisa-chiang.itch.io/midterm-prototype)
+- Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm); [Prototype](https://alb886.itch.io/midterm-prototype)
 - Emma: [Github Repo](https://github.com/rainekind/gamedev-dndice) || [Awful Broken Prototype](https://rainekind.itch.io/game-dev-prototype)
 - Nick: [Github Repo](https://github.com/NickChirico/midterm_cook)
 - Jon [[Repo]](https://github.com/JonBPoulter/Midtern-Project_IntGameDev) [[Prototype]](https://jonp.itch.io/midterm-week1)
