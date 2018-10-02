@@ -35,7 +35,7 @@ I was surprised to find so many different "artist" roles. Obviously there are di
 **Midterm part 1, Oct 2**
 
 **Which of Michael Brough's steps seem most important to you? why?**
-I think treating the game your making as a real game, even beyond the potential scope of what you are actually able to accomplish at the moment is important for fully realizing what you want/are able to do with the game and how you might implement all these things that make the game seem real and awesome to you. Of course, you must retain some level of reality and not scope a project to the moon and back, but fundamentally realizing the game as if it were real is important.  
+I think treating the game you're making as a real game, even beyond the potential scope of what you are actually able to accomplish at the moment is important for fully realizing what you want/are able to do with the game and how you might implement all these things that make the game seem real and awesome to you. Of course, you must retain some level of reality and not scope a project to the moon and back, but fundamentally realizing the game as if it were real is important.  
 
 **So... what is your midterm game concept?** (2-3 sentences maximum)
 I want to make a game where you cook things. This is not drawing on any singular particular experience of mine, but I cook often and I enjoy it so it will be fun to make a video game referencing this. 
