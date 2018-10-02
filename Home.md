@@ -60,7 +60,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm)
 - Sisa: [Github Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project)
 - Emma: [Github Repo](https://github.com/rainekind/gamedev-dndice)
-- Nick: [Github Repo] (https://github.com/NickChirico/midterm_cook)
+- Nick: [Github Repo](https://github.com/NickChirico/midterm_cook)
 
      
 
