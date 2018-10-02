@@ -1,3 +1,13 @@
+## "How to do a game jam"
+
+I think the most important step is getting the feel of the controls right. I think the gameplay is the most important part of a game and the controls are the core of that system. It is important for a player to feel that the controls are natural and that the controller they are using is an extension of themselves. Without this seamless bridge, players will not be able to fully immerse themselves in a game. Additionally, if a game were to have great visuals but poor gameplay, you would constantly be enticing people but then letting them down. If the gameplay was poor, I'd rather no one be interested in my game.
+
+My game is simply playing catch. The player controls their avatar while there is an AI character who you are playing with. The challenge in the game is to accurately throw the ball so the AI catches it along his set path and to catch the balls that he throws before they hit the ground.
+
+The game will take place in an open area with certain obstacles. I plan for there to be levels or linearly increasing difficulty through adding more obstacles or requiring long distance throws/catches.
+
+The hardest part to make will likely be perfecting the throw. The throw will be done with a click, hold, and release. I will need to find an ideal ratio between hold duration and power/angle. Additionally, I would like to create indicators that can predict the arch of the throw when it is charging. I will need to learn how to calculate the predicted landing location as well as generating a visual indicator automatically.
+
 ## "3D Studio R4"
 
 I believe the user is making renders during the production process to check that his work is appearing properly. Maybe he is making sure the shape of his object or the lighting/shading is correct. For us, in Maya, we don't have to regularly do this as Maya provides a constant 3D preview of our work space.
