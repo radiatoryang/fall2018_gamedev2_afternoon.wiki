@@ -50,7 +50,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018)
 - Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm)
-- Rowan: [GitHub Repo](https://github.com/rowanqueue/drunktext)
+- Rowan: [GitHub Repo](https://github.com/rowanqueue/drunktext), [Drunk Text Your Mom Simulator 2017](https://rowanqueue.itch.io/drunk-text-your-mom-simulator-2017)
 - Elizabeth : [GitHub Repo](https://github.com/fransku/Gamedev_Midterm)
 - Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm); [Prototype](https://jeyuzu.itch.io/midterm-prototype) - password: cat
 
