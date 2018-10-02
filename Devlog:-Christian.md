@@ -35,3 +35,13 @@ The Camera controllers are similar and there are similar object manipulation too
 3DS four is from 1994. Titles that came out that year include Elder Scrolls Arena and Donkey Kong Country.
 
 While it may have been interesting to learn 3d in 1994 Im happy I'm learning now as I have access to a substantially more powerful tool thats more user friendly.
+
+Week 4:
+Sticking to a plan and being ready to scrap part of it to complete something in a reasonable amount of time. Its important to maintain a proper scope.
+
+My midterm concept is a game where you must sneak downstairs in my house and grab food without waking anyone up or being seen by my beligerent grandfather.
+
+You will need to go downstairs quietly, grab food/drink and go back upstairs. The gameworld will be relatively small, with two floors of a small house. I think I can build a reasonable version on it.
+
+It will be somewhat hard to make. I forsee some difficulties implementing some things. I will need to learn to pick items up and put them down
+
