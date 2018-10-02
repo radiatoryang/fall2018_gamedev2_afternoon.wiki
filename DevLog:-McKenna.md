@@ -18,3 +18,13 @@ Week Three
 
 In the 3D Studio 4 programming video, the user likely renders the piece in order to get a clear view of what the 3D object will look like and what they’re building towards, while also making sure none of the inner wiring is glitching in any way. Of course we no longer do this as we work on models already in a rendered form. Similar to today’s Maya interface, 3D Studio R4 has basic 3D primitive shapes to choose from to utilize, the vertexes can be moved or new ones places, and more simple things such as rotating or mirroring the work is available in the menu system.
 	3D Studio 4 was released in 1994, the same year as notable 3D games such as Elder Scrolls: Arena, System Shock, and Doom II. While 3D is challenging even now, I’m certainly thankful that programmers and graphic designers no longer have to suffer through DOS-like programs where loading a flat image is half the battle.
+
+
+***
+
+Week Four
+
+In Michael Brough’s “how to do a game jam”, the step most important to me is #6, where he mentions that you’ll have to scrap your original idea because the scope of it was too great or the idea felt too dumb to continue with. I like this because it’s a common feeling among any project you work on, where there are moments of self doubt or you get to the halfway point and decide it’s best to just scrap it and start over. 
+	In my Midterm game, players will relive a memory of when I got separated from my dad at a waterpark. They will have to weave their way through a crowd of people in order to make it to their dad to win. Players must push NPCs aside to get through them while also having a height and size disadvantage. Focusing on the simple main goal of the game will hopefully keep me from overbuilding.
+	While I enjoy 3D modeling and playing with Unity physics, my greatest weakness is coding so most of my difficulties will be in making proper triggers, maybe having respawning NPCs, writing a start and win game scenario, and generally just getting unity to work.
+
