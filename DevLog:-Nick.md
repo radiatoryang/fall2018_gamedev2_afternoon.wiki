@@ -30,3 +30,13 @@ I was surprised to find so many different "artist" roles. Obviously there are di
 3. This version of 3DS came out in 1994, along with Doom II, Donkey Kong Country, and Tekken. Also a shoutout to the Home Improvement game starring Tim Allen for SNES. Not 3D, but a classic. Great year for games. 
 
 4. I think it would have been pretty cool to experience the dawn of 3D graphics, but I'm certainly grateful for the leaps in technology since then and I personally wouldn't have it any other way. Everything before this has led up to right now, so I don't wanna go back! You can't make me!  >:) 
+
+# Week 3
+**Midterm part 1, Oct 2**
+
+**Which of Michael Brough's steps seem most important to you? why?**
+
+
+so... what is your midterm game concept? (2-3 sentences maximum)
+what will happen in it? how big will your game world be? can you build all that?
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
