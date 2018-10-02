@@ -35,8 +35,13 @@ I was surprised to find so many different "artist" roles. Obviously there are di
 **Midterm part 1, Oct 2**
 
 **Which of Michael Brough's steps seem most important to you? why?**
+I think treating the game your making as a real game, even beyond the potential scope of what you are actually able to accomplish at the moment is important for fully realizing what you want/are able to do with the game and how you might implement all these things that make the game seem real and awesome to you. Of course, you must retain some level of reality and not scope a project to the moon and back, but fundamentally realizing the game as if it were real is important.  
 
+**So... what is your midterm game concept?** (2-3 sentences maximum)
+I want to make a game where you cook things. This is not drawing on any singular particular experience of mine, but I cook often and I enjoy it so it will be fun to make a video game referencing this. 
 
-so... what is your midterm game concept? (2-3 sentences maximum)
-what will happen in it? how big will your game world be? can you build all that?
-what will be hard to make? foresee any difficulties? what do you need to learn to do?
+**What will happen in it? how big will your game world be? can you build all that?**
+You will move around assembling ingredients, then prepare each ingredient probably just by smacking it against a table or something (i want to avoid the minigame/cooking mama format) and then mix all the ingredients together to make the food. Shockingly simply, but that's the same as cooking. 
+
+**What will be hard to make? foresee any difficulties? what do you need to learn to do?**
+I imagine it will be hard to model a lot of the assets. Beyond that, as far as the game is concerned, it may be difficult to discern when the player is "preparing" an ingredient since I don't want it to be automatic, but also not a separate mini game. It's going to take some time to strike a middle ground that I'm happy with. I initially thought that a lot of it would take place in Unity UI, so i'll have to become slightly more comfortable with that. 
