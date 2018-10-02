@@ -59,6 +59,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Inno: [Github Repo](https://github.com/williamchendev/Transit) [Prototype](https://innoart.itch.io/prototype)
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm)
 - Sisa: [Github Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project)
+- Emma: [Github Repo](https://github.com/rainekind/gamedev-dndice)
 
      
 
