@@ -65,7 +65,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 -Christian: [Repo](https://github.com/HaveACookie/MidtermGameDevInt)
 - Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018)
 - Oliver: [Repo] (https://github.com/trans-osaurus/gamedev_midterm) || Prototype:
-- Connor: [GitHub Repo] (https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm)
+- Connor: [GitHub Repo](https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm);
 
      
 
