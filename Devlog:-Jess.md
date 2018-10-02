@@ -13,6 +13,7 @@ what will happen in it? how big will your game world be? can you build all that?
 
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 * I don't think the mechanics and overall structure of the game will be too difficult -- it might just be slightly time consuming to model large areas. But I think the most challenging part will be creating my narrative accurately to reflect the atmosphere, mood and emotion of the time. It was a pretty personal time for me so I hope I can get that idea across seriously.
+* want to figure out how to make an elevator, and also code something to show that time has passed.
 
 
 ## Devlog_03
