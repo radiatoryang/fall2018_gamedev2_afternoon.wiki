@@ -48,3 +48,12 @@ Since it’ll likely just be one main room, it “shouldn’t” be too difficul
 
 The bulk of the project’s work will likely be in modeling, which I find enjoyable, but happen to be rather slow at. I do want to include a list of things to find so that the player has a more specific task to complete within the time limit, and working with text tends to be a bit of a challenge for me. 
 
+**Week Five**
+
+I liked the bit about not knowing what you’re doing. I think it starts to go down a similar vein as the previous devlog, but playtesting and getting feedback is a great way to spark a bit of inspiration and then provide the designer with certain bit of room to work with. It narrows in on a kind of scope that is so much more useful than either sitting around miserably slamming your head against a wall trying to figure out what to do or throwing every idea you have all into the game at once.
+
+Last week, I got started on using raycasting to check for an object to determine if the player was close enough to pick it up. That much is working, and the player has to center the object in the center of the screen and click to pick it up. 
+Since the raycasting is working, the next step it to actually pick up the item(s) by parenting them to an object on the camera. After that is being able to comfortably drop the items into the suitcase and gain points (which is a stage I haven’t put much thought into yet). But, that’s the next step. 
+
+
+I feel like I’m on the right track so far, and the mechanic feels almost ready (in a general sense, I’ll handle more of the fine-tuning after I start getting some of the models in). After I have the suitcase/scoring system worked out, I’ll be able to work on the checklist, which I’m confident I can have ready by Thursday since we have some extra time. I do feel like I have the scope worked out well enough, and I’m not stressed about the bulk of the work...yet.
