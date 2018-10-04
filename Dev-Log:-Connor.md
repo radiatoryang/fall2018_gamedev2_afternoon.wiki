@@ -16,6 +16,8 @@ Sup.
 
 # Dev Log 04: "How to do a Game Jam"
 
+> Which of Michael Brough's steps seem most important to you? Why?
+
 In a practical sense, the third step Brough describes seems the most important. And unlike the rest of steps (which are mostly satirical), the third step is often one of the first steps that a game developer takes when creating a game from scratch.
 
 > So... what is your midterm game concept? (2-3 sentences maximum)
