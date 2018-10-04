@@ -2,16 +2,22 @@
 10 THINGS I LEARNED IN ONE YEAR OF KEEPING A DEVLOG
 
 Which of those 10 things resonates with you? why?
-*
+* "Keeping a devlog forces me to schedule my time better." I think that keeping a devlog is a great way to keep you accountable and motivated to continue working on your project, especially when you're feeling especially discouraged or uninspired. I've recently started an art instagram, and just wanting to post consistently has encouraged me to draw daily, when I may not have otherwise. 
+
+* "My progress is more apparent to myself." It's nice to be able to look back and reflect on your progress and change in thinking over time. Sometimes we don't realise how far we've come until we really analyze our past selves. Keeping a devlog with updates seems like a good way to keep track of if you're keeping up with your goals or not.
 
 What did you do last week?
-*
+* I did the most essential coding and prototyping. I made a single floor plan in which the player moves around, and can interact with some basic objects (placing down the food bowl and putting up posters on each pole). And I coded all the UI stuff, which I will continue to build on as more of the story is developed and created. Also I made the cat come back once all the posters are up.
 
 What are you going to do next? Do you have any concerns?
-*
+* I want to make the level much bigger and allow for exploration as the player puts up posters. I'd like to add some internal dialogue to show the character's thought process, and maybe make the player think that if they search hard enough while putting up posters, they'll be able to find the cat. Also, I want to start working in Maya to make some of the essential models too.
+
+* Main concern: I want to make a compass (like some other students did for the treasure hunt homework) that allows the player to always know which way is home. The fog is very thick (reflecting on getting lost / trying to find lost cat) and so the bigger I make the game, obviously the harder it will be for the player to return. So adding a compass (maybe one that pops up when you hold down a key so it's not always screaming at you) would be helpful for players who get lost. 
+
+* Another concern: I'd like to figure out some way to have my game fade to black, and then fade back in, just to show that time has passed between placing all the posters and my cat coming back home. Not sure if this is accomplished through code or .. something else? No idea, honestly.
 
 How do you feel about your progress so far?
-*
+* Pretty good! My game isn't mechanically very technical or complicated, it's more narrative and aesthetic-based, so I think that the scope is definitely manageable for 3 week project. Coding definitely stresses me out and I would love to just spend all my time modeling in Maya instead, but I think the goals and ideas I have left to code can definitely be done (with help). :)
 
 ## Devlog_04
 HOW TO DO A GAME JAM
