@@ -12,7 +12,7 @@ Class Slack: https://fall2018intermediate2.slack.com
  ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 - [tutorial slides (NYU login required)](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/)
  ### HOW TO USE GIT / GITHUB
-- [TELL ME HOW TO GIT tutorial](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git)
+- [TELL ME HOW TO GIT tutorial](https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/TUTORIAL:-Tell-Me-How-To-Git)
 ***
 HOMEWORK GOES BELOW HERE
 ***
