@@ -1,6 +1,20 @@
 Sup.
 
+# Dev Log #04: "10 Things I Learned In One Year Of Keeping a Devlog"
+
+> Which of those 10 things resonates with you? Why?
+
+> Write a 100-150 word devlog entry about your midterm project.
+
+> What did you do last week?
+
+> What are you going to do next? do you have any concerns?
+
+> How do you feel about your progress so far?
+
 > Which of Michael Brough's steps seem most important to you? Why?
+
+# Dev Log 04: "How to do a Game Jam"
 
 In a practical sense, the third step Brough describes seems the most important. And unlike the rest of steps (which are mostly satirical), the third step is often one of the first steps that a game developer takes when creating a game from scratch.
 
