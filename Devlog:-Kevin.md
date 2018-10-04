@@ -84,3 +84,17 @@ In the game the player has to press a series of buttons to get the car started a
 _what will be hard to make? foresee any difficulties? what do you need to learn to do?_
 
 The hardest part of the game to make will be coding the car to die if the player accelerates too fast or slows down too much. I need to learn how to setup a series of inputs to enable a GameObject.
+
+**Devlog 5**
+
+_what did you do last week?_
+
+Last week I focused on getting the mechanics to work, and the hardest part was coding the progress bar for clicking to start the car.
+
+_what are you going to do next? do you have any concerns?_
+
+My next step is to start working on the art side. I am concerned at my lack of skill in 3D modeling, but it will be fun to see what I can do.
+
+_how do you feel about your progress so far?_
+
+I am proud that I got the main mechanics and movement done already as it was the biggest development hurdle for me personally. 
