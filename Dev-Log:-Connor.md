@@ -1,6 +1,6 @@
 Sup.
 
-# Dev Log #04: "10 Things I Learned In One Year Of Keeping a Devlog"
+# Dev Log 05: "10 Things I Learned In One Year Of Keeping a Devlog"
 
 > Which of those 10 things resonates with you? Why?
 
