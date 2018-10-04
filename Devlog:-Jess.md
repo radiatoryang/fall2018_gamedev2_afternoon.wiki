@@ -1,3 +1,18 @@
+## Devlog_05
+10 THINGS I LEARNED IN ONE YEAR OF KEEPING A DEVLOG
+
+Which of those 10 things resonates with you? why?
+*
+
+What did you do last week?
+*
+
+What are you going to do next? Do you have any concerns?
+*
+
+How do you feel about your progress so far?
+*
+
 ## Devlog_04
 HOW TO DO A GAME JAM
 
@@ -13,7 +28,7 @@ what will happen in it? how big will your game world be? can you build all that?
 
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 * I don't think the mechanics and overall structure of the game will be too difficult -- it might just be slightly time consuming to model large areas. But I think the most challenging part will be creating my narrative accurately to reflect the atmosphere, mood and emotion of the time. It was a pretty personal time for me so I hope I can get that idea across seriously.
-* want to figure out how to make an elevator, and also code something to show that time has passed.
+* I'd like to figure out some way to show that time has passed. Maybe some sort of fade out? Don't know how to code/do this.
 
 
 ## Devlog_03
