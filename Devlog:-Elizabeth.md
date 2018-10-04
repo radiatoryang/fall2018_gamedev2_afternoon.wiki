@@ -51,4 +51,14 @@ It will only be my bedroom, which is quite a medium-sized room. The player needs
 ### what will be hard to make? foresee any difficulties? what do you need to learn to do?
 I think the hardest part would to be making the cluster of furniture and making them have physics that work. I need to also learn how to make the player grab things and throw them.
 
+# Devlog 5: "10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman
 
+### which of those 10 things resonates with you? why?
+Pittman writes about the difficulty of estimating tasks and advises against it when solo developing. This is extremely true for me when I try to finish a project by a deadline, and fail to implement everything I wanted to do. Or, I'd work on one thing, and then have no time for another. 
+
+### write a 100-150 word devlog entry about your midterm project
+Last week, I worked on the general movement and the layout of the room. I also made the throw/grab mechanic, but I think I will redo it because I used unity physics rather than the raycasting which we learned this week. Raycasting would be a lot more precise and fitting for my project so I would need to do that as soon as possible. I feel like my progress is sufficient given the small scope of my project. However, I'm planning to implement more things in the future.
+
+what did you do last week?
+what are you going to do next? do you have any concerns?
+how do you feel about your progress so far?
