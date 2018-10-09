@@ -1,3 +1,7 @@
+## "10 Things I Learned in One Year of Keeping a Devlog
+
+Two points in the devlog which go hand-in-hand and particularly resonated with me are: "My progress is more apparent to myself" and "This game is still exciting to me." For myself, when I am working on a large project of any kind, I often find myself comparing my current progress to the final goal. This can often be demoralizing from seeing how far that goal might be. By keeping a regular blog, you have an archive of all the progress you had made thus far. You can more easily visualize and remember how much work you've really put in. This ties into the last point in the article which explains how during development, many tasks may seem mundane, but as the developer any progress can be exciting. In your devlog, you can show off the importance of every change or addition you make. It is important to frequently motivate yourself to stay productive.
+
 ## "How to do a game jam"
 
 I think the most important step is getting the feel of the controls right. I think the gameplay is the most important part of a game and the controls are the core of that system. It is important for a player to feel that the controls are natural and that the controller they are using is an extension of themselves. Without this seamless bridge, players will not be able to fully immerse themselves in a game. Additionally, if a game were to have great visuals but poor gameplay, you would constantly be enticing people but then letting them down. If the gameplay was poor, I'd rather no one be interested in my game.
