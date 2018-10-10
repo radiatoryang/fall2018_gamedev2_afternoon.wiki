@@ -3,6 +3,7 @@ Sup.
 # Dev Log 05: "10 Things I Learned In One Year Of Keeping a Devlog"
 
 > Which of those 10 things resonates with you? Why?
+"This game is still exciting to me." That definitely resonated with me the most. It's really important to stay motivated about a project, to keep being excited by the same concept. I still am with my midterm, and I hope I still will be before I'm done with it. Being passionate about a project is a good way to keep working on it, to keep building momentum.
 
 > Write a 100-150 word devlog entry about your midterm project.
 
