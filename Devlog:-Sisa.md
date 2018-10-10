@@ -16,7 +16,7 @@ Midterm Project:
 
 - What I also have to do next is to make models and graphics. So:
   a) Model scenes, model friends, and model milkshake.
----
+
 The progress so far was fine, I am basically done with the core mechanics, which I am most concerned of, I just need to put everything together to make it more playable. What I have to do the most now might be modeling and graphics to make the game more complete.
 
 -----
