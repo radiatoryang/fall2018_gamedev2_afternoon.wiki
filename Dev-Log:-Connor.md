@@ -3,11 +3,14 @@ Sup.
 # Dev Log 05: "10 Things I Learned In One Year Of Keeping a Devlog"
 
 > Which of those 10 things resonates with you? Why?
+
 "This game is still exciting to me." That definitely resonated with me the most. It's really important to stay motivated about a project, to keep being excited by the same concept. I still am with my midterm, and I hope I still will be before I'm done with it. Being passionate about a project is a good way to keep working on it, to keep building momentum.
 
 > Write a 100-150 word devlog entry about your midterm project.
 
 > What did you do last week?
+
+Besides being struck with a real bad virus, I focused on getting the camera done and putting down the foundation for the rest of the game. I also started working on my Maya models, mainly the model of my younger self, which I'm super close to finishing! That's what I'm excited about the most for sure.
 
 > What are you going to do next? do you have any concerns?
 
