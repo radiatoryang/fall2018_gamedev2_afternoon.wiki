@@ -56,7 +56,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 
 
-
+- Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Prototype](https://jeyuzu.itch.io/midterm-prototype-2) / password: cat
 
 
 
