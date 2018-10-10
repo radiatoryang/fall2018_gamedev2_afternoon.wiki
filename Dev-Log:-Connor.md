@@ -20,8 +20,6 @@ After I finish movement tonight, it's back to modelling for me. I think after I'
 
 I should be further along, since I was planning on hunkering down and working the three-day weekend. But I couldn't get a lick of work done, so I gotta play catch-up.
 
-> Which of Michael Brough's steps seem most important to you? Why?
-
 # Dev Log 04: "How to do a Game Jam"
 
 > Which of Michael Brough's steps seem most important to you? Why?
