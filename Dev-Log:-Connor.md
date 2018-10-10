@@ -14,7 +14,11 @@ Besides being struck with a real bad virus, I focused on getting the camera done
 
 > What are you going to do next? do you have any concerns?
 
+After I finish movement tonight, it's back to modelling for me. I think after I've set up my scene, I'll take a stab at coding out how I want the water to look. I can't use terrain, so maybe I'll use Inno's waves. As for concerns, I feel like I should have some, but I don't. I'm just excited!
+
 > How do you feel about your progress so far?
+
+I should be further along, since I was planning on hunkering down and working the three-day weekend. But I couldn't get a lick of work done, so I gotta play catch-up.
 
 > Which of Michael Brough's steps seem most important to you? Why?
 
