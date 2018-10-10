@@ -16,10 +16,10 @@ Midterm Project:
 
 - What I also have to do next is to make models and graphics. So:
   a) Model scenes, model friends, and model milkshake.
------
+---
 The progress so far was fine, I am basically done with the core mechanics, which I am most concerned of, I just need to put everything together to make it more playable. What I have to do the most now might be modeling and graphics to make the game more complete.
 
-
+-----
 **// How to do a Game Jam by Michael Brough**
 
 1. I think "start with the smallest things" will be the most important part for me. Logically, that works better for me, make it clear of what should I do and know how to organize the next step for me. So like in this article he wrote if it is a game that requires player movement, so start with the player movement. These basic stuffs will work will when thinking about the next step. When all the smallest things are finished, then a basic game can be more visualized. 
@@ -29,7 +29,7 @@ The progress so far was fine, I am basically done with the core mechanics, which
 3. Things will happen like an NPC is appearing, blocking the player's way. The world will not be too big, will just be like a little one way hill with several stores. I think it will not take forever to build everything so I will be able to build it. 
 
 4. For modeling, it will not be too hard to build but I think it really takes time to finish all. For coding, I do not think it will be difficult coding, just need basic player movement (first person perspective), a collect or select function and  the npc blocking movements. Difficulties might be the time settings and other calculation in the coding part. I might have to learn those difficulties.
-
+-----
 **// Messing Around in 3D Studio R4**
 
 **1. **
@@ -44,7 +44,7 @@ This is the same as scale and rotate, but one thing is that I notice in 3D Studi
 **4. **
 I am extremely thankful that I am learning 3D in 2018. I could not image how much more time that I have to spend to create one single object back then, sounds exhausted. 
 
-
+-----
 **// The Door Problem:**
 
      The industry role that sounds the best for me might be in between concept artist and art director. I would like to do pretty drawings of a concept that is in need (in this case, doors) and would also like to direct the whole concept or visual aspect of a door. So I will say that these two roles sound the best for me in the industry.
