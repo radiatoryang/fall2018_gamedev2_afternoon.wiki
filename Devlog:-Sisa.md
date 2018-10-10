@@ -1,3 +1,25 @@
+**// 10 Things I Learned in One Year of Keeping a Devlog by J.Kyle Pittman**
+
+1. The thing that he mentioned resonates me is "My progress is more apparent to myself". Definitely think keeping a devlog will keep your thoughts and process in this time order that would become handy in the future. Looking down at last week's devlog make it more obvious to know what should I focus on my midterm project.
+
+Midterm Project: 
+- What I did last week was putting all the core mechanics together. So: 
+  a) Time limits and time mechanics, when player collide with obstacles, the timer will count down faster. 
+  b) Make the obstacles moving randomly using raycast coding. Now the obstacles (enemies without attacking you) will move 
+     randomly. 
+  c) Make it when the player arrives at the milkshake shop, the milkshake can be taken.
+
+- What I have to do next is to make all the mechanics working. So:
+  a) Make the player win (either win scene or text showing "you win") when they arrive back to their friends with the 
+     milkshake. 
+  b) Make menu scene, win scene and game over scene.
+
+- What I also have to do next is to make models and graphics. So:
+  a) Model scenes, model friends, and model milkshake.
+-----
+The progress so far was fine, I am basically done with the core mechanics, which I am most concerned of, I just need to put everything together to make it more playable. What I have to do the most now might be modeling and graphics to make the game more complete.
+
+
 **// How to do a Game Jam by Michael Brough**
 
 1. I think "start with the smallest things" will be the most important part for me. Logically, that works better for me, make it clear of what should I do and know how to organize the next step for me. So like in this article he wrote if it is a game that requires player movement, so start with the player movement. These basic stuffs will work will when thinking about the next step. When all the smallest things are finished, then a basic game can be more visualized. 
