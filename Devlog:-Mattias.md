@@ -28,3 +28,11 @@ There are a bunch of similarities between 3ds and Maya. Notably, the usage of di
 This version came out in 1994, along with Doom 2 and Bungie's Marathon, one of the first FPS for mac.
 
 I think it would have been cool to have kind of grown up with the early progression of 3d computer graphics, but the power of maya (and a lot of other things) make me quite happy to be alive and doing 3D modeling in 2018.
+
+### 10 Things I Learned ###
+
+Of all of the things written about in this blog post, what resonates the most is that estimating the amount of time things will take is extremely difficult. For example, this past week, I thought that modeling the interior of this game space would be a breeze and only take a few hours, yet its proven to take WAY longer than that. I'm finally at a place where I can start UV'ing, but even that is taking way longer than I thought. I hope that with more experience, setting realistic deadlines will be possible.
+
+Last week, I focused mainly on modeling the space, and figuring out things with the UI and general movement around the space. I have the greybox of the space completed, and I feel like if I place all of the bros in the space evenly, the space will complement the gameplay well. I'm having trouble figuring out the best way to indicate to the player that some of the bro's are going on a rampage, and need to decide on that pretty soon. This next week, I want to finish UV'ing and texturing the interior and figure out things like music, and fine tuning the placement of dancers and bros in the face. Additionally, I need to decide how the game is going to open up. I'm thinking a start where the player starts in the narrow hallway and has to pick up the needle from the wall before they can advance further.
+
+
