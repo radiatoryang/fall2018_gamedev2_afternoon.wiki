@@ -65,6 +65,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Emma: [Prototype](https://rainekind.itch.io/dicegame-prototype-2) password: proto || [Repo](https://github.com/rainekind/gamedev-dndice)
 - Sisa: [prototype](https://sisa-chiang.itch.io/midterm-prototype-2) [Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project)
 - Inno [Prototype](https://innoart.itch.io/transit-prototype-0342);  [Github Repo](https://github.com/williamchendev/Transit)
+- Elizabeth: [prototype](https://fransu.itch.io/blackout) //password: nyu
 
 
 
