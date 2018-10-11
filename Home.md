@@ -69,7 +69,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Elizabeth: [repo](https://github.com/fransku/Gamedev_Midterm) ; [prototype](https://fransu.itch.io/blackout) //password: nyu
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
 - Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)[Week01 Prototype](https://teague.itch.io/midterm-milestone-2)
-- Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018/tree/master/Assets) [Prototype(https://alexandralu.itch.io/midterm)
+- Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018/tree/master/Assets) [Prototype](https://alexandralu.itch.io/midterm)
 
 
 ***
