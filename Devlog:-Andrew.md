@@ -8,7 +8,7 @@ I spent most of the last week figuring out the trajectories that were needed in 
 
 Since the game is top-down and the player will often want to focus their camera in different directions, I also made additions to the camera, allowing the player to pan the camera and zoom.
 
-Next week I plan on focusing on the partner's actions. I would like the partner to follow an automatically generated path so the player has to accurately target the partner. Also, the partner's throw should be towards the player, but not directly at it. I will also begin creating 3D models in Maya for my game. I was planning on creating quite abstract, but simple models for my game.
+Next week I plan on focusing on the partner's actions. I would like the partner to follow an automatically generated path so the player has to accurately target the partner. Also, the partner's throw should be towards the player, but not directly at it. I will also begin creating 3D models in Maya for my game. I was planning on creating quite minimalist models with little detail.
 
 So far, I think I'm making good progress. I feel like I've already gotten past the hardest part of making my game. I still have quite a few things to add, but it definitely seems manageable.
 
