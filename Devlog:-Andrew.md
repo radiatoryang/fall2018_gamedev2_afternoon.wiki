@@ -2,6 +2,8 @@
 
 Two points in the devlog which go hand-in-hand and particularly resonated with me are: "My progress is more apparent to myself" and "This game is still exciting to me." For myself, when I am working on a large project of any kind, I often find myself comparing my current progress to the final goal. This can often be demoralizing from seeing how far that goal might be. By keeping a regular blog, you have an archive of all the progress you had made thus far. You can more easily visualize and remember how much work you've really put in. This ties into the last point in the article which explains how during development, many tasks may seem mundane, but as the developer any progress can be exciting. In your devlog, you can show off the importance of every change or addition you make. It is important to frequently motivate yourself to stay productive.
 
+# My Devlog
+
 I spent most of the last week figuring out the trajectories that were needed in my game. I ended up reviewing a few old topics such as projectile motion in physics, quadratic equations, and trigonometric functions. With this knowledge, I was able to solve many things for my game. Firstly, I was able to plot out the arc of each throw which I visualized using a line renderer. I was also able to calculate the point of contact to place a marker for the player to see. Lastly, this was used to calculate the initial velocity required to throw the ball at a specific location.
 
 Since the game is top-down and the player will often want to focus their camera in different directions, I also made additions to the camera, allowing the player to pan the camera and zoom.
