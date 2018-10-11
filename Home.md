@@ -55,8 +55,6 @@ HOMEWORK GOES BELOW HERE
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 
-
-- Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Itch.io Prototype](https://jeyuzu.itch.io/midterm-prototype-2) / password: cat
 - Rowan: [DTYMS2017](https://rowanqueue.itch.io/drunk-text) || [Repo](https://github.com/rowanqueue/drunktext)
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm) || [Itch](https://0x90ml.itch.io/midterm-prototype)
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
@@ -68,6 +66,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Inno [Prototype](https://innoart.itch.io/transit-prototype-0342);  [Github Repo](https://github.com/williamchendev/Transit)
 - Elizabeth: [repo](https://github.com/fransku/Gamedev_Midterm) ; [prototype](https://fransu.itch.io/blackout) //password: nyu
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
+- Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Itch.io Prototype](https://jeyuzu.itch.io/midterm-prototype-2) / password: cat
 - Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)[Week01 Prototype](https://teague.itch.io/midterm-milestone-2)
 - Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018/tree/master/Assets) [Prototype](https://alexandralu.itch.io/midterm)
 
