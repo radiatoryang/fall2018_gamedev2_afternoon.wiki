@@ -68,3 +68,11 @@ Since it's a scripted series of texts that the player gets and can write, the le
 ### what will be hard to make? foresee any difficulties? what do you need to learn to do?
 
 The biggest issue is probably going to be modelling it all, but I need the Maya practice. Also making sure that all info in the game is telegraphed to the player in the best way possible, so they're not super confused about what is going on.
+
+# Week 5
+
+## Second week of Midterm
+
+I most feel what he mentioned about not being able to estimate tasks. I'm working on a game with a released build and devlog everyday of October and its made me realize just how long something simple could take if you force yourself to be done with it in a single day.
+
+This week I spent a while "researching" so now I have a better feel for how the player should move and react to obstacles. I also spent a bit of time on the dialogue. All the main features are in, now it's a matter of fine-turning their implementation and making everything look and feel nicer. Over the next few days I'm planning on making the obstacle generation not be as annoying and to include better responses for dialogue. Probably the biggest hassle is going to be making the 3d models for everything, but I had some rough sketches of how I want everything to look, so hopefully they can all work out well.
