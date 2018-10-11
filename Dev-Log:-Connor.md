@@ -8,6 +8,8 @@ Sup.
 
 > Write a 100-150 word devlog entry about your midterm project.
 
+Last night I started programming movement. It's not terribly hard (like the camera), but I wanted to do it a more structured way, setting up Serialized Fields and really commenting everything so I could reuse the script in the future. It still feels weird to comment though, that's something I'd hoped I would get used to. But it totally works, this morning I opened up my script and I had no freakin' idea what I was looking at, but my comments from the night before helped me make sense of it. Still irked about missing so much progress, but there's really nothing I can do at this point except focus even harder. So I guess it's back to work for me.
+
 > What did you do last week?
 
 Besides being struck with a real bad virus, I focused on getting the camera done and putting down the foundation for the rest of the game. I also started working on my Maya models, mainly the model of my younger self, which I'm super close to finishing! That's what I'm excited about the most for sure.
