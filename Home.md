@@ -60,7 +60,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Rowan: [DTYMS2017](https://rowanqueue.itch.io/drunk-text) || [Repo](https://github.com/rowanqueue/drunktext)
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm) || [Itch](https://0x90ml.itch.io/midterm-prototype)
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
-- Oliver: https://github.com/trans-osaurus/gamedev_midterm || 
+- Oliver: https://github.com/trans-osaurus/gamedev_midterm || https://trans-osaurus.itch.io/midterm-build1 (password: corgi1)
 - Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm); [Prototype](https://alb886.itch.io/gamedevmidterm-v2)
 - Emma: [Prototype](https://rainekind.itch.io/dicegame-prototype-2) password: proto || [Repo](https://github.com/rainekind/gamedev-dndice)
 - Sisa: [prototype](https://sisa-chiang.itch.io/midterm-prototype-2) [Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project)
