@@ -70,7 +70,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)[Week01 Prototype](https://teague.itch.io/midterm-milestone-2)
 - Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018/tree/master/Assets) [Prototype](https://alexandralu.itch.io/midterm)
 - Connor: [GitHub Repo](https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm);
-- Nick: [Github](https://github.com/NickChirico/midterm_cook) [Prototype](https://github.com/NickChirico/midterm_cook)
+- Nick: [Github](https://github.com/NickChirico/midterm_cook) [Prototype](https://nickchirico.itch.io/midterm-prototype)
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); [Prototype 2](https://mckennaflanagan.itch.io/adventure-landing-week-02-prototype)
 
 
