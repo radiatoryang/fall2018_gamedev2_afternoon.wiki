@@ -28,3 +28,15 @@ In Michael Brough’s “how to do a game jam”, the step most important to me 
 	In my Midterm game, players will relive a memory of when I got separated from my dad at a waterpark. They will have to weave their way through a crowd of people in order to make it to their dad to win. Players must push NPCs aside to get through them while also having a height and size disadvantage. Focusing on the simple main goal of the game will hopefully keep me from overbuilding.
 	While I enjoy 3D modeling and playing with Unity physics, my greatest weakness is coding so most of my difficulties will be in making proper triggers, maybe having respawning NPCs, writing a start and win game scenario, and generally just getting unity to work.
 
+
+
+***
+
+Week Five 
+
+	I really resonate with the “I have no idea what I’m doing” part of “10 Things I Learned”, because it makes me feel a little less anxious with the fact that I have no idea what I’m doing half the time and apparently so do other devs. Also “I still can’t estimate tasks” is another assuring reminder that things don’t always work according to plan and sometimes it takes more or less time to get something done than you may expect. Be ready to adapt and overcome any conflicts.
+
+
+	Last week I got NPC movement to work and also began plotting the game map out on paper before I started building things willy-nilly in Unity. Next is the most enjoyable part of game dev for me, which is playing in Maya. I plan to build simple Katamari-style people for the player character, father, and NPCs, as well as build anything for the world that can’t be done easily with Unity 3D primitives.
+
+	I’m under confident with my progress so far because I’m more of a visual person and despite understanding and reading code better than I ever have before, I still look at my game prototype with some disappointment in how it looks, but I think that this concern will fade as I build my game items in Maya and input them to make the game feel more like a game.
