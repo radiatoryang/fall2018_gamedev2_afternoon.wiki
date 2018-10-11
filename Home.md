@@ -62,6 +62,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
 - Oliver: https://github.com/trans-osaurus/gamedev_midterm || 
 - Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm); [Prototype](https://alb886.itch.io/gamedevmidterm-v2)
+- Emma: [Prototype](https://rainekind.itch.io/dicegame-prototype-2) password: proto || [Repo](https://github.com/rainekind/gamedev-dndice)
 
 
 
