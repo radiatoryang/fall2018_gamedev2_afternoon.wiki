@@ -68,6 +68,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Inno [Prototype](https://innoart.itch.io/transit-prototype-0342);  [Github Repo](https://github.com/williamchendev/Transit)
 - Elizabeth: [repo](https://github.com/fransku/Gamedev_Midterm) ; [prototype](https://fransu.itch.io/blackout) //password: nyu
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
+- Teague: [GitHub Repo](https://github.com/teaguefcs/IntermediateDevMidterm)[Week01 Prototype](https://teague.itch.io/midterm-milestone-2)
 
 
 ***
