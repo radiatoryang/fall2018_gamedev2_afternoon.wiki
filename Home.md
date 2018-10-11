@@ -71,6 +71,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018/tree/master/Assets) [Prototype](https://alexandralu.itch.io/midterm)
 - Connor: [GitHub Repo](https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm);
 - Nick: [Github](https://github.com/NickChirico/midterm_cook) [Prototype](https://github.com/NickChirico/midterm_cook)
+- McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); [Prototype 2](https://mckennaflanagan.itch.io/adventure-landing-week-02-prototype)
 
 
 ***
