@@ -98,3 +98,13 @@ My next step is to start working on the art side. I am concerned at my lack of s
 _how do you feel about your progress so far?_
 
 I am proud that I got the main mechanics and movement done already as it was the biggest development hurdle for me personally. 
+
+**Devlog 6**
+
+_What kind of 3D asset did they make? What techniques did they use to make it?_
+
+This person made a hero concept for Overwatch. They closely followed a reference illustration and made sure to use Blizzard's style in the model's anatomy, proportions, hair, and textures.
+
+_What kind of feedback are they getting? What was the most important feedback?_
+
+They are getting lots of in depth feedback on making sure they closely match the model to Blizzard's aesthetic. The most important feedback is on how the modeler is handling the scars and scar tissue. The modeler is making the tissue recede to much that it looks like a chunk of flesh is missing, but people suggest follow Ginaud's methods closely.
