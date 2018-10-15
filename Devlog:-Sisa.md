@@ -1,4 +1,4 @@
-****// 3D Art Showcase Critique ****
+**// 3D Art Showcase Critique**
 
 The thread I read : https://polycount.com/discussion/196817/wip-scifi-renaissance-dude-and-dog
 - The 3D asset that this person made is a renaissance style of a man and a dog with scifi kind of outfit. This asset he made was based on somebody else concept art drawing. This artist first use Maya to model out the anatomy of the man and the dog, then use Z-brush to render and smooth it. With the anatomy down, then he further to make the outfit based on the human anatomy, which I found it really helpful. After everything with the modeling done, he started to paint the shadows in black and white first, then he lay down the base colors, and go further with it.
