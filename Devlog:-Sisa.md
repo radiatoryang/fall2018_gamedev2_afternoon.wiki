@@ -1,3 +1,11 @@
+**// 3D Art Showcase Critique **
+
+The thread I read : https://polycount.com/discussion/196817/wip-scifi-renaissance-dude-and-dog
+- The 3D asset that this person made is a renaissance style of a man and a dog with scifi kind of outfit. This asset he made was based on somebody else concept art drawing. This artist first use Maya to model out the anatomy of the man and the dog, then use Z-brush to render and smooth it. With the anatomy down, then he further to make the outfit based on the human anatomy, which I found it really helpful. After everything with the modeling done, he started to paint the shadows in black and white first, then he lay down the base colors, and go further with it.
+- The most common feedback he received was things should be more realistic or more natural looking. (I found that in most of the common in other threads as well) People giving feedbacks were really generous cause they bring out exactly what this person should work on, bring in reference pictures and draw directions on screenshots for them. The feedback that I found most important is one of the common that talks about how his model's outfit should have more realistic folds to show the texture of the outfit. For instance, this common that upload a PCV texture clothes (like raincoat) in real life really helped the artist to model the folds on the sleeves better. (Though he was not thinking of the PCV texture at first). Anyways, after almost every feedback, the artist will post like a updated version of his process, so I found it better to read what are the changes, and they look reasonable.
+
+-----
+
 **// 10 Things I Learned in One Year of Keeping a Devlog by J.Kyle Pittman**
 
 1. The thing that he mentioned resonates me is "My progress is more apparent to myself". Definitely think keeping a devlog will keep your thoughts and process in this time order that would become handy in the future. Looking down at last week's devlog make it more obvious to know what should I focus on my midterm project.
