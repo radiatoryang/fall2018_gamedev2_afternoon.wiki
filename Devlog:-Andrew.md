@@ -1,4 +1,15 @@
-## "Polycount 3D Art Showcase and Critiques"
+## Polycount 3D Art Showcase and Critiques
+
+I looked through a number of threads and finally settled on this one: [https://polycount.com/discussion/204057/mecha-room-wip](https://polycount.com/discussion/204057/mecha-room-wip).
+
+The project was a mecha room in which he used a piece of artwork as a reference. The final scene was a small workshop-like room with a mech in the middle, two characters, and an assortment of random objects throughout. The process that the artist used went as follows:
+* Model room and all contents besides characters
+* Creating UVs for room and all contents
+* Blocking out textures
+* Adding characters
+* Tweaking textures and lighting
+
+Most of the initial feedback was on the scale of the objects. Since the artist was converting a 2D artwork into a 3D environment, some of the objects appeared to have a different volume. I think the artist was aware that this kind of problem would arise, but the feedback should have helped him pinpoint the problems. Later on, one piece of feedback focused on the lighting and values used in the room. It explained that the reference artwork "framed" the mech in the center of the room with high values, but the 3D model did not. I think this was the most crucial piece of feedback as it really helped add a focal point to the render.
 
 ## "10 Things I Learned in One Year of Keeping a Devlog"
 
