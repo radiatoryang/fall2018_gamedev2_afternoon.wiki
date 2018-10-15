@@ -9,7 +9,7 @@ The project was a mecha room in which he used a piece of artwork as a reference.
 * Adding characters
 * Tweaking textures and lighting
 
-Most of the initial feedback was on the scale of the objects. Since the artist was converting a 2D artwork into a 3D environment, some of the objects appeared to have a different volume. I think the artist was aware that this kind of problem would arise, but the feedback should have helped him pinpoint the problems. Later on, one piece of feedback focused on the lighting and values used in the room. It explained that the reference artwork "framed" the mech in the center of the room with high values, but the 3D model did not. I think this was the most crucial piece of feedback as it really helped add a focal point to the render.
+Most of the initial feedback was on the scale of the objects. Since the artist was converting a 2D artwork into a 3D environment, some of the objects appeared to have a different volume. I think the artist was aware that this kind of problem would arise, but the feedback should have helped him pinpoint the problems. Later on, one piece of feedback focused on the lighting and values used in the room. It explained that the reference artwork "framed" the mech in the center of the room with high values, but the 3D model did not. This problem was solved by increasing the values of the floor and character surrounding the center mech, so that it would appear as the main focus of the model. I think this was the most crucial piece of feedback as it really helped add a focal point to the render.
 
 ## "10 Things I Learned in One Year of Keeping a Devlog"
 
