@@ -1,4 +1,6 @@
-## "10 Things I Learned in One Year of Keeping a Devlog
+## "Polycount 3D Art Showcase and Critiques"
+
+## "10 Things I Learned in One Year of Keeping a Devlog"
 
 Two points in the devlog which go hand-in-hand and particularly resonated with me are: "My progress is more apparent to myself" and "This game is still exciting to me." For myself, when I am working on a large project of any kind, I often find myself comparing my current progress to the final goal. This can often be demoralizing from seeing how far that goal might be. By keeping a regular blog, you have an archive of all the progress you had made thus far. You can more easily visualize and remember how much work you've really put in. This ties into the last point in the article which explains how during development, many tasks may seem mundane, but as the developer any progress can be exciting. In your devlog, you can show off the importance of every change or addition you make. It is important to frequently motivate yourself to stay productive.
 
