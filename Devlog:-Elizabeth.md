@@ -59,3 +59,13 @@ Pittman writes about the difficulty of estimating tasks and advises against it w
 ### write a 100-150 word devlog entry about your midterm project
 Last week, I worked on the general movement and the layout of the room. I also made the throw/grab mechanic, but I think I will redo it because I used unity physics rather than the raycasting which we learned this week. Raycasting would be a lot more precise and fitting for my project so I would need to do that as soon as possible. I feel like my progress is sufficient given the small scope of my project. However, I'm planning to implement more things in the future.
 
+# Devlog 6: Read a thread at Polycount 
+### Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
+https://polycount.com/discussion/202725/persona-3-5-dungeon 
+This is the polycount thread that intrigued me, not only as a Persona fan, but because was interesting to see them to tweak an atmosphere similar to how I want my game to be. The original poster had a good foundation when they first started posting on the thread, having a basic structure of the room and hallway. The next post showed a massive difference when they started to apply textures and models. Now, they had to start working on lighting, which was arguably the most interesting part of the thread because they just kept changing everything. What started off as a simple blueish grey, low contrast scene became something very vibrant and uniquely horrific in its own way. Of course, they were working off a source material, but it really made me realize how important lighting can be.
+
+### What kind of 3D asset did they make? What techniques did they use to make it?
+The most interesting thing I saw them make was the room itself, which had a lot of poles, nooks and ceiling grids that really made the space feel real and interesting. They started off by blocking out everything with rectangles, and eventually replaced them with more complex models.
+
+### What kind of feedback are they getting? What was the most important feedback?
+Unfortunately, the OP did not get a lot of feedback from the community, it was mostly from outside sources. I believe the most important feedback talked about was about the lighting, where they were using to much blue hues and yellow hues for lighting, whereas it should have been mostly green. 
