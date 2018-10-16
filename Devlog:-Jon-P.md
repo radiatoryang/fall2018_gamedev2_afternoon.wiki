@@ -60,3 +60,24 @@ The player is able to navigate themselves in a virtual space and use the viewfin
 
 I think it’ll be a little bit harder than I think. I should tackle the main focus of the game first, dichotomy between player perspective and their framed perspective through the camera. If I am able to achieve this then I think the rest will be fall into place around the limitations of the main action. 
 
+5.
+
+**which of those 10 things resonates with you? Why?**
+I think keeping a dev log to manage time better is something I relate to and should relate to a little bit more. Since I think this enables a few others things from the article like progress becoming more apparent and getting a better estimation of the time a certain task will take. The dev log pushes you to develop and allows you to quantify your action overtime.
+
+
+**write a 100-150 word devlog entry about your midterm project**
+
+For my midterm project I underestimated the struggles of instituting real images within maya and as a result spent a lot of time with trial and error. I focused on this because when telling a story I struggle to get inspiration for work without having the mood of the setting in place. I think I structure my development process too closely to how I structured developing a film, which when thinking about it their processes are really the antithesis of each other. Film is written and constructed scene by scene, shot by shot and frame by frame in pre production. The production process is about preserving and creating as much of the original conception as possible. But whenever I’ve made a game my original intention and ability collide. The development process seems more about discovery and tackling small tasks that through their completion reveal a new game, your game. This doesn’t inhibit or discourage planning but, it puts less emphasis on achieving your original conception. With this revelation I feel confident on completing the project I have not the project I’ve imagined.
+
+
+6.
+**What kind of 3D asset did they make? What techniques did they use to make it?**
+
+They made a lighthouse that is placed within the middle of a body of water. Fideorubio, the creator, made a general block out to get feedback before going any further, using references for the entire process. It looks they they used predominantly an assortment of simple shapes to create the structure.
+
+**What kind of feedback are they getting? What was the most important feedback?**
+
+They got very constructive and positive feedback. Usually stating one aspect they liked about their piece and another that they would change or work on. The comments gave specific reasons for the changes they proposed, after looking at the image again they were all mostly valid. As well Fideorubio responded with their changes to the piece and the commenters continued to respond.
+
+
