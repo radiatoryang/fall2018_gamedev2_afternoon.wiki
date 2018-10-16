@@ -61,9 +61,9 @@ I feel like I’m on the right track so far, and the mechanic feels almost ready
 
 **Week Six**
 
--I viewed a post by Josh Herring that showcased environment design in a couple different settings (fantasy, cyberpunk, futuristic). I don’t know what they used to make it. 
+I viewed a post by Josh Herring that showcased environment design in a couple different settings (fantasy, cyberpunk, futuristic). I don’t know what they used to make it. 
 
--A lot of the feedback centered around the way lighting was affecting composition. 
+A lot of the feedback centered around the way lighting was affecting composition. 
 This (as well as the architecture of their buildings) were seen as too “even”, and in some cases, too clean. Although a lot of the lights in their futuristic setting were placed in different spots on assorted screens, fixtures, and vehicles, they were a similar brightness that caused everything to feel glossed over and static. As a result viewer’s attention was never really drawn to any single spot, and the composition as a whole felt dull and lacking something.
 
--Another critique I enjoyed was a point about making scenes more lifelike. One commenter noted that (for the futuristic scene again), there didn’t have to be large vehicles and flashy Futuristic things to make it appear lived in. Rather, the smaller details like “spinning ventilation fans, leaking water, and steam coming from a pipe” could add just as much, if not more, characterization.
+Another critique I enjoyed was a point about making scenes more lifelike. One commenter noted that (for the futuristic scene again), there didn’t have to be large vehicles and flashy Futuristic things to make it appear lived in. Rather, the smaller details like “spinning ventilation fans, leaking water, and steam coming from a pipe” could add just as much, if not more, characterization.
