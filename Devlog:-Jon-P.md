@@ -72,6 +72,7 @@ For my midterm project I underestimated the struggles of instituting real images
 
 
 6.
+https://polycount.com/discussion/205432/lighthouse-environment-amateur
 **What kind of 3D asset did they make? What techniques did they use to make it?**
 
 They made a lighthouse that is placed within the middle of a body of water. Fideorubio, the creator, made a general block out to get feedback before going any further, using references for the entire process. It looks they they used predominantly an assortment of simple shapes to create the structure.
