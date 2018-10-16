@@ -48,7 +48,7 @@ Choose a thread with 10+ posts that interests you, and link to it, then write 10
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-
+- Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Itch.io Prototype](https://jeyuzu.itch.io/midterm-prototype-3) / password: cat
 
 
 
