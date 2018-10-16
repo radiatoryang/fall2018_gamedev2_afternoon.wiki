@@ -52,6 +52,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Elizabeth: [GitHub Repo](https://github.com/fransku/Gamedev_Midterm); [Prototype](https://fransu.itch.io/blackout) //password: nyu
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm) || [Itch](https://0x90ml.itch.io/midterm-prototype)
 - Rowan: [DTYMS2017](https://rowanqueue.itch.io/drunk-text) || [Repo](https://github.com/rowanqueue/drunktext)
+- Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm); [Prototype](https://alb886.itch.io/devmidterm-v3)
 
 
 
