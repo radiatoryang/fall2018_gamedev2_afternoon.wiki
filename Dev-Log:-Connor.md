@@ -7,6 +7,7 @@ https://polycount.com/discussion/45118/tell-me-how-badly-my-portfolio-sucks
 > What kind of 3D asset did they make? What techniques did they use to make it?
 
 This guy showed his portfolio, claiming that it sucked. That is not true. I dunno if it's attention-grabbing or whatever, but this guy makes some serious high-quality models (at least in my opinion). It's mostly RTS-styled models, think Starcraft 2 or something like that.
+Going through this guy's resume, it looks like he's using both 3DS Max and Maya to create his models, and I'm guessing texturing in zBrush? I'm not sure how that program works, haha.
 
 > What kind of feedback are they getting? What was the most important feedback?
 
