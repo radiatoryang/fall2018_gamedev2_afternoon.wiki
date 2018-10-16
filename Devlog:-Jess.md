@@ -1,5 +1,5 @@
 ## Devlog_06
-POLYCOUNT THREAD
+[POLYCOUNT THREAD](https://polycount.com/discussion/203009/finished-cyberpunk-skater-gal)
 
 What kind of 3D asset did they make? What techniques did they use to make it?
 * This person made a female cyberpunk skater girl character model. They used Z-Brush. They mentioned a lot of 'baking', although I have no idea what that means, and a lot of UVing. They first modeled the character in Z-Brush, made sure it was how they wanted it topographically and then went in and textured it.
