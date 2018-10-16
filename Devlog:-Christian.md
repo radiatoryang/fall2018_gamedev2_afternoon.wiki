@@ -50,3 +50,6 @@ Week 5:
 
 -This past week I worked on my guards ray casting, movement, and picking up / putting down objects. I have a few more things to implement ( mainly a better inspection logic for my guard/grandfather, and when objects hit something to raise a alert meter). I need to make a level with the rough structure of my desired final level so I know how everything works going forward( I've only tested everything in a small box to ensure that all of the mechanics work in a vacuum).I feel like I'm making good progress but still have a decent amount of work left.
 Week 6:
+
+-The asset made was a large suit of armor and a few weapons. There was a lot of complex texturing that became more present as he developed his models. He added cloths and fabrics as well as he continued through his development.
+-Most of the feedback was involving the level of detail and the backgrounds. The most important feed back was about color choices and level of detail, including the right amount of detail without it being too distracting.
