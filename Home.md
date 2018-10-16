@@ -48,7 +48,7 @@ Choose a thread with 10+ posts that interests you, and link to it, then write 10
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-- Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Itch.io Prototype](https://jeyuzu.itch.io/midterm-prototype-3) / password: cat
+
 - Elizabeth: [GitHub Repo](https://github.com/fransku/Gamedev_Midterm); [Prototype](https://fransu.itch.io/blackout) //password: nyu
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm) || [Itch](https://0x90ml.itch.io/midterm-prototype)
 - Rowan: [DTYMS2017](https://rowanqueue.itch.io/drunk-text) || [Repo](https://github.com/rowanqueue/drunktext)
@@ -56,6 +56,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Sisa: [Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project) [Prototype](https://sisa-chiang.itch.io/midterm-project-prototype3)
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
 - Christian:[Repo](https://github.com/HaveACookie/MidtermGameDevInt)
+- Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Itch.io Prototype](https://jeyuzu.itch.io/midterm-prototype-3) / password: cat
 - Jon [Prototype](https://jonp.itch.io/midterm-week1), [REPO](https://github.com/JonBPoulter/Midtern-Project_IntGameDev)
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
 - Inno [Prototype](https://innoart.itch.io/transit-prototype-0342) password: 1234;  [Github Repo](https://github.com/williamchendev/Transit)
