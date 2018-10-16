@@ -1,5 +1,28 @@
 Sup.
 
+# Dev Log 06: "Polycount"
+
+https://polycount.com/discussion/45118/tell-me-how-badly-my-portfolio-sucks
+
+> What kind of 3D asset did they make? What techniques did they use to make it?
+
+This guy showed his portfolio, claiming that it sucked. That is not true. I dunno if it's attention-grabbing or whatever, but this guy makes some serious high-quality models (at least in my opinion). It's mostly RTS-styled models, think Starcraft 2 or something like that.
+
+> What kind of feedback are they getting? What was the most important feedback?
+
+Apparently people are lukewarm on the whole thing? I'm not sure why, I guess everyone is super talented apparently. The first comment posted really threw me for an emotional roller coaster.
+
+"awwww man your portfolio sucks!...so bad...
+,so bad my monitor had a hickie after looking at it.
+
+honestly though, your strongest piece imo is the Metal gear solid box.
+Keep working though! your stuff does have potential!!!
+it looks to me you have a talent for props, Youv'e heard it before, and I'll say it too, the best way to get your first job is as a prop/environment production artist.
+
+edit: your low poly military vehicles are great too!!"
+
+At first I was upset that they'd be so mean, but they were just joking. And the advice they gave about getting a job seems legit. And any job advice is definitely welcome.
+
 # Dev Log 05: "10 Things I Learned In One Year Of Keeping a Devlog"
 
 > Which of those 10 things resonates with you? Why?
