@@ -1,3 +1,13 @@
+## Devlog_06
+POLYCOUNT THREAD
+
+What kind of 3D asset did they make? What techniques did they use to make it?
+* This person made a female cyberpunk skater girl character model. They used Z-Brush. They mentioned a lot of 'baking', although I have no idea what that means, and a lot of UVing. They first modeled the character in Z-Brush, made sure it was how they wanted it topographically and then went in and textured it.
+
+What kind of feedback are they getting? What was the most important feedback?
+* They got some feedback on anatomy and how her clothes weren't fitted as well. Most of the feedback was based on the colour and how her neon clothes draws your eye away from more detailed areas, like her face. They suggested toning down the neon in her clothes, or maybe adding more intense makeup to her face, but in the end the artist just kept it the same anyway.
+
+
 ## Devlog_05
 10 THINGS I LEARNED IN ONE YEAR OF KEEPING A DEVLOG
 
