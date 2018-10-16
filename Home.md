@@ -53,7 +53,6 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Mattias: [Repo](https://github.com/bratzgirlxoxo/int_dev_midterm) || [Itch](https://0x90ml.itch.io/midterm-prototype)
 - Ariana: [GitHub Repo](https://github.com/alb812/GameDevMidterm); [Prototype](https://alb886.itch.io/devmidterm-v3)
 - Andrew: [Prototype](https://sushismooth.itch.io/midterm)/[Repository](https://github.com/sushismooth/intergamedev_midterm)
-- Rowan: [DTYMS2017](https://rowanqueue.itch.io/drunk-text) || [Repo](https://github.com/rowanqueue/drunktext)
 - Christian:[Repo](https://github.com/HaveACookie/MidtermGameDevInt) [Prototype](https://haveacookie.itch.io/gamedevprototype3)
 - Jess: [GitHub Repo](https://github.com/jessz987/gamedev_midterm) // [Itch.io Prototype](https://jeyuzu.itch.io/midterm-prototype-3) / password: cat
 - Sisa: [Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project) [Prototype](https://sisa-chiang.itch.io/midterm-project-prototype3)
@@ -67,6 +66,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Teague: [Repo](https://github.com/teaguefcs/IntermediateDevMidterm) [Prototype](https://teague.itch.io/midterm-milestone-3)
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); [Prototype 3](https://mckennaflanagan.itch.io/adventure-landing-week-03)
 - Oliver: (GitHub Repo) https://github.com/trans-osaurus/gamedev_midterm || prototype: https://trans-osaurus.itch.io/midterm-milestone2 (password: corgi2)
+- Rowan: [DTYMS2017](https://rowanqueue.itch.io/drunk-text) || [Repo](https://github.com/rowanqueue/drunktext)
 
 
 ***
