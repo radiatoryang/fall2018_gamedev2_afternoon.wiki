@@ -35,4 +35,11 @@ Of all of the things written about in this blog post, what resonates the most is
 
 Last week, I focused mainly on modeling the space, and figuring out things with the UI and general movement around the space. I have the greybox of the space completed, and I feel like if I place all of the bros in the space evenly, the space will complement the gameplay well. I'm having trouble figuring out the best way to indicate to the player that some of the bro's are going on a rampage, and need to decide on that pretty soon. This next week, I want to finish UV'ing and texturing the interior and figure out things like music, and fine tuning the placement of dancers and bros in the face. Additionally, I need to decide how the game is going to open up. I'm thinking a start where the player starts in the narrow hallway and has to pick up the needle from the wall before they can advance further.
 
+### PolyCount ###
 
+[Thread](https://polycount.com/discussion/205397/wip-forklift-critique)
+
+In this thread, a person wanted to challenge themselves and work through the entire modelling pipeline for a professional
+3D game asset. In this case, they chose to work on a pretty realistic forklift, based off a few reference images. To do the core modeling, they used Maya, and then to do the finer modeling like the steering wheel and chair, they sculpted using zbrush.
+
+Overall, the feedback from people has been positive and constructive. People are advising him to have a to-scale human model imported and placed next to the forklift, so that the creator can always have an idea of proper scale. Others are just complimenting and saying what the model reminds them of.
