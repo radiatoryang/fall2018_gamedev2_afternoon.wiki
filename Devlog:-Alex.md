@@ -57,3 +57,10 @@ Since the raycasting is working, the next step it to actually pick up the item(s
 
 
 I feel like I’m on the right track so far, and the mechanic feels almost ready (in a general sense, I’ll handle more of the fine-tuning after I start getting some of the models in). After I have the suitcase/scoring system worked out, I’ll be able to work on the checklist, which I’m confident I can have ready by Thursday since we have some extra time. I do feel like I have the scope worked out well enough, and I’m not stressed about the bulk of the work...yet.
+
+
+**Week Six**
+-I viewed a post by Josh Herring that showcased environment design in a couple different settings (fantasy, cyberpunk, futuristic). I don’t know what they used to make it. 
+-A lot of the feedback centered around the way lighting was affecting composition. 
+This (as well as the architecture of their buildings) were seen as too “even”, and in some cases, too clean. Although a lot of the lights in their futuristic setting were placed in different spots on assorted screens, fixtures, and vehicles, they were a similar brightness that caused everything to feel glossed over and static. As a result viewer’s attention was never really drawn to any single spot, and the composition as a whole felt dull and lacking something.
+-Another critique I enjoyed was a point about making scenes more lifelike. One commenter noted that (for the futuristic scene again), there didn’t have to be large vehicles and flashy Futuristic things to make it appear lived in. Rather, the smaller details like “spinning ventilation fans, leaking water, and steam coming from a pipe” could add just as much, if not more, characterization.
