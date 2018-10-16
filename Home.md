@@ -66,6 +66,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Emma: [Repo](https://github.com/rainekind/gamedev-dndice) || [Prototype](https://rainekind.itch.io/prototype-3)
 - Teague: [Repo](https://github.com/teaguefcs/IntermediateDevMidterm) [Prototype](https://teague.itch.io/midterm-milestone-3)
 - McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); [Prototype 3](https://mckennaflanagan.itch.io/adventure-landing-week-03)
+- Oliver: (GitHub Repo) https://github.com/trans-osaurus/gamedev_midterm || prototype: https://trans-osaurus.itch.io/midterm-milestone2 (password: corgi2)
 
 
 ***
