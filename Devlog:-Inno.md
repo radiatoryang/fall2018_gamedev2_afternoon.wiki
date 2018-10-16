@@ -57,3 +57,8 @@ You can talk to a few family members, but it really is about feeling lonely and 
 *what will be hard to make? foresee any difficulties? what do you need to learn to do?
 
 Because it's meant for my grandma I want it to be as hard as a walking sim, so not really hard at all.  It's more about choosing the right dialogue to talk to the family members.
+
+### 3D Modeling Thread
+https://polycount.com/discussion/200434/wip-3d-elesett
+
+I really loved the 3D modeling process behind this one because every time they changed their rendering technique it completely changed how you looked at the model.  They were going for a very intricate dark souls inspired design with the armor which was based off several references to ornate french armors.  They changed how it was designed after they went back and shaped the armors to be more orthogonal and round.  The big part that I loved was how they remade the mosquitoes.  SO much of the model changes when they added the texture, what I originally thought was copper immediately became thick hide with the inclusion of molted insect flesh art.
