@@ -65,6 +65,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Connor: [Repo](https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm)
 - Emma: [Repo](https://github.com/rainekind/gamedev-dndice)
 - Teague: [Repo](https://github.com/teaguefcs/IntermediateDevMidterm) [Prototype](https://teague.itch.io/midterm-milestone-3)
+- McKenna: [GitHub Repo](https://github.com/jilllsandwich/gamedev_midterm_2018); Prototype 3
 
 
 ***
