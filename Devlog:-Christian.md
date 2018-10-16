@@ -55,3 +55,5 @@ Week 6:
 -The asset made was a large suit of armor and a few weapons. There was a lot of complex texturing that became more present as he developed his models. He added cloths and fabrics as well as he continued through his development.
 
 -Most of the feedback was involving the level of detail and the backgrounds. The most important feed back was about color choices and level of detail, including the right amount of detail without it being too distracting.
+
+https://polycount.com/discussion/200434/wip-3d-elesett
