@@ -61,6 +61,8 @@ I feel like I’m on the right track so far, and the mechanic feels almost ready
 
 **Week Six**
 
+https://polycount.com/discussion/192208/josh-herring-environment-art-workthread
+
 I viewed a post by Josh Herring that showcased environment design in a couple different settings (fantasy, cyberpunk, futuristic). I don’t know what they used to make it. 
 
 A lot of the feedback centered around the way lighting was affecting composition. 
