@@ -76,3 +76,17 @@ The biggest issue is probably going to be modelling it all, but I need the Maya 
 I most feel what he mentioned about not being able to estimate tasks. I'm working on a game with a released build and devlog everyday of October and its made me realize just how long something simple could take if you force yourself to be done with it in a single day.
 
 This week I spent a while "researching" so now I have a better feel for how the player should move and react to obstacles. I also spent a bit of time on the dialogue. All the main features are in, now it's a matter of fine-turning their implementation and making everything look and feel nicer. Over the next few days I'm planning on making the obstacle generation not be as annoying and to include better responses for dialogue. Probably the biggest hassle is going to be making the 3d models for everything, but I had some rough sketches of how I want everything to look, so hopefully they can all work out well.
+
+# Week 6
+
+## Polycount??
+
+### [Thread](https://polycount.com/discussion/200434/wip-3d-elesett)
+
+### What kind of 3D asset did they make? What techniques did they use to make it?
+
+So this guy spent most of the thread making incredibly detailed models of a knight in armor and a bug. While he supposedly had most of the design done in the first couple days, he still managed to spend an incredibly long amount of time just fleshing it out. Like, I thought it would be done and then he would come up with something that was even more detailed. He eventually started using Fibermesh to get fur in, which just took the whole thing to the next level. 
+
+### What kind of feedback are they getting? What was the most important feedback?
+
+Despite this guy constantly saying he wants comments and criticism, he doesn't really respond super well to it? Someone asks him to get better colors/contrast and he just like... argues with them instead. He does respond well to criticism not in the thread, but this very well could have just been him noting his own stuff about how the proportions of the character were off at the joints. I mean, he was right, and he fixed it, so that's what matters, right? However, looking at his 'final' model, I can't help but think that the colors/contrast is just a bit off.
