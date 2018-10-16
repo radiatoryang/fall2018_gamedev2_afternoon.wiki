@@ -59,7 +59,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Sisa: [Repo](https://github.com/SisaChiang/GameDev18-Midterm-Project) [Prototype](https://sisa-chiang.itch.io/midterm-project-prototype3)
 - Jon [Prototype](https://jonp.itch.io/midterm-week1), [REPO](https://github.com/JonBPoulter/Midtern-Project_IntGameDev)
 - Kevin: [[GitHub Repo]](https://github.com/keving9871/KevinsIntermediateGameDevMidterm) [[Prototype]](https://kevingarcia.itch.io/manual-transmission-sucks)
-- Connor: [Repo](https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm); [Itch.io] (https://connor-allen-kilpatrick.itch.io/midterm-wip)
+- Connor: [Repo](https://github.com/connorallenkilpatrick/Int-Game-Dev-Midterm); [Itch.io](https://connor-allen-kilpatrick.itch.io/midterm-wip)
 - Inno [Prototype](https://innoart.itch.io/transit-prototype-0342) password: 1234;  [Github Repo](https://github.com/williamchendev/Transit)
 - Nick: [Github](https://github.com/NickChirico/midterm_cook) / [itch.io](https://nickchirico.itch.io/midterm-prototype)
 - Alex: [Repo](https://github.com/Alexandra-Lu/gamedev_midterm_2018) [Prototype](https://alexandralu.itch.io/midterm)
