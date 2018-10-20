@@ -1,4 +1,17 @@
 ## Devlog_06
+10 PRINT
+
+What is the difference between platform studies and critical code studies?
+* CCS is the application of critical theory and hermeneutics to the interpretation of computer source code; it's a set of methodologies for the exegesis of code. It uses source code to enter discussion about the technological object in its fullest context.
+* On the other hand, platform studies focuses more on the lower computational levels on which the code runs (aka hardware/operating system, virtual machines). Helps show how concepts of computing are embodied in particular platforms and how it influences creative production across all code and software for a particular system.
+
+In the “RND(1)” in 10PRINT, What does the “1” do?
+* RND gives a random number from 0-1, but when it's given a positive value as an argument, it will always produce the same result. Therefore, the pattern produced by 10PRINT will always look the same.
+
+What does the 10PRINT result resemble? How would you use it for a game?
+* It creates a complex looking pattern that is always the same, and runs until the user stops it. Maybe this can be used for randomness in game, such as procedural generation, or things that need to repeat in patterns.
+
+## Devlog_06
 [POLYCOUNT THREAD](https://polycount.com/discussion/203009/finished-cyberpunk-skater-gal)
 
 What kind of 3D asset did they make? What techniques did they use to make it?
