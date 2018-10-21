@@ -69,3 +69,14 @@ The most interesting thing I saw them make was the room itself, which had a lot 
 
 ### What kind of feedback are they getting? What was the most important feedback?
 Unfortunately, the OP did not get a lot of feedback from the community, it was mostly from outside sources. I believe the most important feedback talked about was about the lighting, where they were using to much blue hues and yellow hues for lighting, whereas it should have been mostly green. 
+
+# Devlog 7: 10PRINT
+
+### What is the difference between platform studies and critical code studies?
+Critical code studies (or CCS)  is the application of critical theory and hermeneutics to the interpretation of computer source code 
+Platform studies interprets computer code is approached as a cultural text reflecting the history and social context of its creation.
+
+### In the “RND(1)” in 10PRINT, What does the “1” do?
+
+### What does the 10PRINT result resemble? How would you use it for a game?
+The 10Print result looks like intricate pattern or maze of some sort. In games, it can be used for procedural generation, mazes, etc. 
