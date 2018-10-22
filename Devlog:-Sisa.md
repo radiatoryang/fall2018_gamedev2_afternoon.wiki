@@ -1,3 +1,9 @@
+**//10_PRINT Introduction**
+
+1. The different between platform studies and critical studies is 
+
+---
+
 **// 3D Art Showcase Critique**
 
 The thread I read : https://polycount.com/discussion/196817/wip-scifi-renaissance-dude-and-dog
