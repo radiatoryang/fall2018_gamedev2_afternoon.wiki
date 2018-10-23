@@ -1,6 +1,11 @@
 **//10_PRINT Introduction**
 
-1. The different between platform studies and critical studies is 
+1. The different between platform studies and critical studies
+- Platform studies focuses on the lower computational levels, the platforms on which code runs. 
+- critical studies more of a fundamental relationship between the formal workings of code and the cultural implications and reception of that code.
+2. "RND(1)" in 10PRINT, what does 1 do
+
+3. What does 10PRINT result resemble, how would you use it for a game
 
 ---
 
