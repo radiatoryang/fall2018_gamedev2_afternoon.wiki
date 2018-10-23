@@ -13,7 +13,7 @@ From this quote, we can figure out that 1 represents an integer that generates a
 
 > What does the 10PRINT result resemble? How would you use it for a game?
 
-It's maze-like, almost a zig-zag? The way it fills up the screen as it's being drawn could be used as some kind of level transition, or some kind of attack, like in the Mother series. Actually yeah, it looks real similar to the effect when PSI is used, as it's mostly geometric shapes and patterns.
+It's maze-like, almost a zig-zag? The way it fills up the screen as it's being drawn could be used as some kind of level transition, or some kind of attack, like in the Mother series. Actually yeah, it looks real similar to the effect when PSI is used, as it's mostly geometric shapes and patterns. Wave form degenerate mapping.
 
 # Dev Log 06: "Polycount"
 
