@@ -1,5 +1,20 @@
 Sup.
 
+# Dev Log 07: 
+
+> What is the difference between platform studies and critical code studies?
+
+Platform studies focuses on the lower computational levels of programming (hardware system, operating system, virtual machines) on which code runs, while critical Code Studies (CCS) is the application of critical theory and hermeneutics to the interpretation of computer source code.
+
+> In the “RND(1)” in 10PRINT, What does the “1” do?
+
+"When RND is given any positive value (such as this 1) as an argument, it produces a number using the current seed. This means that when RND(1) is invoked immediately after startup, or before any other invocation of RND, it will always produce the same result: 0.185564016."
+From this quote, we can figure out that 1 represents an integer that generates a seed that the code uses.
+
+> What does the 10PRINT result resemble? How would you use it for a game?
+
+It's maze-like, almost a zig-zag? The way it fills up the screen as it's being drawn could be used as some kind of level transition, or some kind of attack, like in the Mother series. Actually yeah, it looks real similar to the effect when PSI is used, as it's mostly geometric shapes and patterns.
+
 # Dev Log 06: "Polycount"
 
 https://polycount.com/discussion/45118/tell-me-how-badly-my-portfolio-sucks
