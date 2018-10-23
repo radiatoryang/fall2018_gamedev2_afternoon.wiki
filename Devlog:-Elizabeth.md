@@ -78,5 +78,7 @@ Platform studies interprets computer code is approached as a cultural text refle
 
 ### In the “RND(1)” in 10PRINT, What does the “1” do?
 
+When RND is given any positive value (such as this 1) as an argument, it produces a number using the current seed. This means that when RND(1) is invoked immediately after startup, or before any other invocation of RND, it will always produce the same result: 0.185564016
+
 ### What does the 10PRINT result resemble? How would you use it for a game?
 The 10Print result looks like intricate pattern or maze of some sort. In games, it can be used for procedural generation, mazes, etc. 
