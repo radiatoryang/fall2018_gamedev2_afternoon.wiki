@@ -72,6 +72,7 @@ Another critique I enjoyed was a point about making scenes more lifelike. One co
 
 
 **Week Seven**
+
 Critical Code Studies (CCS) is the application of critical theory to the interpretation of computer source code.  Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating system, virtual machines) on which code runs.
 
 Giving a positive value to RND as an argument results in producing the same result every time it’s invoked. 
