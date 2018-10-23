@@ -108,3 +108,9 @@ This person made a hero concept for Overwatch. They closely followed a reference
 _What kind of feedback are they getting? What was the most important feedback?_
 
 They are getting lots of in depth feedback on making sure they closely match the model to Blizzard's aesthetic. The most important feedback is on how the modeler is handling the scars and scar tissue. The modeler is making the tissue recede to much that it looks like a chunk of flesh is missing, but people suggest follow Ginaud's methods closely.
+
+**Devlog 7**
+
+_What is the difference between platform studies and critical code studies?_
+
+I can't access it
