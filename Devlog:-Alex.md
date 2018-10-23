@@ -69,3 +69,12 @@ A lot of the feedback centered around the way lighting was affecting composition
 This (as well as the architecture of their buildings) were seen as too “even”, and in some cases, too clean. Although a lot of the lights in their futuristic setting were placed in different spots on assorted screens, fixtures, and vehicles, they were a similar brightness that caused everything to feel glossed over and static. As a result viewer’s attention was never really drawn to any single spot, and the composition as a whole felt dull and lacking something.
 
 Another critique I enjoyed was a point about making scenes more lifelike. One commenter noted that (for the futuristic scene again), there didn’t have to be large vehicles and flashy Futuristic things to make it appear lived in. Rather, the smaller details like “spinning ventilation fans, leaking water, and steam coming from a pipe” could add just as much, if not more, characterization.
+
+
+**Week Seven**
+Critical Code Studies (CCS) is the application of critical theory to the interpretation of computer source code.  Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating system, virtual machines) on which code runs.
+
+Giving a positive value to RND as an argument results in producing the same result every time it’s invoked. 
+
+10PRINT produces a pattern that always looks the same and runs until the user stops it. 
+It can be used for procedural generation in games.
