@@ -113,4 +113,14 @@ They are getting lots of in depth feedback on making sure they closely match the
 
 _What is the difference between platform studies and critical code studies?_
 
-I can't access it
+Critical code studies is the application of critical theory and hermeneutics to the interpretation of computer source code Platform studies interprets computer code is approached as a cultural text reflecting the history and social context of its creation.
+
+Critical code studies is the theory behind for example, how a code works in general. Platform studies is specific to a language.
+
+_In the “RND(1)” in 10PRINT, What does the “1” do?_
+
+The 1 is a parameter. The RND is generating a number and the 1 gives a specific number.
+
+_What does the 10PRINT result resemble? How would you use it for a game?_
+
+It reflects a maze and could be used to create intricate and new patterns. 
