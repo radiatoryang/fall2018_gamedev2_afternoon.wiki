@@ -90,3 +90,18 @@ So this guy spent most of the thread making incredibly detailed models of a knig
 ### What kind of feedback are they getting? What was the most important feedback?
 
 Despite this guy constantly saying he wants comments and criticism, he doesn't really respond super well to it? Someone asks him to get better colors/contrast and he just like... argues with them instead. He does respond well to criticism not in the thread, but this very well could have just been him noting his own stuff about how the proportions of the character were off at the joints. I mean, he was right, and he fixed it, so that's what matters, right? However, looking at his 'final' model, I can't help but think that the colors/contrast is just a bit off.
+
+# Week 7
+
+## 10Print
+
+### What is the difference between platform studies and critical code studies?
+
+Platform studies focuses on lower computation levels (what hardware the code is run on), while critical code studies focuses on interpreting the code itself through critical theory and hermeneutics.
+### In the “RND(1)” in 10PRINT, What does the “1” do?
+
+It is the seed that the RND function uses to generate pseudo-random functions. It is why the code generates the same order of characters each time it is run.
+### What does the 10PRINT result resemble? How would you use it for a game?
+
+It's a labyrinth! You could definitely use it to make a sort of maze for the player to explore, although they would be pretty upset with the current iteration considering there's not something curating the content. Some application of cellular automata could make the maze feel a lot better, honestly.
+
