@@ -4,8 +4,10 @@
 - Platform studies focuses on the lower computational levels, the platforms on which code runs. 
 - critical studies more of a fundamental relationship between the formal workings of code and the cultural implications and reception of that code.
 2. "RND(1)" in 10PRINT, what does 1 do
+- RND(1) in 10PRINT that gives an random number between 0 and 1 as an argument. Which mean when it runs RND(1) after start up and before other "RND" it will always give the same result. Therefore, the pattern provided by 10PRINT, before any other invocation of RND, it will always produce the same result.
 
 3. What does 10PRINT result resemble, how would you use it for a game
+- 10PRINT will result in the same complex pattern every time it runs, until some other actions it's being conducted. Therefore, if use it for a game, it might be helpful to apply on things that we want to spawn every time, or random actions that need to be run.
 
 ---
 
