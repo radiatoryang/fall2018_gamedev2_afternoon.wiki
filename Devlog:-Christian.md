@@ -57,3 +57,9 @@ Week 6:
 -Most of the feedback was involving the level of detail and the backgrounds. The most important feed back was about color choices and level of detail, including the right amount of detail without it being too distracting.
 
 https://polycount.com/discussion/200434/wip-3d-elesett
+
+Week 7: 
+
+-Critical Code Studies is the application of critical theory and hermeneutics of source codes. Platform studies focus on lower computational levels and the hardware that which code runs.
+-The one is the seed for the random value
+-It creates a maze of backslashes and slashes.
