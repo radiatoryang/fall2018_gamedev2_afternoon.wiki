@@ -1,14 +1,10 @@
 ## 10PRINT
 "Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating
-system, virtual machines) on which code runs."
-
-"Critical Code Studies (CCS) is the application of critical theory and hermeneutics to the interpretation of computer source code ... CSS uses the source code as a means of entering into discussion about the technological object in its fullest context." CSS appears to be in many ways a cultural study of code.
-
-Platform studies focuses on the platforms that code is run on while critical code studies looks at the source code. Although they are different approaches, they are both mentioned as tools used in 10PRINT and appear to have similar goals.
+system, virtual machines) on which code runs." On the other hand, "Critical Code Studies (CCS) is the application of critical theory and hermeneutics to the interpretation of computer source code ... CSS uses the source code as a means of entering into discussion about the technological object in its fullest context." CSS appears to be in many ways a cultural study of code. Platform studies focuses on the platforms that code is run on while critical code studies looks at the source code. Although they are different approaches, they are both mentioned as tools used in 10PRINT and appear to have similar goals.
 
 The "1" in RND(1) provides a seed for the random function to use. This makes the "random" output of the function consistent every time. This is true for every instance afterwards as well.
 
-The 10PRINT result resembles a maze.
+The 10PRINT result resembles a maze, but there is no start, end, or solution. Something like it could be used to randomly generate a level, randomly placing different tiles or terrain to fill an entire map.
 
 ## Polycount 3D Art Showcase and Critiques
 
