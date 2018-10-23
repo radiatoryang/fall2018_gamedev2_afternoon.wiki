@@ -1,4 +1,4 @@
-## Devlog_06
+## Devlog_07
 10 PRINT
 
 What is the difference between platform studies and critical code studies?
