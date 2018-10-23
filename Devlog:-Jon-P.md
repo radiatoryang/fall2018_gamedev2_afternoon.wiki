@@ -81,4 +81,18 @@ They made a lighthouse that is placed within the middle of a body of water. Fide
 
 They got very constructive and positive feedback. Usually stating one aspect they liked about their piece and another that they would change or work on. The comments gave specific reasons for the changes they proposed, after looking at the image again they were all mostly valid. As well Fideorubio responded with their changes to the piece and the commenters continued to respond.
 
+7.
+**What is the difference between platform studies and critical code studies?**
+
+Platform Studies looks at the hardware and other equipment that the code is run on. While critical code studies looks at the code that enables these various pieces of hardware and equipment to run their software.
+  
+**In the “RND(1)” in 10PRINT, What does the “1” do?**
+
+The one provides a consistent value at runtime and there after that will be added to 205.5. This is to invoke rounding 205.5 + RND(1) to either 205 or 206 depending if the result is greater that 205.5 but less than 206.5. This is translated through PRINT  to draw (/) (\) for 205 and 206 respectively.
+
+**What does the 10PRINT result resemble? How would you use it for a game?**
+
+It resembles a maze, background or loading screen. This could be used for any of those reasons but, creating a procedural maze might be the best option. 
+
+
 
