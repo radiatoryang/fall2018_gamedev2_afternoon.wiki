@@ -43,3 +43,11 @@ In this thread, a person wanted to challenge themselves and work through the ent
 3D game asset. In this case, they chose to work on a pretty realistic forklift, based off a few reference images. To do the core modeling, they used Maya, and then to do the finer modeling like the steering wheel and chair, they sculpted using zbrush.
 
 Overall, the feedback from people has been positive and constructive. People are advising him to have a to-scale human model imported and placed next to the forklift, so that the creator can always have an idea of proper scale. Others are just complimenting and saying what the model reminds them of. It definitely seems like the scaling model advice seems to be the most helpful, and others are commenting seconding the original comment, advising the same.
+
+### 10 PRINT ###
+
+The difference between Platform Studies and Critical Code Studies is most aptly described by their difference in scope and specificity. Platform studies dives into the lower computational aspects of the platforms that specific programs are developed for and run on. Critical Code Studies, however, combines several difference methodologies to look at pieces of code in the fullest context possible. In the words of the authors, it is "the application of critical theory and hermeneutics to the interpretation of computer source code."
+
+The 1 in RND(1) produces a random number based on the seed. Which mean if RND runs after startup, it will always produce the same first value: 0.1855..... This means that the output of 10 PRINT is actually always the same? I think... still a little bit confused here.
+
+The output of 10 PRINT is a procedurally generated maze made from consecutive lines of the '\' and '/' characters next to each other. It works specifically well for the commodore 64 terminal font, because these characters take up the entire height of each line, and there is little to no leading in commodore 64 text. A maze like this could be used fro a roguelike type game that relies on a procedurally generated map to operate.
