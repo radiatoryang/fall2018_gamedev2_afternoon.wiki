@@ -85,4 +85,4 @@ It can be used for procedural generation in games.
 
 An esoland is esoteric programming language not usually understood by mainstream programmers, as it isn’t designed for serious functionality or use. 
 
-I really enjoy LOLCODE because not only is it baffling to me that someone created it, but since looking at code usually makes me want to drown myself, I think the absurdity of reading LOLCODE might actually be enough to offset my wish for death. JSFuck might be equally entertaining for the exact opposite reason. 
+I'm really amused by LOLCODE. Not only is it baffling to me that someone created it, but since looking at code usually makes me want to drown myself, I think the absurdity of reading LOLCODE might actually be enough to offset my wish for death. JSFuck might be equally entertaining for the exact opposite reason. 
