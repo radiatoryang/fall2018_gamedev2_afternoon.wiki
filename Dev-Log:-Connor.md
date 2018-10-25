@@ -1,6 +1,20 @@
 Sup.
 
-# Dev Log 07: 
+# Dev Log 08: "PORTS TO OTHER PLATFORMS"
+
+> Which of the ports do you like most? What does the book say about it?
+
+I like the Unicode Perl port the most. It's the closest looking one to the original, but it still has it's own quirk. Even though unicode perl doesn't support PETSCII characters, the ones it *can* use are really similar, but not quite. It's distinct enough to have it's own flavor, but it's still 10PRINT at the same time.
+
+> What is an "esolang"? What's the point of an esolang?
+
+
+
+> In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+
+
+
+# Dev Log 07: "10PRINT"
 
 > What is the difference between platform studies and critical code studies?
 
