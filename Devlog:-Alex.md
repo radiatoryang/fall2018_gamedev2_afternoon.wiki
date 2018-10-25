@@ -79,3 +79,10 @@ Giving a positive value to RND as an argument results in producing the same resu
 
 10PRINT produces a pattern that always looks the same and runs until the user stops it. 
 It can be used for procedural generation in games.
+
+
+**Week Eight**
+
+An esoland is esoteric programming language not usually understood by mainstream programmers, as it isn’t designed for serious functionality or use. 
+
+I really enjoy LOLCODE because not only is it baffling to me that someone created it, but since looking at code usually makes me want to drown myself, I think the absurdity of reading LOLCODE might actually be enough to offset my wish for death. JSFuck might be equally entertaining for the exact opposite reason. 
