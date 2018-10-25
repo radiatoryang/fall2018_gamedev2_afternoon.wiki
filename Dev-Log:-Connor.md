@@ -8,11 +8,11 @@ I like the Unicode Perl port the most. It's the closest looking one to the origi
 
 > What is an "esolang"? What's the point of an esolang?
 
-
+An esolang is an esoteric programming language, a computer programming language designed to experiment with weird ideas, to be hard to program in, or as a joke, rather than for practical use. The point is that there is no point. Esolangs are largely developed to be useless, by people with nothing better to do.
 
 > In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 
-
+The only serious language in the list was Piet, developed by David Morgan-Mar. Piet is distinct from the rest, because even though the way to operate the language is extremely esoteric, it creates a unique output, compared to the other languages which are just esoteric and create nothing unique.
 
 # Dev Log 07: "10PRINT"
 
