@@ -35,7 +35,7 @@ respond with 100-ish words
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-
+Andrew: [Player](https://sushismooth.itch.io/proc-gen-lab) / [Repository](https://github.com/sushismooth/nyu_vlambeerLab)
 
 
 
