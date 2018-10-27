@@ -124,3 +124,19 @@ The 1 is a parameter. The RND is generating a number and the 1 gives a specific 
 _What does the 10PRINT result resemble? How would you use it for a game?_
 
 It reflects a maze and could be used to create intricate and new patterns. 
+
+**Devlog 8**
+
+_Which of the ports do you like most? What does the book say about it?_
+
+My favorite port is the Unicode Perl port. The book says this Perl port uses the
+while construct to create an infinite loop. The condition of this loop prints
+either “/” or “\” at random. 
+
+_What is an "esolang"? What's the point of an esolang?_
+
+An esoteric programming language is a programming language designed to test the boundaries of computer programming language design, as a proof of concept, as software art, as a hacking interface to another language, or as a joke.
+
+_In this list of esolangs, which is your favorite / which is most interesting to you? Why?_
+
+Piet is my favorite and is the most interesting to me because the source code resembles abstract paintings.
