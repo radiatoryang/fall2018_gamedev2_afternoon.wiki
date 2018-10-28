@@ -1,5 +1,18 @@
+## Devlog_08
+10 PRINT: PORTS TO OTHER PLATFORMS
+
+Which of the ports do you like most? What does the book say about it?
+* I liked the Unicode Perl port of 10 PRINT because the characters overlapped, creating a more enclosed sense of a maze. There are no gaps between the slashes, like other ports or even the original 10 PRINT maze, so it actually looks like a maze. They did this by using characters 9585 and 9586 in Unicode to better approximate the PETSCII characters.
+
+What is an "esolang"? What's the point of an esolang?
+* A esoteric programming language is one designed to test the boundaries of computer programming language design as a proof of concept, a hacking interface to another language or even as a joke. It's not intended for mainstream programming or use and usability is rarely a goal. It's aim is to remove/replace conventional language features while still maintaining a language that is Turing-complete.
+
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+* I like all of the ones that use full words and sentences, like Shakespeare, Rockstar (song lrics), Arnoldc and FiM++ (My Little Pony). Code is generally thought of as very hard to read or understand, especially if you don't know the syntax, but these esolangs can be easily read by anyone who knows English (although they might not know what the code is doing). It just seems very ironic, and is really entertaining to read in general!
+
+
 ## Devlog_07
-10 PRINT
+10 PRINT: INTRO
 
 What is the difference between platform studies and critical code studies?
 * CCS is the application of critical theory and hermeneutics to the interpretation of computer source code; it's a set of methodologies for the exegesis of code. It uses source code to enter discussion about the technological object in its fullest context.
