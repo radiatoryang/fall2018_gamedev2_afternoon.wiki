@@ -1,3 +1,12 @@
+**//10_PRINT PORTS TO OTHER PLATFORMS**
+
+1. Which of the ports do you like the most? What does the book says about it? 
+2. What is an "esolang"? What's the point of an esolang?
+3. In this list of esolang, which is your favorite/which is most interesting to you? Why?
+
+
+---
+
 **//10_PRINT Introduction**
 
 1. The different between platform studies and critical studies
