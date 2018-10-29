@@ -37,7 +37,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 Andrew: [Player](https://sushismooth.itch.io/proc-gen-lab) / [Repository](https://github.com/sushismooth/nyu_vlambeerLab)
 
-Jess: [Prototype](https://jeyuzu.itch.io/flora-procgen-prototype) // [Repo](https://github.com/jessz987/nyu_vlambeerLab)
+Jess: [Prototype](https://jeyuzu.itch.io/flora-proc-gen-prototype) // [Repo](https://github.com/jessz987/nyu_vlambeerLab)
 
 
 
