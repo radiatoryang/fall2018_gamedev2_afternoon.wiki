@@ -84,7 +84,6 @@ When RND is given any positive value (such as this 1) as an argument, it produce
 The 10Print result looks like intricate pattern or maze of some sort. In games, it can be used for procedural generation, mazes, etc. 
 
 # Devlog 8: 10PRINT ch 25 "PORTS TO OTHER PLATFORMS" 
-respond with 100-ish words
 
 ### Which of the ports do you like most? What does the book say about it?
 
