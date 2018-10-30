@@ -46,6 +46,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Inno: [Prototype](https://innoart.itch.io/city-riot-generator) Password: 1234 // [GitHub Repo](https://github.com/williamchendev/nyu_vlambeerLab)
 - Nick: [Itch.io](https://nickchirico.itch.io/continent-gen) / [GitHub](https://github.com/NickChirico/nyu_vlambeerLab)
 - Alex: [Prototype](https://alexandralu.itch.io/procgenhw) [Repo](https://github.com/Alexandra-Lu/nyu_vlambeerLab)
+- Kevin: [Github](https://github.com/keving9871/nyu_vlambeerLab) , [Itch](https://kevingarcia.itch.io/procedual-suffering)
 
 ***
 ***
