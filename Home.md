@@ -40,6 +40,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Rowan: [Building Generator](https://rowanqueue.itch.io/building-gen) // [Repo](https://github.com/rowanqueue/nyu_vlambeerLab)
 - Mattias: [Road Gen](https://0x90ml.itch.io/simple-road-generator) // [Repo](https://github.com/bratzgirlxoxo/nyu_vlambeerLab)
 - Elizabeth: https://fransu.itch.io/beach-generator // [repo](https://github.com/fransku/MapGen) //password: nyu
+- Ariana: [HalloweenThing](https://alb886.itch.io/procgendemo) : [Repo](https://github.com/alb812/nyu_vlambeerLab)
 
 
 
