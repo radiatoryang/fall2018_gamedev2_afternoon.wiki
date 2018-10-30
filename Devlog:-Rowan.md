@@ -105,3 +105,17 @@ It is the seed that the RND function uses to generate pseudo-random functions. I
 
 It's a labyrinth! You could definitely use it to make a sort of maze for the player to explore, although they would be pretty upset with the current iteration considering there's not something curating the content. Some application of cellular automata could make the maze feel a lot better, honestly.
 
+# Week 8
+
+## 10Print Chapter 25
+
+### Which of the ports do you like most? What does the book say about it?
+
+The Unicode Perl port is the best simply due to the steep angle of the slashes. The book mentions that because you have to cast all the characters to Unicode, it runs slower than the ASCII version, but since we want to watch the maze generate in runtime, this could even be desirable in some cases.
+### What is an "esolang"? What's the point of an esolang?
+
+Esolangs are weird programming languages that are made for lots of reasons, but usually to point out something interesting/odd about programming itself or to comment on something in the world
+### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+
+Grass is honestly the best one I've ever used, just because of A E S T H E T I C. Also being able to just write a nonsense list of w's and v's and kinda know what they mean is pretty fun.
+
