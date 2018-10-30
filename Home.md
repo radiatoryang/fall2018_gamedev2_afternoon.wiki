@@ -42,6 +42,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Elizabeth: https://fransu.itch.io/beach-generator // [repo](https://github.com/fransku/MapGen) //password: nyu
 - Ariana: [HalloweenThing](https://alb886.itch.io/procgendemo) : [Repo](https://github.com/alb812/nyu_vlambeerLab)
 - Connor: 
+- Sisa: [Prototypr](https://sisa-chiang.itch.io/procedural-generation-seafood) ; [repo](https://github.com/SisaChiang/nyu_vlambeerLab)
 
 
 ***
