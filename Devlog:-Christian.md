@@ -63,3 +63,15 @@ Week 7:
 -Critical Code Studies is the application of critical theory and hermeneutics of source codes. Platform studies focus on lower computational levels and the hardware that which code runs.
 -The one is the seed for the random value
 -It creates a maze of backslashes and slashes.
+
+Week 8:
+
+The Unicode Perl is very visually interesting. Its maze like pattern is very unique.
+
+
+-An Esolang is a programing language designed to push limits in computer programming. They are esoteric, experimental languages to create innovative software design.
+
+-The concept of the shakespeare one is very funny because of the contrast between shakespere and coding. It would be difficult to use properly but would be worth it in the long term.
+
+
+
