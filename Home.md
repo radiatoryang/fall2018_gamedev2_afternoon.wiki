@@ -44,6 +44,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Connor: 
 - Sisa: [Prototype](https://sisa-chiang.itch.io/procedural-generation-seafood)//[repo](https://github.com/SisaChiang/nyu_vlambeerLab)
 - Inno: [Prototype](https://innoart.itch.io/city-riot-generator) Password: 1234 // [GitHub Repo](https://github.com/williamchendev/nyu_vlambeerLab)
+- Nick: [Itch.io](https://nickchirico.itch.io/continent-gen) / [GitHub](https://github.com/NickChirico/nyu_vlambeerLab)
 
 
 ***
