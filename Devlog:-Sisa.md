@@ -1,9 +1,13 @@
 **//10_PRINT PORTS TO OTHER PLATFORMS**
 
 1. Which of the ports do you like the most? What does the book says about it? 
-2. What is an "esolang"? What's the point of an esolang?
-3. In this list of esolang, which is your favorite/which is most interesting to you? Why?
+I like the PATH port. It looks like those written emojis that were created in japan such as : (ﾟ∀ﾟ) or (*´ω`)人(´ω`*) to me, kind of reminds me my childhood to some weird point. PATH uses ><^ ... etc to points out the directions and I also like how different kinds of PATH ports can have some references to notable artist, like Piet as Piet Mondrian in this two-dimensional platform.
 
+2. What is an "esolang"? What's the point of an esolang?
+Esolang is one of the computer programming language that is designed to be unique or experiment about weird ideas or as joke, rather than particular usage. 
+
+3. In this list of esolang, which is your favorite/which is most interesting to you? Why?
+I would say I like Piet the most, though I like Pikachu as well. I just simply admire Piet Mondrian as an artist but also I think it's really interesting to see art and program to be combined in this way. Though there is definitely more colors in the esolang Piet, it delivers the spirit of Piet quite good.
 
 ---
 
