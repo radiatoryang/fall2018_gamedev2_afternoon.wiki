@@ -43,6 +43,6 @@ As a preface, this chapter made absolutely no sense to me. Maybe I'm just tired,
 3. 10PRINT results in a mazelike thing, that we could very easily use in games for procedurally generating a maze or labyrinth.
 
 **Week Eight: HHHHHH**
-1. I know it's the first one, but I'm a fan of the Apple II port. I like the classy look of it, and I found it interesting how you have to piece it together differently because the characters aren't exactly adjacent. Maybe it's weird and niche, but there's something satisfying about the way they come together when complete.
+1. I know it's the first one, but I'm a fan of the Apple II port. I like the classy look of it, and I found it interesting how you have to piece it together differently because the characters aren't exactly adjacent. Maybe it's weird and niche, but there's something satisfying about the way they come together with a little gap. I think it's an objectively worse port, but it's still cute. The book considers it bad, though.
 2. Esolang means esoteric language. They were created as a way to subvert, challenge, and test the limits and conventions of programming language design. The point of them is social commentary, against conventional computer culture, and honestly, I dig it.
 3. I'm a fan of ArnoldC, because I've always been a fan of the old terrible Terminator movies. And the newer, still terrible ones. 
