@@ -40,3 +40,11 @@ Week Five
 	Last week I got NPC movement to work and also began plotting the game map out on paper before I started building things willy-nilly in Unity. Next is the most enjoyable part of game dev for me, which is playing in Maya. I plan to build simple Katamari-style people for the player character, father, and NPCs, as well as build anything for the world that can’t be done easily with Unity 3D primitives.
 
 	I’m under confident with my progress so far because I’m more of a visual person and despite understanding and reading code better than I ever have before, I still look at my game prototype with some disappointment in how it looks, but I think that this concern will fade as I build my game items in Maya and input them to make the game feel more like a game.
+
+
+
+***
+
+Week 09
+
+PATH is the most interesting port to me as it’s described as a “weird language that borrows from the conventions of Brainfuck and Befunge”, which if that doesn’t already convince you that this is a hell port then the next page of slashes, arrows, and parentheses will. An esolang is a purposefully difficult joke language used in computer programming, used for humor rather than actual compsci use. My favorite resoling by far is Arnoldc, which is just Arnold Schwarzenegger one-liners and must require a comprehensive knowledge of Schwarzenegger quotes in order to create any working code.
