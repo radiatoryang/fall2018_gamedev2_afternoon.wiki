@@ -51,3 +51,11 @@ The difference between Platform Studies and Critical Code Studies is most aptly 
 The 1 in RND(1) produces a random number based on the seed. Which mean if RND runs after startup, it will always produce the same first value: 0.1855..... This means that the output of 10 PRINT is actually always the same? I think... still a little bit confused here.
 
 The output of 10 PRINT is a procedurally generated maze made from consecutive lines of the '\' and '/' characters next to each other. It works specifically well for the commodore 64 terminal font, because these characters take up the entire height of each line, and there is little to no leading in commodore 64 text. A maze like this could be used fro a roguelike type game that relies on a procedurally generated map to operate.
+
+### 10 PRINT PORTS ###
+
+To be totally honest, I didn't really like any of the ports, especially the newer JS and Perl ports. Out of them all, the Apple 2 port was my favorite because it was the closest to the original. I mean, they even shared the same processor.
+
+An esolang is shorthand for an "esoteric language" or more specifically an esoteric programming language. Esolangs mainly exist to push or stretch the concept of a programming language as far as it can go. Some esolangs, like PATH, can produce outputs which can then be fed back into the interpreter/compiler as inputs, although often with vastly different results.
+
+Whitespace is my favorite of the esolangs listed on the site, as it serves a potential extra function besides just existing to "amuse and confuse," as stated in 10 PRINT. These programs could totally be hidden in other programs as mentioned, or obfuscated extremely easily. In a way they are obfuscation incarnate in the realm of programming languages.
