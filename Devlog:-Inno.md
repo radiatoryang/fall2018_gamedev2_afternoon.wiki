@@ -62,3 +62,10 @@ Because it's meant for my grandma I want it to be as hard as a walking sim, so n
 https://polycount.com/discussion/200434/wip-3d-elesett
 
 I really loved the 3D modeling process behind this one because every time they changed their rendering technique it completely changed how you looked at the model.  They were going for a very intricate dark souls inspired design with the armor which was based off several references to ornate french armors.  They changed how it was designed after they went back and shaped the armors to be more orthogonal and round.  The big part that I loved was how they remade the mosquitoes.  SO much of the model changes when they added the texture, what I originally thought was copper immediately became thick hide with the inclusion of molted insect flesh art.
+
+### Esolangs & Ports
+I liked the Apple 2 port because the lines look curved and it has a very nice type face that brings out the shape of the maze.  The gradient effect and dithering is great.  In order to port 10print to the pc, the characters had to be changed because the character indexes needed to like walls, explaining why there are curved lines in the program.
+
+An esoteric language is a language meant to challenge what programming has to look like.  They're fringe experiments into how code is structured and sometimes start off as inside jokes but then grow into small subcultures.  Brainf#ck has an interesting way of conveying minimalism through abstract code syntax that makes it impossible to read.  While not designed to be widely use, they're important to how code evolves and getting us to be appreciative of the languages meant foe wised spread
+
+I definitely love ArnoldC, I don't really know that much about terminator and I never really knew that much abut Arnold Schwarzenegger, but I absolutely love the novelty of watching people groan when I tell them I made anything in ArnoldC.
