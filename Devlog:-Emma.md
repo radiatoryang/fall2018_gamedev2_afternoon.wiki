@@ -41,3 +41,8 @@ As a preface, this chapter made absolutely no sense to me. Maybe I'm just tired,
 1. From what I was able to get or guess, platform studies is a broader cultural study of coding and the platforms code is run on, and how that changes and contributes to our culture. In contrast, critical code studies looks directly into the code that is written, rather than the practice of coding, and zeroes in on the tiny little pieces that make up code as well as how those exist in a cultural context.
 2. The "1" somehow makes the RND (random number between 0 and 1) produce the same result every time. I read over the paragraph a bunch of times and didn't get it, but that's my guess.
 3. 10PRINT results in a mazelike thing, that we could very easily use in games for procedurally generating a maze or labyrinth.
+
+**Week Eight: HHHHHH**
+1. I know it's the first one, but I'm a fan of the Apple II port. I like the classy look of it, and I found it interesting how you have to piece it together differently because the characters aren't exactly adjacent. Maybe it's weird and niche, but there's something satisfying about the way they come together when complete.
+2. Esolang means esoteric language. They were created as a way to subvert, challenge, and test the limits and conventions of programming language design. The point of them is social commentary, against conventional computer culture, and honestly, I dig it.
+3. I'm a fan of ArnoldC, because I've always been a fan of the old terrible Terminator movies. And the newer, still terrible ones. 
