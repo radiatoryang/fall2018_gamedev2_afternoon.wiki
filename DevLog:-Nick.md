@@ -70,3 +70,10 @@ This artist (name Ryusaki) made a sci-fi spaceship corridor - a hallway decked o
 2. The "1" in "RND(1)" is the argument passed to the RND "method" so to speak. RND receives any positive integer as its argument (or parameter) which it uses to calculate a "random" number based on its algorithm. It is mentioned that RND(1) yields 0.185564016.
 
 3. 10PRINT on run creates a 'maze' out of slashes/backslashes on the screen. The size of the maze/differing variables is dependent on the seed given as an argument, which again is the positive integer given to the RND() function. This 10PRINT function could be used in a game, probably mostly for aesthetic purposes, but it presents a feeling of old technology though the artwork. I could see it being used as a background perhaps or some similar aesthetic element for a game like VVVVVV whose art style matches this old hash computer layout. 
+
+# Devlog 8
+**10PRINT / esolang**
+
+1. Of the 10PRINT ports listed, I like the look of the Unicode Perl port the best. Unlike some of the other ports, the Perl port is created in a similar fashion to the original 10PRINT since Perl's chr function is similar to the CHR$ in Basic. It chooses randomly between the two characters representing slash and backslash. The Perl port looks the best since the slashes are actually connected vertically and horizontally, as opposed to the other monospaced, unicode language methods. 
+2. An esolang, or "esoteric language" in programming is made to test the boundaries of another programming language as proof of concept, to utilize and manipulate the output to produce art, or just to see what the language can do. I imagine the 10PRINT function, since it does fit this criteria of making computer/ascii art, it would be interesting to see how a procedural generated ascii field looks in some eso lang. 
+3. I really like the idea of the Rockstar language, in which basically is written so lines of code appear as long lyrics you might hear from an 80's rock group. A lot of it just comes down to just naming variables certain nouns, but the fact alone that this exists is very funny and interesting.  
