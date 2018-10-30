@@ -41,7 +41,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Mattias: [Road Gen](https://0x90ml.itch.io/simple-road-generator) // [Repo](https://github.com/bratzgirlxoxo/nyu_vlambeerLab)
 - Elizabeth: https://fransu.itch.io/beach-generator // [repo](https://github.com/fransku/MapGen) //password: nyu
 - Ariana: [HalloweenThing](https://alb886.itch.io/procgendemo) : [Repo](https://github.com/alb812/nyu_vlambeerLab)
-- Connor: 
+- Connor: [Itch.io]; [GitHub](https://github.com/connorallenkilpatrick/nyu_vlambeerLab)
 - Sisa: [Prototype](https://sisa-chiang.itch.io/procedural-generation-seafood)//[repo](https://github.com/SisaChiang/nyu_vlambeerLab)
 - Inno: [Prototype](https://innoart.itch.io/city-riot-generator) Password: 1234 // [GitHub Repo](https://github.com/williamchendev/nyu_vlambeerLab)
 - Nick: [Itch.io](https://nickchirico.itch.io/continent-gen) / [GitHub](https://github.com/NickChirico/nyu_vlambeerLab)
