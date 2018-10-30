@@ -49,6 +49,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Kevin: [Github](https://github.com/keving9871/nyu_vlambeerLab) , [Itch](https://kevingarcia.itch.io/procedual-suffering)
 - Teague: [Itch](https://teague.itch.io/procedural-gen), [Github](https://github.com/teaguefcs/nyu_vlambeerLab)
 - Christian: [Github](https://github.com/HaveACookie/nyu_vlambeerLab), [Itch](https://haveacookie.itch.io/procjenlab)
+- Emma: [Itch; password: proc](https://rainekind.itch.io/dont-look-at-me-procgen-exercise) || [Github](https://github.com/rainekind/nyu_vlambeerLab)
 ***
 ***
 <!--
