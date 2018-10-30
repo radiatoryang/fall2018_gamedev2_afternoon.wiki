@@ -1,4 +1,11 @@
-## 10PRINT
+## 10PRINT CH. 25
+My favorite port of the 10 Print line is the Unicode Perl port mostly because the unicode characters allow the lines to exactly touch unlike the slashes and backslashes that were used in most of the other ports. The book mentioned that the use of the unicode characters usually would return an error message, but by adding an exception statement, the program is able to run perfectly.
+
+Esolangs are "programming language(s) designed to test the boundaries of computer programming language design." 
+
+My favorite esolang is "Brainfuck" because of its minimalism. Also, since it uses only 8 distinct characters, it seems like an especially challenging language to design.
+
+## 10PRINT CH. 10
 "Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating
 system, virtual machines) on which code runs." On the other hand, "Critical Code Studies (CCS) is the application of critical theory and hermeneutics to the interpretation of computer source code ... CSS uses the source code as a means of entering into discussion about the technological object in its fullest context." CSS appears to be in many ways a cultural study of code. Platform studies focuses on the platforms that code is run on while critical code studies looks at the source code. Although they are different approaches, they are both mentioned as tools used in 10PRINT and appear to have similar goals.
 
