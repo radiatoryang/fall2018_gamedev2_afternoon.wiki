@@ -48,7 +48,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Alex: [Prototype](https://alexandralu.itch.io/procgenhw) [Repo](https://github.com/Alexandra-Lu/nyu_vlambeerLab)
 - Kevin: [Github](https://github.com/keving9871/nyu_vlambeerLab) , [Itch](https://kevingarcia.itch.io/procedual-suffering)
 - Teague: [Itch](https://teague.itch.io/procedural-gen), [Github](https://github.com/teaguefcs/nyu_vlambeerLab)
--Christian: [Github](https://github.com/HaveACookie/nyu_vlambeerLab)
+- Christian: [Github](https://github.com/HaveACookie/nyu_vlambeerLab), [Itch](https://haveacookie.itch.io/procjenlab)
 ***
 ***
 <!--
