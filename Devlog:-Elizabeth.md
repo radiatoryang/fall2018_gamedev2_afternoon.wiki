@@ -88,9 +88,12 @@ respond with 100-ish words
 
 ### Which of the ports do you like most? What does the book say about it?
 
+The Unicode Perl port looks like my grandmother's kitchen backsplash. It's the most unique one out the the other ports, and it certainly catches my eye as I wonder around the pattern like a maze.
 
 ### What is an "esolang"? What's the point of an esolang?
 
+Esolangs are programming languages designed to be weird and interesting, pushing the boundaries of computer programming. It does not have practical use compared to other languages, but it's proving a concept that software can be art or making statements about language design.
 
 ### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 
+I like brainfuck because of the concept, and I would learn it just to mess with people. But maybe learning it itself is how the creator is messing with us. 
