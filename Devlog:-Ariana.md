@@ -33,3 +33,8 @@
 * In the text, critical code studies is referred to as the application of critical theory and hermeneutics to the interpretation of the computer source code. It is a set of methodologies of the exegesis of code, and involves reading code closely with sustained and rigorous attention. Platform studies on the other hand, focuses on the platforms where code runs. 
 * The "1" in "RND(1)" produces a number using the current seed, and the one it produces is always the same result of "0.185564016."
 * The 10PRINT result resembles a complex maze. I could definitely see it being used to generate a maze for a space the players have to navigate through. It seems like it makes life easier for the developers as they don't have to manually build each and every single maze for each level. 
+
+# Devlog: Week 8 
+* The port that I like the most is is the Unicode Perl, simply because I like the aesthetic of it. It actually looks like a maze, and unlike the others, it doesn’t feel like a bunch of slashes, even though it really is. The proximity of the lines really helps it stand out from the others. The book says it uses the numbers 9585 and 9586 to approximate the PETSCII characters. 
+* An esolang is a programming language designed to test the boundaries of computer programming language design. It can be used as a proof of concept, software art, a hacking interface to another language, or even as a joke. 
+* My favorite out the list of esolangs is the Shakespeare one. It’s just extremely amusing of me to see Shakespeare applied to code of all things, and I’m pretty sure there are some hilarious and creative implements based on what I saw as examples. Sure, if I were to decipher it I’d go insane, but I don’t have to, therefore I can enjoy it for what it is. 
