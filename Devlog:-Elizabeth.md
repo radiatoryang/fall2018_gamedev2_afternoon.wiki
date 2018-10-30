@@ -96,4 +96,4 @@ Esolangs are programming languages designed to be weird and interesting, pushing
 
 ### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 
-I like brainfuck because of the concept, and I would learn it just to mess with people. But maybe learning it itself is how the creator is messing with us. 
+I like brainfuck because of the concept, and I would learn it just to mess with people. But maybe learning it itself is how the creator is messing with us??
