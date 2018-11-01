@@ -1,5 +1,13 @@
 Sup.
 
+# Dev Log 09: "What do Prototypes Prototype?"
+
+what type of prototype is example 2, and why?
+
+what type of prototype is example 10, and why?
+
+what kind of prototype are you making for the final project, and why?
+
 # Dev Log 08: "PORTS TO OTHER PLATFORMS"
 
 > Which of the ports do you like most? What does the book say about it?
