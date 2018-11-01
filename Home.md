@@ -40,7 +40,7 @@ HOMEWORK GOES BELOW HERE
 ## Week 09, Final milestone 1, due Nov 6
 
 ### final project prep and prototyping
-go to our class wiki page ["LAB: starting your final project"](https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Starting-your-Final-Projectt)
+go to our class wiki page ["LAB: starting your final project"](https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Starting-your-Final-Project)
 
 ### devlog 10, "What Do Prototypes Prototype?"
 read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
