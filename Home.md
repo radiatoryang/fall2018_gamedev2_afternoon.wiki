@@ -36,7 +36,24 @@ HOMEWORK GOES BELOW HERE
 	- Superhot (non-VR) (Steam)
 	- Overcooked (Steam) (2 player)
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
+
+## Week 09, Final milestone 1, due Nov 6
+
+### final project prep and prototyping
+go to our class wiki page ["LAB: starting your final project"](https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/LAB:-Starting-your-Final-Projectt)
+
+### devlog 10, "What Do Prototypes Prototype?"
+read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
+- what type of prototype is example 2, and why?
+- what type of prototype is example 10, and why?
+- what kind of prototype are you making for the final project, and why?
+
+***
+link to your github repo and/or your github fork below here (no WebGL required this week)
+***
+
 	
+<!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
 - introduce yourselves
 - what kinds of games do you like to play?
@@ -49,6 +66,7 @@ Jess, Kevin, Oliver
 Jon, Teague
 Inno, McKenna
 Mattias, Sisa</pre>
+-->
 
 ## PROC GEN LAB, due October 30
 
