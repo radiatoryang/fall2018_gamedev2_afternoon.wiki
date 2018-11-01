@@ -11,7 +11,7 @@
 3. discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
 	
 ### PART C: prototyping (begin in-class, finish for homework)
-1. discuss: what are 4-5 most important subsystems in the game?
+1. discuss: what are 4-5 most important subsystems in the game? WRITE IT ON THE WHITEBOARD
 2. assign each group member some kind of system / feature to try to prototype
 	- for example: player controller? camera system? build out a test level with working doors? inventory / pickup? NPC / AI? ... etc.
         - everyone should be coding something, no Maya work yet (unless you are prototyping a test level)
