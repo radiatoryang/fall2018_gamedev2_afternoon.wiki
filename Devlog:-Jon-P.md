@@ -94,5 +94,17 @@ The one provides a consistent value at runtime and there after that will be adde
 
 It resembles a maze, background or loading screen. This could be used for any of those reasons but, creating a procedural maze might be the best option. 
 
+8. 
+**Which of the ports do you like most? What does the book say about it?**
+
+I like the TRS-80 port the most. Although the slashes aren’t touching each other the font type and white background add a nice touch to the composition. The book described this port as the most inefficient due to the typeface it used
+
+**What is an "esolang"? What's the point of an esolang?**
+
+An esolang is a programming language that plays with the input language in creative ways to provoke different conceptions of code or to procedurally create humor through use. They aren’t for conventional use, but, rather in service of themselves.
+
+**In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
+
+I think Arnoldc is my favorite of the list. I think it is unnecessarily complicated for the sake of humor. I can imagine some uses might bring about some funny combinations of line
 
 
