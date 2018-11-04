@@ -1,3 +1,16 @@
+## Devlog_09
+WHAT DO PROTOTYPES PROTOTYPE
+
+What type of prototype is example 2, and why?
+* It's a look-and-feel prototype for 3D space-planning application. It was exploring user interface elements to explore and visualize its future role. The purpose was to get feedback from users as quickly as possible as to whether the look and feel of the user interface was good or not.
+
+What type of prototype is example 10, and why?
+* 10 is a pizza-box prototype of an architect's computer; it was also a look-and-feel prototype. They weighted the pizza box and had a user carry it around to see if it was a good size/shape/weight for a computer. It was a quick easy way to get immediate feedback on the user experience and look-and-feel of the product.
+
+What kind of prototype are you making for the final project, and why?
+* I think it's an integration prototype because it's being built to represent the complete user experience of the game. It's not purely the cosmetic look-and-feel of the game, but also the mechanics and how it works (implementation).
+
+
 ## Devlog_08
 10 PRINT: PORTS TO OTHER PLATFORMS
 
