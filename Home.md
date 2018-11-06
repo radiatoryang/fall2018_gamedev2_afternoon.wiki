@@ -63,6 +63,7 @@ link to your github repo and/or your github fork below here (no WebGL required t
 - Teague: [Github](https://github.com/teaguefcs/othercooked)
 - McKenna: [GitHub Fork](https://github.com/jilllsandwich/IntDevFinal-Fixed-)
 - Connor: [GitHub Repo](https://github.com/connorallenkilpatrick/SuperMaio64)
+-Jon [Git Fork](https://github.com/JonBPoulter/othercooked)
 	
 <!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
