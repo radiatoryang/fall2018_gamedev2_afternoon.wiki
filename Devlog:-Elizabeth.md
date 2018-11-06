@@ -96,3 +96,15 @@ Esolangs are programming languages designed to be weird and interesting, pushing
 ### In this list of esolangs, which is your favorite / which is most interesting to you? Why?
 
 I like brainfuck because of the concept, and I would learn it just to mess with people. But maybe learning it itself is how the creator is messing with us??
+
+# devlog 10, "What Do Prototypes Prototype?"
+
+### what type of prototype is example 2, and why?
+
+Example 2 was made to test a user interface for a 3D space-planning application. It was made to work only with the chair data shown: a set of images pre-drawn for many angles of rotation.
+
+### what type of prototype is example 10, and why?
+
+Example 10 is a Pizza-box prototype of an architect’s computer in terms of weight. They gave it to architects to carry around and see if it was a good shape, weight and and size.
+
+### what kind of prototype are you making for the final project, and why?
