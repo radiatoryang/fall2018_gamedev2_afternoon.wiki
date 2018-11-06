@@ -108,3 +108,5 @@ Example 2 was made to test a user interface for a 3D space-planning application.
 Example 10 is a Pizza-box prototype of an architect’s computer. They gave it to architects to carry around and see if it was a good shape, weight and and size.
 
 ### what kind of prototype are you making for the final project, and why?
+
+I think we're working on an implementation prototype, not focusing on overall look and usability yet.
