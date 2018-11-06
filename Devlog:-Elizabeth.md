@@ -105,6 +105,6 @@ Example 2 was made to test a user interface for a 3D space-planning application.
 
 ### what type of prototype is example 10, and why?
 
-Example 10 is a Pizza-box prototype of an architect’s computer in terms of weight. They gave it to architects to carry around and see if it was a good shape, weight and and size.
+Example 10 is a Pizza-box prototype of an architect’s computer. They gave it to architects to carry around and see if it was a good shape, weight and and size.
 
 ### what kind of prototype are you making for the final project, and why?
