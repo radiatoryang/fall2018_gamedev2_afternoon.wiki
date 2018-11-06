@@ -69,3 +69,16 @@ I liked the Apple 2 port because the lines look curved and it has a very nice ty
 An esoteric language is a language meant to challenge what programming has to look like.  They're fringe experiments into how code is structured and sometimes start off as inside jokes but then grow into small subcultures.  Brainf#ck has an interesting way of conveying minimalism through abstract code syntax that makes it impossible to read.  While not designed to be widely use, they're important to how code evolves and getting us to be appreciative of the languages meant foe wised spread
 
 I definitely love ArnoldC, I don't really know that much about terminator and I never really knew that much abut Arnold Schwarzenegger, but I absolutely love the novelty of watching people groan when I tell them I made anything in ArnoldC.
+
+### What Do Prototypes Prototype?
+* what type of prototype is example 2, and why?
+
+This prototype is made for art passing and getting the general feel of how the user will visually engage with the prototype.
+
+* what type of prototype is example 10, and why?
+
+This prototype is more developed version of example 2 that incorporates a concrete physical design that tries to execute on the ideas presented by earlier prototypes.
+
+* what kind of prototype are you making for the final project, and why?
+
+I'm going to make a prototype that puts together user feel and sketches out how the user will experience the game, except with capsules and box colliders.
