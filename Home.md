@@ -59,6 +59,7 @@ link to your github repo and/or your github fork below here (no WebGL required t
 - Inno [Github Fork] (https://github.com/williamchendev/IntDevFinal-Fixed-)
 - Kevin: [Github Fork](https://github.com/keving9871/KatamariFinal)
 - Andrew: [GitHub Fork](https://github.com/sushismooth/SuperMaio64)
+- Ellizabeth: [GitHub Fork](https://github.com/fransku/IntDevFinal-Fixed-)
 	
 <!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
