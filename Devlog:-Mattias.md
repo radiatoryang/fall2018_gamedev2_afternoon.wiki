@@ -59,3 +59,13 @@ To be totally honest, I didn't really like any of the ports, especially the newe
 An esolang is shorthand for an "esoteric language" or more specifically an esoteric programming language. Esolangs mainly exist to push or stretch the concept of a programming language as far as it can go. Some esolangs, like PATH, can produce outputs which can then be fed back into the interpreter/compiler as inputs, although often with vastly different results.
 
 Whitespace is my favorite of the esolangs listed on the site, as it serves a potential extra function besides just existing to "amuse and confuse," as stated in 10 PRINT. These programs could totally be hidden in other programs as mentioned, or obfuscated extremely easily. In a way they are obfuscation incarnate in the realm of programming languages.
+
+### Prototypes ###
+
+The prototype in example 2 is more or less a "look and feel" prototype. This is because the main purpose of this prototype was to see how user's would be able to move and rotate a specific piece of furniture around within a 3D space. The programs used to create this prototype were not the same as the tools that would be used in the manipulation, but that's okay! The purpose of this prototype was just to test out how the UI/UX might function.
+
+Example 10 was also a "look and feel" prototype. This one is more straightforward, because the artifacts purpose is so simple... it's just a box used to hold pizza. But it works perfectly because the pizza box is more or less the exact same shape of a portable computer that an architect would use to carry around to different potential planning sites. The designers had the user walk around and hold the pizza box over a set period of time to see how a laptop of the same size, shape, and weight would feel.
+
+Currently, the prototype I'm working on is a combination of "implementation" and "role." There is absolutely no art pass yet or "juice," like audio-visual effects, so it focuses primarily on the types of situations that the sticky-ball mechanic would function in, and the actual code behind that mechanic. Once the actual implementation is figured out, I would imagine we'll move onto an initial art pass / "look and feel" prototype.
+
+
