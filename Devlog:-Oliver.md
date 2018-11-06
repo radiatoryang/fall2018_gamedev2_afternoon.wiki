@@ -15,3 +15,8 @@ I think they made renders at these points to test/see how the 3D objects they we
 
 10/16/2018 
 - https://polycount.com/discussion/194733/wip-oseram-malevanguard I looked at this piece on polycount. This person took concept art from the game horizon zero dawn and did their own model of one of the guard characters. I was interested to look at this person's process because horizon zero dawn is one of my favorite games and I think that game has super solid design. The majority of the comments on this thread were helping this person figure out the proportions and how to make the character look more realistic and less cartoon-y. It was also interesting to see all the different levels of texturing and sculpting this person did.  
+
+11/6/2018: 
+- Example 2 was a way to test the look and feel of the prototype's interface as quickly as possible. 
+- In example 10 the devs weighed down a pizza box to test the weight and real world viability of the product. This prototype was very efficient because it was inexpensive and quick to build. 
+- With my group's prototype it feels like we're making a prototype similar to example 2. Our main goal is to to get the look and the feel of the game working as quickly as possible, and then going back in to do further art passes with maya to get the look of the game closer to the original we're working from. 
