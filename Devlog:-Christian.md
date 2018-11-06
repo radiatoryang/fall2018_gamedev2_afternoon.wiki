@@ -79,4 +79,4 @@ Week 9:
 
 -Example 10 is also a look and feel prototype. The prototype is designed to simulate carrying the weight of a computer in roughly the same shape. 
 
--The current prototype my group is working on is an implementation prototype as it is designed to replicate the complete experience of the original game.
+-The current prototype my group is working on is an integration prototype as it is designed to replicate the complete experience of the original game.
