@@ -46,3 +46,11 @@ As a preface, this chapter made absolutely no sense to me. Maybe I'm just tired,
 1. I know it's the first one, but I'm a fan of the Unicode Perl port. The book says it's close to the Apple II port in that it's worse than the original, considering the fact that in ASCII it's unconnected and in Unicode it overlaps a bit, but it looks like a nice, interesting pattern to me.
 2. Esolang means esoteric language. They were created as a way to subvert, challenge, and test the limits and conventions of programming language design. The point of them is social commentary, against conventional computer culture, and honestly, I dig it.
 3. I'm a fan of ArnoldC, because I've always been a fan of the old terrible Terminator movies. And the newer, still terrible ones. 
+
+**Week Nine: Prototypes**
+what type of prototype is example 2, and why?
+1. Example 2 is a prototype that focuses on the look and feel of the game. It's very interactive and focused on the interaction of the player and game, but doesn't lend to or explore a final version of the game. It was testing the UI.
+what type of prototype is example 10, and why?
+2. It's also a look-and-feel prototype, but role was explored as well; the pizza box was carried as if it were a laptop, performing the role of a laptop to the best of its capability, but mostly the pizza box was used to test the weight, feel, shape, and sharp edges (look and feel) of the computer.
+what kind of prototype are you making for the final project, and why?
+3. I think we're going for a majorly look-and-feel prototype for the final. This is because Mario games are all about look and feel. That's the biggest function. The movement, jumping, collecting, and interaction with the space is almost 100% look and feel. If jumping as Mario didn't feel good, it wouldn't be as popular as it was, and it wouldn't be an iconic Mario game.
