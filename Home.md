@@ -54,6 +54,7 @@ link to your github repo and/or your github fork below here (no WebGL required t
 - Jess: [Github Fork](https://github.com/jessz987/KatamariFinal)
 - Ariana: [Github Fork](https://github.com/alb812/SuperMaio64/tree/Ariana-Develop)
 - Sisa: [Github Fork](https://github.com/SisaChiang/KatamariFinal)
+- Rowan: [Github Fork](https://github.com/rowanqueue/othercooked)
 	
 <!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
