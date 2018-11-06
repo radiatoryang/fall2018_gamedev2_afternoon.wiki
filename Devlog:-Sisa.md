@@ -1,3 +1,10 @@
+**// What do Prototypes Prototype?**
+1. The second example is the look and feel prototype. look and feel prototype is what the user looks , hears and feels at while playing the prototype. It is a sensory experience of using an artifact. This prototype requires concrete user experience in order to be actually created. Therefore, the second prototype that focus on exploring user interface elements. Also the purpose was to get feedback from the user as soon as possible.
+2. Example ten of the pizza-box prototype of an architect's computer is a portable computer for architects to gather informations from sites to sites. I feel like this is an combination of look and feel prototype and the role prototype. Since you have to get feedback from the user about the weight of the pizza-box immediately but also they switch up different materials to check which on it's more useful for the user. 
+3. The prototype for our final project that we are making is a combination of look and feel prototype and the integration prototype. We focus on user experience but also the important feedbacks. The prototype need us to constantly testing and trying. But it is also like all these prototype just a little bit, so we can have more complete feedback on the user interface.
+
+---
+
 **//10_PRINT PORTS TO OTHER PLATFORMS**
 
 1. Which of the ports do you like the most? What does the book says about it? 
