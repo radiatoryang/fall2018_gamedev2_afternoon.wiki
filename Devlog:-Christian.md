@@ -73,5 +73,10 @@ The Unicode Perl is very visually interesting. Its maze like pattern is very uni
 
 -The concept of the shakespeare one is very funny because of the contrast between shakespere and coding. It would be difficult to use properly but would be worth it in the long term.
 
+Week 9:
 
+-Example 2 is a "look and feel" prototype. This prototype's purpose is to convey how a potential user would be able to manipulate the object in a 3D space.
 
+-Example 10 is also a look and feel prototype. The prototype is designed to simulate carrying the weight of a computer in roughly the same shape. 
+
+-The current prototype my group is working on is an implementation prototype. It is designed to see how individual components would function and there is no art to speak of.
