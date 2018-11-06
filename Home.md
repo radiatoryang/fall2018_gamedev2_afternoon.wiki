@@ -51,7 +51,7 @@ read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?
 ***
 link to your github repo and/or your github fork below here (no WebGL required this week)
 ***
-
+Jess: [Github Fork](https://github.com/jessz987/KatamariFinal)
 	
 <!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
