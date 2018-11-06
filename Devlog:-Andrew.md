@@ -1,3 +1,10 @@
+## "What Do Prototypes Prototype?"
+Example 2 is a look-and-feel prototype that focused on the handle box interface. The primary function of this prototype was to get feedback on the handle box user interface that featured the different manipulations that one could perform on an object in their 3D space. Although it was interactive, it did not explore role or implementation much.
+
+Example 10 was also a look-and-feel prototype as it prototyped on the weight, shape, and size of the product.
+
+For our final project, we are creating an integration prototype as we will be prototyping all three design aspects of a prototype: role, look and feel, and implementation.
+
 ## 10PRINT CH. 25
 My favorite port of the 10 Print line is the Unicode Perl port mostly because the unicode characters allow the lines to exactly touch unlike the slashes and backslashes that were used in most of the other ports. The book mentioned that the use of the unicode characters usually would return an error message, but by adding an exception statement, the program is able to run perfectly.
 
