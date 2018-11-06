@@ -48,3 +48,12 @@ Week Five
 Week 09
 
 PATH is the most interesting port to me as it’s described as a “weird language that borrows from the conventions of Brainfuck and Befunge”, which if that doesn’t already convince you that this is a hell port then the next page of slashes, arrows, and parentheses will. An esolang is a purposefully difficult joke language used in computer programming, used for humor rather than actual compsci use. My favorite resoling by far is Arnoldc, which is just Arnold Schwarzenegger one-liners and must require a comprehensive knowledge of Schwarzenegger quotes in order to create any working code.
+
+
+
+***
+
+
+Week 10
+
+In “What do Prototypes Prototype?”, example 2 is a “look-and-feel” prototype made specifically for 3D space-planning application. Its purpose was to get feedback from users as quickly as possible as to whether the look and feel of the handle box user interface was promising. Example 10 is a pizza box prototype of an architect’s computer, concerning the design of a portable computer for architects who need to gather info on building sites. By using the size of the box and adding an estimated weight of what the computer itself would weigh, developers tested how architects would carry the box, what else they carried with them. and what tasks had to be done. I believe that for the final we are making a look-and-feel prototype, as these prototypes are built simulate what it would be like to “look at and interact with”, and we are in essence building a look-and-feel prototype of a piece of Resident Evil 1, something that simulates the real thing.
