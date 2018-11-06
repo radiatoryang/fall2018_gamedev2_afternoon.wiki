@@ -57,6 +57,7 @@ link to your github repo and/or your github fork below here (no WebGL required t
 - Rowan: [Github Fork](https://github.com/rowanqueue/othercooked)
 - Emma: [Github Fork](https://github.com/rainekind/SuperMaio64/tree/emma-develop)
 - Inno [Github Fork] (https://github.com/williamchendev/IntDevFinal-Fixed-)
+- Kevin: [Github Fork](https://github.com/keving9871/KatamariFinal)
 	
 <!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
