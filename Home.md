@@ -62,7 +62,7 @@ link to your github repo and/or your github fork below here (no WebGL required t
 - Ellizabeth: [GitHub Fork](https://github.com/fransku/IntDevFinal-Fixed-)
 - Teague: [Github](https://github.com/teaguefcs/othercooked)
 - McKenna: [GitHub Fork](https://github.com/jilllsandwich/IntDevFinal-Fixed-)
-- Connor: [GitHub Repo] (https://github.com/connorallenkilpatrick/SuperMaio64)
+- Connor: [GitHub Repo](https://github.com/connorallenkilpatrick/SuperMaio64)
 	
 <!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
