@@ -77,3 +77,12 @@ This artist (name Ryusaki) made a sci-fi spaceship corridor - a hallway decked o
 1. Of the 10PRINT ports listed, I like the look of the Unicode Perl port the best. Unlike some of the other ports, the Perl port is created in a similar fashion to the original 10PRINT since Perl's chr function is similar to the CHR$ in Basic. It chooses randomly between the two characters representing slash and backslash. The Perl port looks the best since the slashes are actually connected vertically and horizontally, as opposed to the other monospaced, unicode language methods. 
 2. An esolang, or "esoteric language" in programming is made to test the boundaries of another programming language as proof of concept, to utilize and manipulate the output to produce art, or just to see what the language can do. I imagine the 10PRINT function, since it does fit this criteria of making computer/ascii art, it would be interesting to see how a procedural generated ascii field looks in some eso lang. 
 3. I really like the idea of the Rockstar language, which basically is written so lines of code appear as song lyrics you might hear from an 80's rock group. A lot of it just comes down to just naming variables certain nouns, but the fact alone that this exists is very funny and interesting.  
+
+# Devlog 9
+**Prototypes**
+
+1. Example 2 is a look-and-feel prototype made to test the user interface for manipulating the constraints on this chair object in a 3D environment. It as interactive and gave a good fundamental guide for how to interact with it, but the prototype did not explore the actual implementation of the product beyond its basic interactivity. 
+
+2. Example 10 is also a look-and-feel prototype, this time consisting of a pizza box made used to represent the size, shape, and weight of a personal laptop computer. Treating the pizza box like the computer allowed them to observe how the laptop might be carried, how it is placed or stored, and what other objects are carried along with it considering it's size. This prototype is considered a success.  
+
+3. For our final project, a video game clone, we will need to make a full integration prototype, as to say we will need to prototype all design aspects including its role, look and feel, and implementation. Let's get it.
