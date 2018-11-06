@@ -107,4 +107,17 @@ An esolang is a programming language that plays with the input language in creat
 
 I think Arnoldc is my favorite of the list. I think it is unnecessarily complicated for the sake of humor. I can imagine some uses might bring about some funny combinations of line
 
+**9.**
+what type of prototype is example 2, and why?
+
+Prototype 2 is a look and feel prototype. The designers used this to see how users interacted with the handle box interface, checking for fluidity and understanding. This was to ensure the handle box worked properly.
+
+what type of prototype is example 10, and why?
+
+It used a pizza box to simulate the dimensions and weight of a laptop. The designers followed a typical workday of an architect who was given this prototype in order to study it’s practicality. 
+
+what kind of prototype are you making for the final project, and why?
+
+We are making a look and feel prototype of Overcooked. Our goal is to capture the formal elements of Overcooked and make an indistinguishable copy.
+
 
