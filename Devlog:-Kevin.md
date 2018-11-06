@@ -140,3 +140,17 @@ An esoteric programming language is a programming language designed to test the 
 _In this list of esolangs, which is your favorite / which is most interesting to you? Why?_
 
 Piet is my favorite and is the most interesting to me because the source code resembles abstract paintings.
+
+**Devlog 9**
+
+_what type of prototype is example 2, and why?_
+
+example 2 is a look and feel prototype and demonstrates how the user would operate and manipulate things in a 3D environment.
+
+_what type of prototype is example 10, and why?_
+
+Example 10 is a pizza box prototype meant to convey the feeling of bearing the weight of a computer as to best understand the way that architects would carry it.
+
+_what kind of prototype are you making for the final project, and why?_
+
+The prototype for the final project is implementational and role because it is purely focusing on mechanics and copying katamari as closely as possible while ignoring any art pass for now. After mechanics are set an art pass will be done making it a look and feel prototype.
