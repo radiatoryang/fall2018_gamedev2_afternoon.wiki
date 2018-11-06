@@ -2,11 +2,17 @@ Sup.
 
 # Dev Log 09: "What do Prototypes Prototype?"
 
-what type of prototype is example 2, and why?
+What type of prototype is example 2, and why?
 
-what type of prototype is example 10, and why?
+Example 2 is a look-and-feel prototype. This is because the sofa (or chair) is fully-modeled, and intractable. The look-and-feel can be a drawing, but it's with a focus on how the interaction would be shaped.
 
-what kind of prototype are you making for the final project, and why?
+What type of prototype is example 10, and why?
+
+Haha, the pizza box is definitely a role prototype.
+
+What kind of prototype are you making for the final project, and why?
+
+Integration, the secret fourth kind. Although, to be frank, it's going to be a look-and-feel prototype.
 
 # Dev Log 08: "PORTS TO OTHER PLATFORMS"
 
