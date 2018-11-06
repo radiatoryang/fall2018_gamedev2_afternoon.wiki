@@ -119,3 +119,18 @@ Esolangs are weird programming languages that are made for lots of reasons, but 
 
 Grass is honestly the best one I've ever used, just because of A E S T H E T I C. Also being able to just write a nonsense list of w's and v's and kinda know what they mean is pretty fun.
 
+# Week 9
+
+## Prototypes
+
+### What type of prototype is example 2, and why?
+
+Example 2 is a look-and-feel prototype made to get an understanding of how people interface with the design. This is most similar to our game design techniques of iterating and playtesting the games we're working on.
+### What type of prototype is example 10, and why?
+
+This is also a look-and-feel prototype, but rougher. It is more trying to find out how the feel of the weight of the computer, so since they're only testing that, it doesn't matter that the pizza box has no other similar traits to the computer they're designing.
+### What kind of prototype are you making for the final project, and why?
+
+We're doing an integrated prototype with the pile metaphor, because we are attempting to capture a vertical slice of the video game we are making. All aspects of the part of the game we are trying to make need to be present.
+
+
