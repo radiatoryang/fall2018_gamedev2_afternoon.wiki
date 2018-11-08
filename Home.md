@@ -40,6 +40,7 @@ HOMEWORK GOES BELOW HERE
 ## WEEK 10 homework, due Nov 13
 
 ### start merging your prototypes and have a very basic prototype ready to playtest on Tuesday
+- practice pull requests / merging / merge conflicts during lab!
 - focus on core player movement and actions
 - it's OK if it's buggy and broken, test it anyway
 
