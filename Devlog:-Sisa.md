@@ -1,3 +1,9 @@
+**// Reflect on your Project**
+1. To be honest, I feel quite excited for the project. Everyone in the group is making some progress and the project is moving. Another good part in the group project is that everyone is helping each other. As long as we keep everything on track and on time, I am not too worried on our project, so I feel good for now.
+2. I started working on maya models this week since Katamari is a lot to model and our group feel like we have to model from now. Basically I was just making those little elements on the ground (those are the stuff that the player collect and stick on to the ball). Also, I fixed the player movement with the help of our group mate so now the player will not slide when they stop moving. 
+
+---
+
 **// What do Prototypes Prototype?**
 1. The second example is the look and feel prototype. look and feel prototype is what the user looks , hears and feels at while playing the prototype. It is a sensory experience of using an artifact. This prototype requires concrete user experience in order to be actually created. Therefore, the second prototype that focus on exploring user interface elements. Also the purpose was to get feedback from the user as soon as possible.
 2. Example ten of the pizza-box prototype of an architect's computer is a portable computer for architects to gather informations from sites to sites. I feel like this is an combination of look and feel prototype and the role prototype. Since you have to get feedback from the user about the weight of the pizza-box immediately but also they switch up different materials to check which on it's more useful for the user. 
