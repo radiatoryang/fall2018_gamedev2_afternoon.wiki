@@ -133,4 +133,11 @@ This is also a look-and-feel prototype, but rougher. It is more trying to find o
 
 We're doing an integrated prototype with the pile metaphor, because we are attempting to capture a vertical slice of the video game we are making. All aspects of the part of the game we are trying to make need to be present.
 
+# Week 10
+
+## Week 2 Devlog for Overcooked
+
+I was supposed to get all the item combination and cooking done. While they're technically functional, they definitely need a lot of refinement. It's honestly just an issue of time due to unforeseen circumstances that came up in the last week. The next week will include this refinement as well as better integration of Teague's Order system with my item code. Hopefully this goes will, but as we all know, that sort of stuff doesn't go super well on the first try. I also need to make my Maya model at one point and if I want it to be at the same level as the ones made by Alex. I'm a little concerned now about making the game feel how we want, but I definitely think we still have enough time to make something worth something.
+
+
 
