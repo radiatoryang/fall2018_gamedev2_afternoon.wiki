@@ -120,4 +120,12 @@ It used a pizza box to simulate the dimensions and weight of a laptop. The desig
 
 We are making a look and feel prototype of Overcooked. Our goal is to capture the formal elements of Overcooked and make an indistinguishable copy.
 
+**10.**
+**other than the giant Git mess this week, how else are you feeling?**
+
+After the merge conflicts in the beginning and the fiasco that created, everything has been running smoothly. My group has become better with sourcetree and we’ve been able to create and implement pull requests outside of the classroom and immediate contact with each other. This has made the development process feel less hectic and more manageable.
+
+**what are you working on this week? is there anything you don't know how to do?**
+
+Last week I worked on our movement and boost. I had a little trouble with which way I should organize the script but everything is moving like it should. I’m getting started on our sound manager script, we’ll see if this prompts any issues. But, I don’t predict it will cause any problems. Other than the sound script, I just have a few 3D models to create. Development issues have been minimized because of the communication and support among group members. 
 
