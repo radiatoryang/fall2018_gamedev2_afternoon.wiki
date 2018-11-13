@@ -1,5 +1,9 @@
 Sup.
 
+# Dev Log 10: "Thoughts on Super Mario 64"
+
+Shigeru Miyamoto is an absolute madman. To preface, I'm not sure if it was his decision or not, but I'm going to blame him anyways. So onto the rage. Why the hell is the camera in Super Mario 64 so ridiculously complicated? Not only does it have two SEPARATE view-ports, there's a hidden variable that dictates how far you can pan the camera around Mario, and that variable is different FOR EVERY LEVEL. Why!? Not only that, but each level has a different camera behavior that dictates how aggressive the camera is with slerping. For example: in Peach's Castle (the hub-world), the camera constantly slerps to behind Mario, meaning you can only ever stand still with the camera behind Mario. However, in the level Bowser in the Dark Kingdom, the camera stays when you pan it, meaning you can look around Mario. Why is it like this?
+
 # Dev Log 09: "What do Prototypes Prototype?"
 
 What type of prototype is example 2, and why?
