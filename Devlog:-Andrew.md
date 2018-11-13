@@ -1,3 +1,6 @@
+## Week 10 Reflection
+For the last two weeks we've mostly been focusing on coding the core features of the game/our level. I worked on some basic enemy behaviors and am now working with Nick on the player movement. Just devising how to replicate Mario's movement has been difficult and implementing it has proven to be even harder. However, I think the movement is one of the more challenging tasks in this assignment, so once we get it finished, a lot of our work will be done.
+
 ## "What Do Prototypes Prototype?"
 Example 2 is a look-and-feel prototype that focused on the handle box interface. The primary function of this prototype was to get feedback on the handle box user interface that featured the different manipulations that one could perform on an object in their 3D space. Although it was interactive, it did not explore role or implementation much.
 
