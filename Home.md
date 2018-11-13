@@ -54,6 +54,7 @@ each group: please link to your NEW GitHub repo below!
 - [Super Mayo 64]( https://github.com/connorallenkilpatrick/SuperMayo64)
 - [Undercooked](https://github.com/rowanqueue/undercooked)
 - [Resident Evil 1](https://github.com/HaveACookie/GameDevIntFinalSrcTree)
+- [Katamari Damacy](https://github.com/bratzgirlxoxo/___Katamari_Dev___/pulls)
 
 
 
