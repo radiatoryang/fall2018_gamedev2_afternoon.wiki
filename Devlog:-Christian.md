@@ -80,3 +80,7 @@ Week 9:
 -Example 10 is also a look and feel prototype. The prototype is designed to simulate carrying the weight of a computer in roughly the same shape. 
 
 -The current prototype my group is working on is an implementation prototype as it is designed to test the feasability of coding the actual game.
+
+Week 10:
+
+This week, while we're not necessarily completing things in our originally scheduled order, I feel mostly ok about how much work has been completed. The inventory system is mostly done and I've added most of the weapons. Going forward we need to finish the inventory system (which we were originally going to do this past week) and how the inventory system works with the items. This past week I completed and tuned the rest of the weapons and prepared for integration into the inventory system. I've also started doing the music and sound effects.
