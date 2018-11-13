@@ -82,3 +82,6 @@ This prototype is more developed version of example 2 that incorporates a concre
 * what kind of prototype are you making for the final project, and why?
 
 I'm going to make a prototype that puts together user feel and sketches out how the user will experience the game, except with capsules and box colliders.
+
+### Reflect On Your Project
+I'm feeling pretty good about the project since we managed to finish all the inventory systems except for removing items, checking their storage, and checking the items themselves.  The player can now reload and can add objects to their inventory.  The player can also heal and combine objects.  The only problem is that when creating the checking system that requires 3D objects to be seen in the UI overlay which I don't know how to do yet.  So far we've decided that checking items isn't really important and we should instead focus on creating several levels, finishing the Jill model, and finishing the combat and AI mechanics.  But I feel pretty good about where we are on our project that I might take a break sometime soon.
