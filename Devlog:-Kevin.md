@@ -154,3 +154,13 @@ Example 10 is a pizza box prototype meant to convey the feeling of bearing the w
 _what kind of prototype are you making for the final project, and why?_
 
 The prototype for the final project is implementational and role because it is purely focusing on mechanics and copying katamari as closely as possible while ignoring any art pass for now. After mechanics are set an art pass will be done making it a look and feel prototype.
+
+** Devlog 10 **
+
+_other than the giant Git mess this week, how else are you feeling?_
+
+I am feeling stressed and cold. Everything is piling up and its that point in the semester where i just want to go take a week off, but I cant because the pile of work will grow even taller. In regards to the project in this class I feel like we need more structure in my group on what I should specifically be working on when I leave the classroom. Between last week and this one I did not really work on anything because I was unsure of what I should be doing. We need to delegate specific tasks better, and that will be my focus in lab.
+
+_what are you working on this week? is there anything you don't know how to do?_
+
+I am not sure what specifically I should be doing this week and that is part of the problem. For most of the project in general I don't know how to do it, but I just figure it out with lots of googling, patience, and communication with Mattias, Robert, and Corey.
