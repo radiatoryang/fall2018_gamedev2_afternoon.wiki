@@ -86,3 +86,8 @@ This artist (name Ryusaki) made a sci-fi spaceship corridor - a hallway decked o
 2. Example 10 is also a look-and-feel prototype, this time consisting of a pizza box made used to represent the size, shape, and weight of a personal laptop computer. Treating the pizza box like the computer allowed them to observe how the laptop might be carried, how it is placed or stored, and what other objects are carried along with it considering it's size. This prototype is considered a success.  
 
 3. For our final project, a video game clone, we will need to make a full integration prototype, as to say we will need to prototype all design aspects including its role, look and feel, and implementation. Let's get it.
+
+# Devlog 10
+**Final Project, 1**
+
+So far, the project is going well for everyone I think. Me personally, I am helping to work on the Mario controller for Super Mario 64. There's a lot of mechanics within this system, so Andrew and I made a task list on Github and are slowly working through all the different actions Mario can do. I think we understand how each of them work, even if we havent implemented it yet, so that all seems good. We started merging our work together, and there weren't any problems, just some minor miscommunications on certain things. The prototype level we made was on a different scale from the character, so it will take a little bit of moving things around to fit all our systems together. For now, for a prototype level things are okay, but we'll have to revisit them later moving forward. 
