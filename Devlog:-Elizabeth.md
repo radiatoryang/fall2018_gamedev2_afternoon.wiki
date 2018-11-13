@@ -110,3 +110,12 @@ Example 10 is a Pizza-box prototype of an architect’s computer. They gave it t
 ### what kind of prototype are you making for the final project, and why?
 
 I think we're working on an implementation prototype, not focusing on overall look and usability yet.
+
+# Devlog 10: reflect on your project, ~100 words
+### other than the giant Git mess this week, how else are you feeling?
+
+I'm feeling good about my group project mostly because we've done so much in the last week. I personally have had problems with opening Maya and Unity but everyone else is very ahead of the game.
+
+### what are you working on this week? is there anything you don't know how to do?
+
+We still haven't decided what portion of the game we're cloning yet, which was a big mistake because some of us have done assets for the whole game rather than the part we are doing. I made most of the map but I'm not sure if I needed to.
