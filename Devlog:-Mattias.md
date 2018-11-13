@@ -68,4 +68,8 @@ Example 10 was also a "look and feel" prototype. This one is more straightforwar
 
 Currently, the prototype I'm working on is a combination of "implementation" and "role." There is absolutely no art pass yet or "juice," like audio-visual effects, so it focuses primarily on the types of situations that the sticky-ball mechanic would function in, and the actual code behind that mechanic. Once the actual implementation is figured out, I would imagine we'll move onto an initial art pass / "look and feel" prototype.
 
+### 11/13 ###
 
+Besides Git, which is isn't even all that bad, I think things are running pretty smoothly. It's difficult with Katamari, because it feels like we are kind of in a rush to get all of the basic mechanics done so we can start modeling and texturing all of the 3D assets that will be in the level we're recreating. My generally understanding is that art-passes come near the end of the development process, but I think it would be dangerous to start working on all of the models and stuff late in the process.
+
+Luckily, everything is really low-poly so we don't have to spend all that much time per asset. I think with the combined group effort we'll be able to tackle it without a doubt.
