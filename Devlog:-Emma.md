@@ -54,3 +54,8 @@ what type of prototype is example 10, and why?
 2. It's also a look-and-feel prototype, but role was explored as well; the pizza box was carried as if it were a laptop, performing the role of a laptop to the best of its capability, but mostly the pizza box was used to test the weight, feel, shape, and sharp edges (look and feel) of the computer.
 what kind of prototype are you making for the final project, and why?
 3. I think we're going for a majorly look-and-feel prototype for the final. This is because Mario games are all about look and feel. That's the biggest function. The movement, jumping, collecting, and interaction with the space is almost 100% look and feel. If jumping as Mario didn't feel good, it wouldn't be as popular as it was, and it wouldn't be an iconic Mario game.
+
+**Week Ten: Progress on Final**
+I'm feeling alright about my progress. Unfortunately, my computer completely conked last week, so I've got to redownload Unity, Maya, and Rider on my new one and get our project back into my system. Luckily, I pushed and committed all of my changes before said conking. SO there's that. 
+
+Other than getting the programs back, this week I have to figure out the health system. I have it... partly working? It animates down when you lose health, but I can't figure out how to animate it back up because I forgot the steps that Connor told me to do. Other than that, I have to start worrying about the UI art-pass, because that potentially means changing the code from UI text to switching sprites and I have no idea how to do that. Maybe I can make a M64 font so I don't have to do that for lives, coins, and stars. But I'll definitely have to do it for health either way.
