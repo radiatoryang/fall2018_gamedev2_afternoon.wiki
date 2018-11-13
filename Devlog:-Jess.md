@@ -1,3 +1,9 @@
+## Devlog_10
+PROJECT REFLECTION 1
+
+So far, I think that the project is going well! We got a lot of coding done the first week, and Katamari's mechanics are pretty complicated but there's not a lot of them so I think we're making really good progress. I worked on the camera controller and making sure that the camera followed the player while also rotating correctly and updating the player's transform.forward to always face the same way as the camera. Since I finished that, I've just been making Maya models since that seems to be the bulk of our work for the next few weeks. I struggled a little bit with the coding and Maya models, but it's all been fixed now. I'm still getting used to modeling in Maya and figuring out digital 3D sculpting, but I think it's going along well. I'm glad to have this practice. Also, I'm not too sure how to texture, but our group has decided to make all the models first before we go in an UV and texture, so I guess we'll cross that bridge when we get to it. Yeah, overall I'm happy with our progress and so far it doesn't seem like we'll have any big issues!
+
+
 ## Devlog_09
 WHAT DO PROTOTYPES PROTOTYPE
 
