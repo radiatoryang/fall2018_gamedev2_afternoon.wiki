@@ -119,3 +119,8 @@ I'm feeling good about my group project mostly because we've done so much in the
 ### what are you working on this week? is there anything you don't know how to do?
 
 We still haven't decided what portion of the game we're cloning yet, which was a big mistake because some of us have done assets for the whole game rather than the part we are doing. I made most of the map but I'm not sure if I needed to.
+
+# Devlog 11: project check-in
+how did code review go? did you learn / realize anything about any part of your project, or workflow?
+talk about one thing you are doing well
+talk about one thing you need to improve; how are you going to improve at it?
