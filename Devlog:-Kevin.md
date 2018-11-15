@@ -164,3 +164,9 @@ I am feeling stressed and cold. Everything is piling up and its that point in th
 _what are you working on this week? is there anything you don't know how to do?_
 
 I am not sure what specifically I should be doing this week and that is part of the problem. For most of the project in general I don't know how to do it, but I just figure it out with lots of googling, patience, and communication with Mattias, Robert, and Corey.
+
+** Devlog 11 **
+
+_Write 150 words on what you've done for the project, and what you'll do next_
+
+I have worked on making the ball grow as it picks stuff, only pick up smaller stuff, and give objects and ball a size/weight score. I also made it display the current size in the UI and worked on a greybox for the level.
