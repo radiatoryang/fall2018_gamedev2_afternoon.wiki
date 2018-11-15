@@ -1,8 +1,18 @@
 Sup.
 
+# Dev Log 11: "Devlog cont'd"
+
+Ayyy devlog update! So. I have gotten nothing done in regards to the camera. It's really something simple, I just need to modify the script so that the camera follows behind Mario at a fixed distance, independent from being a child.
+
+Now what I actually accomplished. Made the model for Mario! It wasn't terribly bad, since I imported the actual model and based mine off it, recreated side-by-side in Maya. It looks a little off, and some verts are meshed a bit, but it looks almost the same! Real happy about that! I've got to work on rigging next, and it's animatable? I think? But yeah, everything is on track.
+
 # Dev Log 10: "Thoughts on Super Mario 64"
 
-Shigeru Miyamoto is an absolute madman. To preface, I'm not sure if it was his decision or not, but I'm going to blame him anyways. So onto the rage. Why the hell is the camera in Super Mario 64 so ridiculously complicated? Not only does it have two SEPARATE view-ports, there's a hidden variable that dictates how far you can pan the camera around Mario, and that variable is different FOR EVERY LEVEL. Why!? Not only that, but each level has a different camera behavior that dictates how aggressive the camera is with slerping. For example: in Peach's Castle (the hub-world), the camera constantly slerps to behind Mario, meaning you can only ever stand still with the camera behind Mario. However, in the level Bowser in the Dark Kingdom, the camera stays when you pan it, meaning you can look around Mario. Why is it like this?
+Shigeru Miyamoto is an absolute madman.
+
+To preface, I'm not sure if it was his decision or not, but I'm going to blame him anyways. So onto the rage. Why the hell is the camera in Super Mario 64 so ridiculously complicated? Not only does it have two SEPARATE view-ports, there's a hidden variable that dictates how far you can pan the camera around Mario, and that variable is different FOR EVERY LEVEL. Why!? Not only that, but each level has a different camera behavior that dictates how aggressive the camera is with slerping.
+
+For example: in Peach's Castle (the hub-world), the camera constantly slerps to behind Mario, meaning you can only ever stand still with the camera behind Mario. However, in the level Bowser in the Dark Kingdom, the camera stays when you pan it, meaning you can look around Mario. Why is it like this?
 
 # Dev Log 09: "What do Prototypes Prototype?"
 
