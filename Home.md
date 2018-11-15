@@ -22,6 +22,7 @@ HOMEWORK GOES BELOW HERE
 - Everyone is going to have to make at least 1 Maya model and code at least 1 system.
 - **You cannot use any asset ripped from the game.** You must paint every texture, model every object, record every song, etc.
 - **You obviously cannot clone the entire game.** Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
+<!--
 - Why are we doing this?
 	- take game design out of the equation, focus on game development
 	- art education involves copying / studying masterpieces
@@ -36,6 +37,29 @@ HOMEWORK GOES BELOW HERE
 	- Superhot (non-VR) (Steam)
 	- Overcooked (Steam) (2 player)
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
+-->
+
+## WEEK 11/12 homework, due Nov 27 (Tuesday after Thanksgiving week)
+
+### Nov 20 (Tuesday): optional extra credit attendance... Nov 22 (Thursday): NO CLASS, Thanksgiving holiday
+
+### be ready to playtest after Thanksgiving (Nov 27)
+- you should REALLY have your core figured out by now
+- submit at least one pull request next week, between Nov 19 and Nov 23, and continue working on your project
+
+### devlog 11: project check-in
+- how did code review go? did you learn / realize anything about any part of your project, or workflow?
+- talk about one thing you are doing well
+- talk about one thing you need to improve; how are you going to improve at it?
+
+***
+link to the pull request you made between Nov 19 and Nov 23
+***
+
+
+
+
+***
 
 ## WEEK 10 homework, due Nov 13
 
