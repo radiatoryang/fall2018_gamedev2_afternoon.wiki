@@ -169,4 +169,4 @@ I am not sure what specifically I should be doing this week and that is part of 
 
 _Write 150 words on what you've done for the project, and what you'll do next_
 
-I have worked on making the ball grow as it picks stuff, only pick up smaller stuff, and give objects and ball a size/weight score. I also made it display the current size in the UI and worked on a greybox for the level.
+I have worked on making the ball grow as it picks stuff, only pick up smaller stuff, and give objects and ball a size/weight score. I also made it display the current size in the UI and worked on a greybox for the level. Next I want to continue making 3D models to flush out the scene more, and organize what we need to have the solid core prototype ready.
