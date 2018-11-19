@@ -121,6 +121,10 @@ I'm feeling good about my group project mostly because we've done so much in the
 We still haven't decided what portion of the game we're cloning yet, which was a big mistake because some of us have done assets for the whole game rather than the part we are doing. I made most of the map but I'm not sure if I needed to.
 
 # Devlog 11: project check-in
-how did code review go? did you learn / realize anything about any part of your project, or workflow?
-talk about one thing you are doing well
-talk about one thing you need to improve; how are you going to improve at it?
+### How did code review go? did you learn / realize anything about any part of your project, or workflow?
+Code review was very helpful, mostly for my group members. I hadn't coded much because I was working on the map layout first. Looking at other people's code and Robert's feedback will definitely help me realize how to write my code later on. 
+
+### Talk about one thing you are doing well
+I think I was pretty decent at blocking out the map and working on my own. I work hard to communicate with my team and we often try to cheer each other on. Our team works together well and stays positive throughout. 
+
+### Talk about one thing you need to improve; how are you going to improve at it?
