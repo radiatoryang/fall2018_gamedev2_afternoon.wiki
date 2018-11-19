@@ -125,6 +125,6 @@ We still haven't decided what portion of the game we're cloning yet, which was a
 Code review was very helpful, mostly for my group members. I hadn't coded much because I was working on the map layout first. Looking at other people's code and Robert's feedback will definitely help me realize how to write my code later on. 
 
 ### Talk about one thing you are doing well
-I think I was pretty decent at blocking out the map and working on my own. I work hard to communicate with my team and we often try to cheer each other on. Our team works together well and stays positive throughout. 
+I think I was pretty decent at blocking out the map and working on my own. Nonetheless, I work hard to communicate with my team and we often try to cheer each other on. Our team works together well and stays positive throughout. 
 
 ### Talk about one thing you need to improve; how are you going to improve at it?
