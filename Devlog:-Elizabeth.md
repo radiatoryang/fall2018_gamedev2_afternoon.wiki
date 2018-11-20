@@ -128,3 +128,4 @@ Code review was very helpful, mostly for my group members. I hadn't coded much b
 I think I was pretty decent at blocking out the map and working on my own. Nonetheless, I work hard to communicate with my team and we often try to cheer each other on. Our team works together well and stays positive throughout. 
 
 ### Talk about one thing you need to improve; how are you going to improve at it?
+We are still having some troubles with Sourcetree and merging conflicting changes. I'm trying to seek help as much as possible 
