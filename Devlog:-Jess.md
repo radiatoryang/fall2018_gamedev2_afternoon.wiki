@@ -1,3 +1,15 @@
+## Devlog_11
+PROJECT CHECK IN
+
+How did code review go? Did you learn / realize anything about any part of your project, or workflow?
+* It went well! Definitely helped me to understand my group mates code, and how to let them know if I thought some parts of their work was confusing or vague. The biggest thing that I took away was how important it is for me to write comments on my code not only so that my team members know what I'm doing, but also so that I don't forget what my code is doing when I look back on it weeks later! It's helped make my code cleaner and easier to read/understnad.
+
+One thing I'm doing well: 
+* I think that my group as a whole is making really good progress in our project! We've got pretty much all the core mechanics done, and most of the coding is done or well underway. We're also almost done creating the maya models, so I'm really happy with how well we've been working together and progressing. I think personally I'm proud of the scripts that I've coded because I was able to apply ideas and techniques that we learned in class and develop and expand upon them to fit our game better. I also enjoy working in Maya and think that the quality in my models have been slowly improving too.
+
+One thing I need to improve, and how to improve it:
+* Still working on being more clear with my code. I've been adding more comments and generally try to do everything as simple as possible, so that's helping, but I definitely need to add a lot of documentation so that my group and myself all know exactly what my code does and intends to do. I think communication is also something that can be improved for my group. We don't always explicitly assign tasks so sometimes people don't know exactly what they're supposed to do, but we still all manage to contribute (usually if there's nothing else specific to do, we just revert to creating more Maya models since there's so many required for Katamari).
+
 ## Devlog_10
 PROJECT REFLECTION 1
 
