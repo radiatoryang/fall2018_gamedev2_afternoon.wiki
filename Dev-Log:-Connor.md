@@ -1,5 +1,20 @@
 Sup.
 
+# Dev Log 12: "Devlog cont'd cont'd"
+
+> How did code review go? did you learn / realize anything about any part of your project, or workflow?
+
+It went... Fine. People just needed to work on commenting their code. And even though I commented mine, I need to improve my comments and make them better, so they're more readable for my team.
+
+> Talk about one thing you are doing well
+
+Mario model was so much fun to make, bit tedious though. I'm doing animation and rigging right now and that is frustrating :))))))
+But it's still satisfying.
+
+> Talk about one thing you need to improve; how are you going to improve at it?
+
+Need to get better at commenting my code, so I'll start commenting more stuff from now on, and making sure my script names aren't some obscure reference... Even if my team understands it ;)
+
 # Dev Log 11: "Devlog cont'd"
 
 Ayyy devlog update! So. I have gotten nothing done in regards to the camera. It's really something simple, I just need to modify the script so that the camera follows behind Mario at a fixed distance, independent from being a child.
@@ -16,15 +31,15 @@ For example: in Peach's Castle (the hub-world), the camera constantly slerps to 
 
 # Dev Log 09: "What do Prototypes Prototype?"
 
-What type of prototype is example 2, and why?
+> What type of prototype is example 2, and why?
 
 Example 2 is a look-and-feel prototype. This is because the sofa (or chair) is fully-modeled, and intractable. The look-and-feel can be a drawing, but it's with a focus on how the interaction would be shaped.
 
-What type of prototype is example 10, and why?
+> What type of prototype is example 10, and why?
 
 Haha, the pizza box is definitely a role prototype.
 
-What kind of prototype are you making for the final project, and why?
+> What kind of prototype are you making for the final project, and why?
 
 Integration, the secret fourth kind. Although, to be frank, it's going to be a look-and-feel prototype.
 
