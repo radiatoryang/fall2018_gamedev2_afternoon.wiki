@@ -4,12 +4,12 @@ Sup.
 
 > How did code review go? did you learn / realize anything about any part of your project, or workflow?
 
-It went... Fine. People just needed to work on commenting their code. And even though I commented mine, I need to improve my comments and make them better, so they're more readable for my team.
+It went... Fine. People just needed to work on commenting their code. And even though I commented mine, I need to improve my comments and make them better, so they're more readable for my team. We're pretty far out from the end though, that was surprising. I feel like that's for everyone though? We all have a lot of to work to do, but I'm excited to do it!
 
 > Talk about one thing you are doing well
 
 Mario model was so much fun to make, bit tedious though. I'm doing animation and rigging right now and that is frustrating :))))))
-But it's still satisfying.
+But it's still satisfying. Especially when viewing the timeline, that is just the best feeling.
 
 > Talk about one thing you need to improve; how are you going to improve at it?
 
