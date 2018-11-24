@@ -58,6 +58,7 @@ link to the pull request you made between Nov 19 and Nov 23
 
 * [Jess's Pull Request](https://github.com/bratzgirlxoxo/___Katamari_Dev___/pull/14)
 * [Ariana's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/13)
+* [Connor's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/14)
 
 
 
