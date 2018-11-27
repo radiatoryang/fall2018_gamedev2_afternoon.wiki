@@ -85,3 +85,16 @@ I'm going to make a prototype that puts together user feel and sketches out how 
 
 ### Reflect On Your Project
 I'm feeling pretty good about the project since we managed to finish all the inventory systems except for removing items, checking their storage, and checking the items themselves.  The player can now reload and can add objects to their inventory.  The player can also heal and combine objects.  The only problem is that when creating the checking system that requires 3D objects to be seen in the UI overlay which I don't know how to do yet.  So far we've decided that checking items isn't really important and we should instead focus on creating several levels, finishing the Jill model, and finishing the combat and AI mechanics.  But I feel pretty good about where we are on our project that I might take a break sometime soon.
+
+### Project Check In
+* how did code review go? did you learn / realize anything about any part of your project, or workflow?
+
+Code review went pretty well, I learned about Enums and making code functions for other people.  I realized I made a function for setting items based on a Minecraft mod’s conventions of assigning a number to each item and using that number to index items in an inventory. I never realized how archaic it might be to search for those items on a regular basis or how hard it was to memorize item values for the sake of making a game. I had to remember “9” is the index for Gun Clips.  That’s a lot of work.
+
+* talk about one thing you are doing well
+
+We’re making good progress. The game is coming together albeit at a slow pace. I’m having with all the stuff being done and our ability to get work done within a small amount of time.
+
+* talk about one thing you need to improve; how are you going to improve at it?
+
+Communication, and I have to definitely work at it. Sometimes I feel like I’m treating this project like a solo project just because I’m used to that and I know it’s bad.  I feel bad sometimes because deep down I feel it’s because showing that I need help is a weakness but it’s not. I don’t know why I keep putting pressure on myself to do tasks for other people but it’s only because I’m afraid I’ll be letting other people down if I’m not there to do something that’ll break the project for someone else. I really should take a break but I compulsively refuse to let myself perform some self care.  I think I’m going to try to focus less on coding and work on some art because it’ll be relaxing and also stop me from preventing my team from working on code.
