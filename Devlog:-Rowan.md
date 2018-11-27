@@ -139,5 +139,20 @@ We're doing an integrated prototype with the pile metaphor, because we are attem
 
 I was supposed to get all the item combination and cooking done. While they're technically functional, they definitely need a lot of refinement. It's honestly just an issue of time due to unforeseen circumstances that came up in the last week. The next week will include this refinement as well as better integration of Teague's Order system with my item code. Hopefully this goes will, but as we all know, that sort of stuff doesn't go super well on the first try. I also need to make my Maya model at one point and if I want it to be at the same level as the ones made by Alex. I'm a little concerned now about making the game feel how we want, but I definitely think we still have enough time to make something worth something.
 
+# Week 11
+
+## Week Something Devlog for Overcooked
+
+### How did code review go? did you learn / realize anything about any part of your project, or workflow?
+
+Code review went relatively well, I just realized that my standard method of nesting a BUNCH of if statements and for loops inside of each other can be a little confusing. I'm just used to it by now. However, it seemed like my code could be parsed relatively well.
+###Talk about one thing you are doing well
+
+Pretty much every system I've implemented, I've tried to make it work in such a way that it could be used for something else outside of this project, so I'm pretty excited about stealing some of the spherecast picking up code for future stuff.
+###Talk about one thing you need to improve; how are you going to improve at it?
+
+I've been pretty bad about actually giving this project the time it deserves, after I work on my other 3 group project finals. I'm definitely going to work on that by actually scheduling time out this week to work strictly on this project, rather than just whenever I'm done with the others.
+
+
 
 
