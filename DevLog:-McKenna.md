@@ -57,3 +57,10 @@ PATH is the most interesting port to me as it’s described as a “weird langua
 Week 10
 
 In “What do Prototypes Prototype?”, example 2 is a “look-and-feel” prototype made specifically for 3D space-planning application. Its purpose was to get feedback from users as quickly as possible as to whether the look and feel of the handle box user interface was promising. Example 10 is a pizza box prototype of an architect’s computer, concerning the design of a portable computer for architects who need to gather info on building sites. By using the size of the box and adding an estimated weight of what the computer itself would weigh, developers tested how architects would carry the box, what else they carried with them. and what tasks had to be done. I believe that for the final we are making a look-and-feel prototype, as these prototypes are built simulate what it would be like to “look at and interact with”, and we are in essence building a look-and-feel prototype of a piece of Resident Evil 1, something that simulates the real thing.
+
+
+***
+
+11/27
+
+Over the course of the Thanksgiving break I did more preparation work than anything do to an issue with merging our builds together (specifically mine) so I couldn’t continue working on the map final draft. Instead I practiced with the rigging mechanics we learned two classes ago, working with simple cube/cylinder builds to better understand how to do it (since I was still a little fuzzy on some things after the lecture class). Also, I watched the game play through again and took screenshots of many of the wallpaper textures that we’ll want to recreate in our final emulation.
