@@ -170,3 +170,15 @@ I am not sure what specifically I should be doing this week and that is part of 
 _Write 150 words on what you've done for the project, and what you'll do next_
 
 I have worked on making the ball grow as it picks stuff, only pick up smaller stuff, and give objects and ball a size/weight score. I also made it display the current size in the UI and worked on a greybox for the level. Next I want to continue making 3D models to flush out the scene more, and organize what we need to have the solid core prototype ready.
+
+_how did code review go? did you learn / realize anything about any part of your project, or workflow?_
+
+Code Review was helpful in seeing ways to improve our code, but in all honesty I already knew we had to do a lot of cleanup and removal of old systems. It most useful in getting us to talk and discuss as a group what we need to combine and remove in order to get a gameplay ready prototype for in class playtest. 
+
+_talk about one thing you are doing well_
+
+One thing I am doing well is making stuff that has to be done for class. I am fine taking the jobs that nobody else wants.
+
+_talk about one thing you need to improve; how are you going to improve at it?_
+
+I need to work more and make more stuff in order for the group to distribute the work more evenly and make more significant progress. I am going to try to put together the actual level greybox so we can test our systems more accurately.
