@@ -84,3 +84,7 @@ Week 9:
 Week 10:
 
 This week, while we're not necessarily completing things in our originally scheduled order, I feel mostly ok about how much work has been completed. The inventory system is mostly done and I've added most of the weapons. Going forward we need to finish the inventory system (which we were originally going to do this past week) and how the inventory system works with the items. This past week I completed and tuned the rest of the weapons and prepared for integration into the inventory system. I've also started doing the music and sound effects.
+
+Week 11:
+
+This past week (I apologize for not submitting this on time as I misread the assignment thinking that It was due on the 27th, and I was also having some sourceTree issues). The Code review went pretty well and I agree that I could have probably put things in an array to make it easier for myself. I also think our group wide workflow is a bit disorganized. I think I'm generally doing well with writing systems that can be easily added on to later. I need to be more organized and try and communicate with the group better. 
