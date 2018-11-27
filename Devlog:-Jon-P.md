@@ -129,3 +129,19 @@ After the merge conflicts in the beginning and the fiasco that created, everythi
 
 Last week I worked on our movement and boost. I had a little trouble with which way I should organize the script but everything is moving like it should. I’m getting started on our sound manager script, we’ll see if this prompts any issues. But, I don’t predict it will cause any problems. Other than the sound script, I just have a few 3D models to create. Development issues have been minimized because of the communication and support among group members. 
 
+**11.**
+
+**how did code review go? did you learn / realize anything about any part of your project, or workflow?**
+
+The code review went well but I realized I need to comment my code a little more rigorously. This isn’t just for group comprehension but for me when I look back at my work. 
+
+**talk about one thing you are doing well**
+
+I’m doing well on attempting to finish the tasks I have, UI order system and sound effects. I planned out the workflow and necessary features to replicate Overcook. But struggle in implementation. 
+
+**talk about one thing you need to improve; how are you going to improve at it?**
+
+I think I need to improve on communication. When attempting to complete my given tasks, I’ll iterate through various methods of task implementation. Often spending too much time working on a method that won’t implement. If I communicate my struggles more, I’m sure my group will have insight that could help me finish. 
+
+
+
