@@ -1,3 +1,9 @@
+**// Project check-in**
+1. The code review went really well, I realize how different scripts can work with each other. How player camera controller, and player movement scripts work together; how the ball sticking script and ball size script are working together. The work flow definitely feels more clear right now as a group. 
+2. One thing I am doing well is definitely modeling. Modeling assets that need to be done and organizing them with UVs and files is something that I am doing and will continuously doing. 
+3. I have to improve on understanding the code better, and know what key words to Google when I do not know how to code something. Since everyone in group is working on different stuffs, sometimes things will get done but I do not know what are being done. Therefore, I need to understand what are these codes and how are they working. I think this will get improved when doing more code reviews with group mates as well. 
+  
+
 **// Reflect on your Project**
 1. To be honest, I feel quite excited for the project. Everyone in the group is making some progress and the project is moving. Another good part in the group project is that everyone is helping each other. As long as we keep everything on track and on time, I am not too worried on our project, so I feel good for now.
 2. I started working on maya models this week since Katamari is a lot to model and our group feel like we have to model from now. Basically I was just making those little elements on the ground (those are the stuff that the player collect and stick on to the ball). Also, I fixed the player movement with the help of our group mate so now the player will not slide when they stop moving. 
