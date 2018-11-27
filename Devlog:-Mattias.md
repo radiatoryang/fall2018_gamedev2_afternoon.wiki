@@ -76,4 +76,8 @@ Luckily, everything is really low-poly so we don't have to spend all that much t
 
 ### 11/27 ###
 
+The code review went well overall. More than anything, it made super clear the importance of commenting, as well as the usefulness of USAGE and INTENT messages at the beginning of the script. Additionally, it was a reminder of how difficult it can be to have multiple people working on different scripts that all need to be cohesive in one system.
 
+As a group, I think we've done a really good job divvying up the workload, and have allowed people to focus in on the things they feel the strongest at, or have the greatest desire to work on. Personally, I think I've done a good job ensuring that all of the different systems work cohesively together, as well as giving Maya advice, since I am currently taking 3D modeling and therefore have a lot more experience working in Maya.
+
+As a group, I can't think of anything big we could be doing better, besides improving our out of class communication. Our slack channel is pretty dead. Personally, I could put more time into Modeling, as well as actually implement the starting screen that I've been claiming to do since the beginning.
