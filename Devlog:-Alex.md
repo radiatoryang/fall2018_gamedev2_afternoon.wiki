@@ -92,3 +92,8 @@ I'm really amused by LOLCODE. Not only is it baffling to me that someone created
 I'm feeling relatively okay in regards to the project. Outside of git, I'm mostly going to be working on modeling things for the game. I'm confident it's something I can manage, but it does take me a lot of time, so I'm mostly waiting for Thanksgiving break to swing around so that I can actually spend some time on it all. For now, there's too many tests and projects to deal with that's due before break, so it's difficult for me to cut out a good chunk of time for modeling. 
 
 The area I don't have a lot of experience with would be animation. I haven't looked into it too much yet, since I've only just started on a lot of the base models, but I do find it a pretty intimidating bit that I'll have to tackle. 
+
+**Week Eleven???**
+
+The code review made me glad to be spending most of my time on modeling. Our group seems to be having slight difficulties in priority and reorganizing some of the code-heavy mechanics, and feels a bit like a massive bowl of tangled spaghetti. At least that's how it feels talking about it. :)
+Animations are a rough time, but I've gotten significantly faster at modeling now that I'm becoming more familiar with the different tools, so that's nice.
