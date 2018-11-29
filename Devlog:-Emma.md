@@ -59,3 +59,9 @@ what kind of prototype are you making for the final project, and why?
 I'm feeling alright about my progress. Unfortunately, my computer completely conked last week, so I've got to redownload Unity, Maya, and Rider on my new one and get our project back into my system. Luckily, I pushed and committed all of my changes before said conking. SO there's that. 
 
 Other than getting the programs back, this week I have to figure out the health system. I have it... partly working? It animates down when you lose health, but I can't figure out how to animate it back up because I forgot the steps that Connor told me to do. Other than that, I have to start worrying about the UI art-pass, because that potentially means changing the code from UI text to switching sprites and I have no idea how to do that. Maybe I can make a M64 font so I don't have to do that for lives, coins, and stars. But I'll definitely have to do it for health either way.
+
+**Week Twelve: Devlog Update**
+
+I COMPLETELY FORGOT TO UPDATE MY DEVLOG. AAAAAAGH.
+
+I have about two hours total per week outside of class to work on things. :) So that's fun. Otherwise, though, I'm getting more and more familiar with Maya as time goes on, which is wonderful because it means modeling is coming quicker and easier every time I do it. I've got the big "C"-shaped platform done as well as the Space Needle-shaped thing that turned out to be more complicated than I thought. Actually making the UVs look really low-res has proved to be a huge challenge, and will become even more of one when I have to figure out the skybox inevitably... other than that, it's just a lot of UV painting which is super easy and 3d modeling, which is also getting easier. So I can utilize those 2 hours per week pretty well, fortunately.
