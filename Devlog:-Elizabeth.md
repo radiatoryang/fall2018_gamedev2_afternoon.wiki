@@ -129,3 +129,9 @@ I think I was pretty decent at blocking out the map and working on my own. Nonet
 
 ### Talk about one thing you need to improve; how are you going to improve at it?
 We are still having some troubles with Sourcetree and merging conflicting changes. I'm trying to seek help as much as possible 
+
+# Devlog 13
+### emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+I feel optimistic but also 
+
+### talk about one specific problem that happened with the project, and how the group fixed it
