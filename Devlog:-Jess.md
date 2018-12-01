@@ -1,3 +1,15 @@
+emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+talk about one specific problem that happened with the project, and how the group fixed it
+
+## Devlog_13
+PROJECT UPDATE
+
+Emotionally, how do you feel about the project right now? And why do you feel that way?
+* Right now, I'm excited but also a little worried and stressed! It's coming together and we've made a lot of progress, and of course it's always super exciting to have a working playable prototype, but it's stressful to think about how much work we still have to do under the little amount of time we have left. I think it's definitely manageable but we're going to really have to get down to business and work hard to finish up the game fully in the next two weeks!
+
+Talk about one specific problem that happened with the project and how the group fixed it.
+* I think the biggest problems that we've faced as a group have all been Git related. None of us have had a whole lot of experience with working with SourceTree and GitHub in a large group, so it's always stressful to pull and push and merge our projects together. Recently, a member of our group, acting under misinformed guidance, accidentally deleted something from their SourceTree. That ended up messing up their project file and they were missing a lot of models that another group member had made. So we all made sure to communicate and not do anything with pull requests or Git while this problem was being solved with the help of Robert. Now, we all make sure to communicate really thoroughly with one another and always double check before making any big changes to Git. 
+
 ## Devlog_11
 PROJECT CHECK IN
 
