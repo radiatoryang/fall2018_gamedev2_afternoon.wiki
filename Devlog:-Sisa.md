@@ -1,3 +1,9 @@
+**// Devlog 13 Project Check-in As Usual**
+1. Emotionally, I am kind of worried yet excited about our Project, Katamari. On one hand, it is a lot of work to do, regardless of the coding part, the amount of art asset is a huge problem that everyone of us is dealing with it. On the other hand, expect for the huge amount of art asset, there will just be minor things that we still need to do. Thanks to my group mate, everyone contributes to this project a lot (especially the coding part with I did not do much on ) Now the core game mechanics are working really well, so I am excited to see how everything put up will be. So, emotionally, worried yet excited.
+2. One problem with our group and we fixed it is problem with source tree and git. Since there is tons of asset to put into the project, we will end up with conflicts for every pull requests. At first, we put everything that we inserted in the project with our initials, but somehow there are still problems when our actions just blended. The only thing we can do is to check it with each other step by step. (literally step by step) from checking the steps to merge and solve conflicts to how to create a new pull request...etc.  Now, we are more confident with the process of source tree and git, so we are working more productively and united. 
+
+---
+
 **// Project check-in**
 1. The code review went really well, I realize how different scripts can work with each other. How player camera controller, and player movement scripts work together; how the ball sticking script and ball size script are working together. The work flow definitely feels more clear right now as a group. 
 2. One thing I am doing well is definitely modeling. Modeling assets that need to be done and organizing them with UVs and files is something that I am doing and will continuously doing. 
