@@ -1,5 +1,11 @@
 Sup.
 
+# Dev Log 13: "Devlog cont'd cont'd cont'd"
+
+> Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited?... And why do you feel that way?
+
+> Talk about one specific problem that happened with the project, and how the group fixed it.
+
 # Dev Log 12: "Devlog cont'd cont'd"
 
 > How did code review go? did you learn / realize anything about any part of your project, or workflow?
