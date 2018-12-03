@@ -81,3 +81,9 @@ The code review went well overall. More than anything, it made super clear the i
 As a group, I think we've done a really good job divvying up the workload, and have allowed people to focus in on the things they feel the strongest at, or have the greatest desire to work on. Personally, I think I've done a good job ensuring that all of the different systems work cohesively together, as well as giving Maya advice, since I am currently taking 3D modeling and therefore have a lot more experience working in Maya.
 
 As a group, I can't think of anything big we could be doing better, besides improving our out of class communication. Our slack channel is pretty dead. Personally, I could put more time into Modeling, as well as actually implement the starting screen that I've been claiming to do since the beginning.
+
+### 12/3 ###
+
+Overall, I think my feelings toward the project are a combination of excitement and stress. It was so cool to do a test before class ended on thursday with a few of the textures on the models and feel everything starting to come together. It's definitely always a watershed moment when things like textures and music get added to a game and it finally starts to feel like the real thing, or the idea you had in your head. I'm also stressed though, because we still need to actually box out the level and figure out how things will go, and good-feeling camera control is proving to be really tricky to perfect.
+
+More than anything else, we've all had a really tough time getting used to the Git workflow, but we've gotten good at consulting all of the team before going to the internet or to you (Robert? the professor? who is this addressed to/for???) or Corey for help. Additionally, I finally thing we're starting to get the hang of Git and sourcetree
