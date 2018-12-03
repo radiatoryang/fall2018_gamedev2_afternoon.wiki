@@ -132,6 +132,7 @@ We are still having some troubles with Sourcetree and merging conflicting change
 
 # Devlog 13
 ### emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
-I feel optimistic but also 
+I feel optimistic but also stressed out because there are only around 2 weeks left. I know that we won't get most of what we wanted done, but that's just the nature of game development and I will be satisfied with whatever we have.
 
 ### talk about one specific problem that happened with the project, and how the group fixed it
+We had some problems with different versions of the map scene file and not being able to merge on github because of conflicts. I talked to Robert and Corey and managed to fix the merge conflicts and created multiple map scenes that we will now be able to draw from and put together in the final scene.
