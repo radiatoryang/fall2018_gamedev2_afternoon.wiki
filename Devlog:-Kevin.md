@@ -182,3 +182,13 @@ One thing I am doing well is making stuff that has to be done for class. I am fi
 _talk about one thing you need to improve; how are you going to improve at it?_
 
 I need to work more and make more stuff in order for the group to distribute the work more evenly and make more significant progress. I am going to try to put together the actual level greybox so we can test our systems more accurately.
+
+Devlog 13
+
+_how do you feel about the project right now?_
+
+I feel anxious about actually getting it done right now, but I am happy with the amount of work I am putting towards the project personally. I feel like the project is fun to work on for me and I enjoy the challenge. I feel anxious though because I genuinely don’t know if we can achieve the final version we want.
+
+_talk about one specific problem_
+
+The biggest problem we are facing is sounds and music. It feels like everything else is more important and already taking up all our time. Unless we begin working religiously on this project and ignore the other 3 group final projects I have for other classes then I don’t see how we can possible learn sound design and how to make music that sounds like katamark and frankly it just feels so unnecessary because I never plan on making music professional ever and want to focus on the parts of the project that are actually valuable to my education.
