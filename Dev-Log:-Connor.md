@@ -4,6 +4,8 @@ Sup.
 
 > Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited?... And why do you feel that way?
 
+I'm excited! Really, I am. It's so immensely satisfying to see a project of this scope come tog ether so nicely. It's just such a great feeling to finally see your work coalescing into something you're proud of. For me, I'm definitely proud of my work doing the model for Mario, it's been my favorite part about the project.
+
 > Talk about one specific problem that happened with the project, and how the group fixed it.
 
 # Dev Log 12: "Devlog cont'd cont'd"
