@@ -89,8 +89,7 @@ Week 11:
 
 This past week (I apologize for not submitting this on time as I misread the assignment thinking that It was due on the 27th, and I was also having some sourceTree issues). The Code review went pretty well and I agree that I could have probably put things in an array to make it easier for myself. I also think our group wide workflow is a bit disorganized. I think I'm generally doing well with writing systems that can be easily added on to later. I need to be more organized and try and communicate with the group better. 
 
-emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
-talk about one specific problem that happened with the project, and how the group fixed it
 
-Week 12:
+
+Week 14:
 I feel optimistic but very cautious about the project going forward. There are a lot of things that are important that still aren't necessarily working properly, and we're somewhat disorganized as of right now. That being said, last week we started to organize a little more effectively and will hopefully be able to convert this into a higher level of overall productivity going forward. This past week we were having issues with some communication and making sure everyone was on the same page, so we used our git board and our discord more to make sure everyone was working on a more rigid schedule at the beginning of the week.
