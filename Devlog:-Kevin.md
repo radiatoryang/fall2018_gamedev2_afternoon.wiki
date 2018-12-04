@@ -31,7 +31,7 @@ What was both surprising and boring was how Liz England expanded so thoroughly o
 
 **Devlog 2**
 
-** Crash Course CS **
+**Crash Course CS**
 
 _Why do we rely on triangles instead of quads (squares) in 3D graphics?_
 
@@ -155,7 +155,7 @@ _what kind of prototype are you making for the final project, and why?_
 
 The prototype for the final project is implementational and role because it is purely focusing on mechanics and copying katamari as closely as possible while ignoring any art pass for now. After mechanics are set an art pass will be done making it a look and feel prototype.
 
-** Devlog 10 **
+**Devlog 10**
 
 _other than the giant Git mess this week, how else are you feeling?_
 
@@ -165,7 +165,7 @@ _what are you working on this week? is there anything you don't know how to do?_
 
 I am not sure what specifically I should be doing this week and that is part of the problem. For most of the project in general I don't know how to do it, but I just figure it out with lots of googling, patience, and communication with Mattias, Robert, and Corey.
 
-** Devlog 11 **
+**Devlog 11**
 
 _Write 150 words on what you've done for the project, and what you'll do next_
 
@@ -183,7 +183,7 @@ _talk about one thing you need to improve; how are you going to improve at it?_
 
 I need to work more and make more stuff in order for the group to distribute the work more evenly and make more significant progress. I am going to try to put together the actual level greybox so we can test our systems more accurately.
 
-Devlog 13
+**Devlog 13**
 
 _how do you feel about the project right now?_
 
