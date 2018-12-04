@@ -65,6 +65,7 @@ link to pull request below here
 * [Emma's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/23)
 * [Ariana's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/24)
 * [Jess's Pull Request](https://github.com/bratzgirlxoxo/___Katamari_Dev___/pull/22)
+* [Sisa's Pull Request](https://github.com/bratzgirlxoxo/___Katamari_Dev___/pull/21)
 
 
 
