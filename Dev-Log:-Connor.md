@@ -4,9 +4,11 @@ Sup.
 
 > Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited?... And why do you feel that way?
 
-I'm excited! Really, I am. It's so immensely satisfying to see a project of this scope come tog ether so nicely. It's just such a great feeling to finally see your work coalescing into something you're proud of. For me, I'm definitely proud of my work doing the model for Mario, it's been my favorite part about the project.
+I'm excited! Really, I am. It's so immensely satisfying to see a project of this scope come tog ether so nicely. It's just such a great feeling to finally see your work coalescing into something you're proud of. For me, I'm definitely proud of my work doing the model for Mario, it's been my favorite part about the project. Just how much I'm learning alone is amazing, it's wild to think just how far I've come from the midterm, when I couldn't even rig a shitty human model. And, yeah, I've still got so much to learn and have so much room to grow, but just this little bit of growth has me breaking into a stupid grin every time I see Mario move.
 
 > Talk about one specific problem that happened with the project, and how the group fixed it.
+
+So this'll be brief cause I'm not 100% about the specifics, but in Mario 64, whenever the camera is rotated, Mario's rotation is altered as well, it's like whatever button press that sends Mario forward is relative to where the camera is. So I was gonna go about it by making so stupidly complicated system of if statements (which was a bad idea), and Nick was going to alter something in the camera script (which was also a bad idea), but it turned out Andrew solved the problem right then and there! It was real funny in class too, cause I thought it would be some complicated solution but no, it's like 1 or 2 lines of code! Pretty sure it's Vector3.pointTowards or something like that.
 
 # Dev Log 12: "Devlog cont'd cont'd"
 
