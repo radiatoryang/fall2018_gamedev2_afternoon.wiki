@@ -61,6 +61,7 @@ HOMEWORK GOES BELOW HERE
 link to pull request below here
 ***
 * [Rowan's Pull Request](https://github.com/rowanqueue/undercooked/pull/40)
+* [Connor's Pull](https://github.com/connorallenkilpatrick/SuperMayo64/pull/22)
 
 
 
