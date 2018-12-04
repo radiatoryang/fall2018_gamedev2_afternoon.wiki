@@ -146,11 +146,11 @@ I think I need to improve on communication. When attempting to complete my given
 **12.**
 **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**
 
-I’m feeling confident about our project right now. I think our group has a strong grasp on the necessary systems we need to implement. I’m looking forward to seeing and playing our final project. 
+I’m feeling confident about our project right now. I think our group has a strong grasp on the necessary systems we need to implement. I’m looking forward to seeing and playing our final project. This is in a large part due to my groups task management and implementation.
 
 **talk about one specific problem that happened with the project, and how the group fixed it**
 
-We had issues with the inventory and item system. But after a group meeting we were able to talk about the issues and delegate the actions needed to fix the issue. The stand up meetings have become more helpful over the development process.
+We had issues with the inventory and item system. But after a group meeting we were able to talk about the issues and delegate the actions needed to fix the issue. The stand up meetings have become more helpful over the development process. Other than this we haven't had too many problems. Most of the bugs have been pretty simple fixes or wrong object or variable assignments in the inspector.
 
 
 
