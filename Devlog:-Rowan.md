@@ -154,6 +154,17 @@ Pretty much every system I've implemented, I've tried to make it work in such a 
 
 I've been pretty bad about actually giving this project the time it deserves, after I work on my other 3 group project finals. I'm definitely going to work on that by actually scheduling time out this week to work strictly on this project, rather than just whenever I'm done with the others.
 
+# Week 13
+
+## Week Something Else?? for Overcooked
+
+### Emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+
+I think we're in a good place? We have a lot of time left and a majority of the mechanics done. We haven't really been able to test and finetune anything because most things won't work if other things aren't working at the same time, so once thats the case we can really get going. It is very unlikely that we will end up without a functioning end product.
+
+### Talk about one specific problem that happened with the project, and how the group fixed it
+
+We've had to redefine how items work in the game a few times and this has led to us having to refactor all code that interacts with it across the board. As a group, we've done pretty well with having to modify many different scripts in one commit in such a way that no one is locked out of work they need to do due to poor management in this refactoring.
 
 
 
