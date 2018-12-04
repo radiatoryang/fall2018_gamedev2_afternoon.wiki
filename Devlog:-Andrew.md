@@ -1,3 +1,8 @@
+## Week 13 Reflection
+We have a little over a week to finish working on our clone of Super Mario 64. Although there is still quite a lot to do/fix, I'm not too worried. Our group has consistently been getting work done and progressing toward our final goal. I think from the beginning of the project, our scope was appropriate for the amount of time we had. So far, we haven't run into any huge problems. Most problems we have encountered would be solved by the next week.
+
+Most of my time on this project was spent on the movement controller for Mario. One issue we ran into was that when Mario jumped into the air, when he landed, his collider would partially enter the floor due to the amount of velocity he had. This was a problem because it would cause Mario to greatly lose velocity horizontally as well since he had basically dug himself into a hole. This is probably not the most elegant fix, but we made our grounded raycast also dampen Mario's fall when he was close to the ground. This wouldn't happen too far from the ground, so from the player's normal perspective, you can barely tell his fall was being slowed down before impacting the ground.
+
 ## Week 10 Reflection
 For the last two weeks we've mostly been focusing on coding the core features of the game/our level. I worked on some basic enemy behaviors and am now working with Nick on the player movement. Just devising how to replicate Mario's movement has been difficult and implementing it has proven to be even harder. However, I think the movement is one of the more challenging tasks in this assignment, so once we get it finished, a lot of our work will be done.
 
