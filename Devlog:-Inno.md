@@ -98,3 +98,6 @@ We’re making good progress. The game is coming together albeit at a slow pace.
 * talk about one thing you need to improve; how are you going to improve at it?
 
 Communication, and I have to definitely work at it. Sometimes I feel like I’m treating this project like a solo project just because I’m used to that and I know it’s bad.  I feel bad sometimes because deep down I feel it’s because showing that I need help is a weakness but it’s not. I don’t know why I keep putting pressure on myself to do tasks for other people but it’s only because I’m afraid I’ll be letting other people down if I’m not there to do something that’ll break the project for someone else. I really should take a break but I compulsively refuse to let myself perform some self care.  I think I’m going to try to focus less on coding and work on some art because it’ll be relaxing and also stop me from preventing my team from working on code.
+
+### Project Check In Part 2
+*
