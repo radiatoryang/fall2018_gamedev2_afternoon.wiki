@@ -192,3 +192,13 @@ I feel anxious about actually getting it done right now, but I am happy with the
 _talk about one specific problem_
 
 The biggest problem we are facing is sounds and music. It feels like everything else is more important and already taking up all our time. Unless we begin working religiously on this project and ignore the other 3 group final projects I have for other classes then I don’t see how we can possible learn sound design and how to make music that sounds like katamari and frankly it just feels so unnecessary because I never plan on making music professionally ever and want to focus on the parts of the project that are actually valuable to my education.
+
+**Devlog 14**
+
+_Talk about one task you completed and how long it took._
+
+I made the UI scripts that make it display the current ball size and most recently picked up item. 
+
+_Talk about a mistake you made or misunderstanding you had_
+
+I had so many misunderstandings about using SourceTree.
