@@ -39,6 +39,28 @@ HOMEWORK GOES BELOW HERE
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
 -->
 
+## WEEK 14 homework, due Dec 11
+
+### playtest today on Dec 6; next/last playtest Dec 13
+- update your taskboard / TO DO!!
+
+### devlog 14
+- talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+- talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
+### link to pull request with substantial commits made between Dec 7 - Dec 11
+- that is, do some work **OUTSIDE OF CLASS**
+
+***
+link to pull requests below
+***
+
+
+
+
+
+
+
 ## WEEK 13 homework, due Dec 4
 
 ### prepare for PLAYTEST and CODE REVIEW next week
