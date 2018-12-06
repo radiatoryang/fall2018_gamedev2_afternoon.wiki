@@ -136,3 +136,10 @@ I feel optimistic but also stressed out because there are only around 2 weeks le
 
 ### talk about one specific problem that happened with the project, and how the group fixed it
 We had some problems with different versions of the map scene file and not being able to merge on github because of conflicts. I talked to Robert and Corey and managed to fix the merge conflicts and created multiple map scenes that we will now be able to draw from and put together in the final scene.
+
+# Devlog 14
+### talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+
+My 3D models for the weapons were finished 
+
+### talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it? 
