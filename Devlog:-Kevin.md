@@ -197,8 +197,8 @@ The biggest problem we are facing is sounds and music. It feels like everything 
 
 _Talk about one task you completed and how long it took._
 
-I made the UI scripts that make it display the current ball size and most recently picked up item. 
+I made the UI scripts that make it display the current ball size and most recently picked up item.  I was entirely familiar with UI or scripting it in so I made the mistake of trying to use void OnGUI() instead of just using UnityEngine.UI; and implementing things in the inspector. It was a real learning experience and fun to figure out how to connect variables from other scripts into the UI. I still have to polish it and make it look like Katamari. Overall it took me around an hour of work collectively in figuring it all out and implementing it in the scene.
 
 _Talk about a mistake you made or misunderstanding you had_
 
-I had so many misunderstandings about using SourceTree.
+I had so many misunderstandings about using SourceTree. This has definitely been the hardest challenge and most difficult thing to learn for me. It is a very confusing still, but I have honestly gotten better. It all feels really unintuitive actually and has its own weird vocabulary and rituals. I made mistakes in merging that let GIT put weird lines in our scripts and deleted some of our lines and had to go and fix that. Overall it was a learning experience though
