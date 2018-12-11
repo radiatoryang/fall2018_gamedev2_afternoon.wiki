@@ -79,7 +79,7 @@ link to pull requests below
 * [Inno's Pull Request](https://github.com/HaveACookie/GameDevIntFinalSrcTree/pull/20/)
 * [Nick's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/29)
 * [Ariana's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/30)
-* Jon's Pull Requests [1](https://github.com/rowanqueue/undercooked/pull/46) [2](https://github.com/rowanqueue/undercooked/pull/43)
+* Jon's Pull Requests [1](https://github.com/rowanqueue/undercooked/pull/46) [2](https://github.com/rowanqueue/undercooked/pull/43)[3](https://github.com/rowanqueue/undercooked/compare/JonP?expand=1)
 * [Emma's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/31)
 * [Teague's Pull Request](https://github.com/rowanqueue/undercooked/pull/48)
 *[Christian's Pull Request(https://github.com/HaveACookie/GameDevIntFinalSrcTree/pull/21)
