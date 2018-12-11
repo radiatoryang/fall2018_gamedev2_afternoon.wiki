@@ -91,5 +91,11 @@ This past week (I apologize for not submitting this on time as I misread the ass
 
 
 
-Week 14:
+Week 13:
 I feel optimistic but very cautious about the project going forward. There are a lot of things that are important that still aren't necessarily working properly, and we're somewhat disorganized as of right now. That being said, last week we started to organize a little more effectively and will hopefully be able to convert this into a higher level of overall productivity going forward. This past week we were having issues with some communication and making sure everyone was on the same page, so we used our git board and our discord more to make sure everyone was working on a more rigid schedule at the beginning of the week.
+Week 14:
+
+talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
+This week I drafted a large portion of the music/sound assets for the game. It took a moderately long time, especially the music, where I had to listen to the original over and over. I had a hard time distinguishing between a viola and a french horn in one specific section and it held me up a lot. On another note I ended up messing up some of the camera triggers as its very hard to keep track of what camera goes where because of the way the camera manager assigns cameras based on number in inspector list. I had to take a lot of time to go through each individual one to fix it.
