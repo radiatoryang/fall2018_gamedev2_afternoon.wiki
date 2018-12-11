@@ -60,6 +60,7 @@ link to pull requests below
 * [Rowan's Pull Request](https://github.com/rowanqueue/undercooked/pull/49)
 * [Andrew's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/28)
 * [Inno's Pull Request](https://github.com/HaveACookie/GameDevIntFinalSrcTree/pull/20/)
+* [Nick's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/29)
 
 
 ## WEEK 13 homework, due Dec 4
