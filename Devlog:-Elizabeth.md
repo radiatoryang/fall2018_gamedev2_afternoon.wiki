@@ -140,6 +140,7 @@ We had some problems with different versions of the map scene file and not being
 # Devlog 14
 ### talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
 
-My 3D models for the weapons were finished 
+I've been assigned to do the 3D models for the weapons for a while now, but I haven't gotten around to it until this week because there were so many other things we had to do beforehand. Even though I did it now, we haven't gotten around to implementing it in the actual game because Jill isn't fully rigged yet. Overall, I had a lot of fun modelling the weapons and furniture. There's still a lot I have to do but hopefully I'll get most of it done before the deadline.
 
 ### talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it? 
+
