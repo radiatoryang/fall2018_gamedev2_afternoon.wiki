@@ -58,7 +58,7 @@ link to pull requests below
 * [Elizabeth's pull request](https://github.com/HaveACookie/GameDevIntFinalSrcTree/pull/19)
 * [Kevin's Pull Request](https://github.com/bratzgirlxoxo/___Katamari_Dev___/pull/27)
 * [Rowan's Pull Request](https://github.com/rowanqueue/undercooked/pull/49)
-
+* [Andrew's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/28)
 
 
 
