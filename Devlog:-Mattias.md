@@ -86,4 +86,10 @@ As a group, I can't think of anything big we could be doing better, besides impr
 
 Overall, I think my feelings toward the project are a combination of excitement and stress. It was so cool to do a test before class ended on thursday with a few of the textures on the models and feel everything starting to come together. It's definitely always a watershed moment when things like textures and music get added to a game and it finally starts to feel like the real thing, or the idea you had in your head. I'm also stressed though, because we still need to actually box out the level and figure out how things will go, and good-feeling camera control is proving to be really tricky to perfect.
 
-More than anything else, we've all had a really tough time getting used to the Git workflow, but we've gotten good at consulting all of the team before going to the internet or to you (Robert? the professor? who is this addressed to/for???) or Corey for help. Additionally, I finally thing we're starting to get the hang of Git and sourcetree
+More than anything else, we've all had a really tough time getting used to the Git workflow, but we've gotten good at consulting all of the team before going to the internet or to you (Robert? the professor? who is this addressed to/for???) or Corey for help. Additionally, I finally thing we're starting to get the hang of Git and sourcetree.
+
+### 12/11 ###
+
+One particularly difficult task was rigging the Prince for Katamari. In my head, I had this really simplified idea of all the different things that went into rigging... it was something like "oh we just create joints where there should be bending or movement and that's that." I was very, very wrong. I hadn't even thought about the idea of skin-weight painting, which in retrospect seems ridiculous not to consider. Overall rigging and rerigging probably took me anywhere between 4 and 6 hours in total, because I kept messing up the rig and having to delete it and change the mesh and then re-rig.
+
+When it comes to the project as a whole, I totally neglected to consider how difficult it would be to actually PUT TOGETHER a scene as cluttered and full of stuff as Katamari. Furthermore, I had totally overlooked the clever level design the creators of the game implemented, using the size/mass of different items as barriers to certain parts of the levels.
