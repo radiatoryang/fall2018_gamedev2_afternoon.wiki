@@ -152,6 +152,14 @@ I’m feeling confident about our project right now. I think our group has a str
 
 We had issues with the inventory and item system. But after a group meeting we were able to talk about the issues and delegate the actions needed to fix the issue. The stand up meetings have become more helpful over the development process. Other than this we haven't had too many problems. Most of the bugs have been pretty simple fixes or wrong object or variable assignments in the inspector.
 
+**13.**
+**talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?**
+
+When I coded the UI ordering system it took me probably around 4-5 hours in total if not more. I had originally tried to get the size of the Rect transform in relation to the size of the screen but, this proved difficult. As a result, I hard coded the size of the UI elements into the script. I was surprised to find that it was difficult to find the size of these elements in relation to the screen size and add the values of the displayed orders together so they would line up at the top of the screen.   
+
+**talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?**
+
+When coding the UI ordering system, I accidentally worked in our test level. During the time I was working on this Alex had added a number of assets and textures to the scene. When I attempted a pull request this error came out. Luckily we were able to copy and paste some of the code onto our playtest computer and negate having to resolve the numerous conflicts. 
 
 
 
