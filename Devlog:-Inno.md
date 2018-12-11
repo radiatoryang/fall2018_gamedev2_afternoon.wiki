@@ -100,9 +100,18 @@ We’re making good progress. The game is coming together albeit at a slow pace.
 Communication, and I have to definitely work at it. Sometimes I feel like I’m treating this project like a solo project just because I’m used to that and I know it’s bad.  I feel bad sometimes because deep down I feel it’s because showing that I need help is a weakness but it’s not. I don’t know why I keep putting pressure on myself to do tasks for other people but it’s only because I’m afraid I’ll be letting other people down if I’m not there to do something that’ll break the project for someone else. I really should take a break but I compulsively refuse to let myself perform some self care.  I think I’m going to try to focus less on coding and work on some art because it’ll be relaxing and also stop me from preventing my team from working on code.
 
 ### Project Check In Part 2
-*emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+* emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
 
 I think the project is going pretty well but I'm kinda worried because I couldn't work that much on the project because I was gone.  I had a hard time communicating and I was kept up with a ton of work at home.  But I have big hopes for what we can get done in the next two weeks!
 
-*talk about one specific problem that happened with the project, and how the group fixed it
+* talk about one specific problem that happened with the project, and how the group fixed it
 There was a problem with enemy spawning and doors not aligning so I had to explain how door id's work.  I have a system where the doors in the game search for other doors to move the player to in a specific instance of the game and it didn't work because the doors kept searching for doors in the wrong rooms.  Luckily its fixed now and I might now have to worry about it.  Maybe?
+
+### Devlog 14
+* talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+
+I made the textures this week, it actually took a really long time.  I made the textures through Asprite to make them as pixilated as the original game.  It was pretty hard because I'm not that much of an art oriented person and I also had to make sure the art properly looped over and was seemless through the asset.
+
+* talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
+I thought that the zombie 3D model wasn't done when it turned out it was.  Now that I cleared that up with McKenna we're good to go.
