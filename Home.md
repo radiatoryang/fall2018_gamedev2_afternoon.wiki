@@ -72,6 +72,7 @@ HOMEWORK GOES BELOW HERE
 link to pull requests below
 ***
 
+* [Connor's Pull request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/34)
 * [Elizabeth's pull request](https://github.com/HaveACookie/GameDevIntFinalSrcTree/pull/19)
 * [Kevin's Pull Request](https://github.com/bratzgirlxoxo/___Katamari_Dev___/pull/27)
 * [Rowan's Pull Request](https://github.com/rowanqueue/undercooked/pull/49)
