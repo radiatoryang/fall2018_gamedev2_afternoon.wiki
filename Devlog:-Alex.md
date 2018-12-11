@@ -97,3 +97,11 @@ The area I don't have a lot of experience with would be animation. I haven't loo
 
 The code review made me glad to be spending most of my time on modeling. Our group seems to be having slight difficulties in priority and reorganizing some of the code-heavy mechanics, and feels a bit like a massive bowl of tangled spaghetti. At least that's how it feels talking about it. :)
 Animations are a rough time, but I've gotten significantly faster at modeling now that I'm becoming more familiar with the different tools, so that's nice.
+
+**December 11th**
+I completed the wiggly little animation for walking for both characters. 
+It took so long.
+So long. 
+Like a good four hours. If I were to do it again right now, it wouldn't take anywhere near as long though, so it was mostly just because I was unfamiliar with the process. I found a solid Youtube tutorial for rigging, and that pretty much carried me through. I've had a reoccurring issue where deleting the histories on many of my models doesn't actually clear their histories, but I found out that duplicating and deleting the original model will do it just fine. 
+
+I don't think I've really had any specific misunderstandings about the project. I suppose the only thing that really didn't/isn't going as planned is having to scale things down, but ironically, that's how it goes.  We've cut fire, and I'm not sure where we are on washing dishes/spawning dirty plates, but the rest of the mechanics *should* still be finished at the end of the project.
