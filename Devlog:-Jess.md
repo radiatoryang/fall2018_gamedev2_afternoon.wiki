@@ -1,5 +1,12 @@
-emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
-talk about one specific problem that happened with the project, and how the group fixed it
+## Devlog_14
+PROJECT UPDATE
+
+Talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+* I worked on the AI controller for the random mice and snails running around the level. The player can't interact with them but it adds immersion and is pretty cute! It took maybe 3-4 hours, including debugging stuff. It definitely took longer than expected because there were features that I had to keep adding in that I originally didn't plan for, such as making sure that the AI didn't create impossible new destinations. Figuring out how to do that was the trickiest part, but I used raycasting, so it wasn't too difficult overall.
+
+Talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+There were a few days where I didn't realise that I was accidently working on master on GitHub. So I had to discard all my changes and redo everything on my own branch. That was really frustrating because my Unity was also lagging really bad, so everything was taking 3x as long as it normally would, but thankfully I had only been importing models and applying their textures, so it wasn't too bad and I was able to reimport everything fairly quickly.
+
 
 ## Devlog_13
 PROJECT UPDATE
