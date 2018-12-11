@@ -61,6 +61,7 @@ link to pull requests below
 * [Andrew's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/28)
 * [Inno's Pull Request](https://github.com/HaveACookie/GameDevIntFinalSrcTree/pull/20/)
 * [Nick's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/29)
+* [Ariana's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/30)
 
 
 ## WEEK 13 homework, due Dec 4
