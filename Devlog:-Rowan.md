@@ -166,5 +166,16 @@ I think we're in a good place? We have a lot of time left and a majority of the 
 
 We've had to redefine how items work in the game a few times and this has led to us having to refactor all code that interacts with it across the board. As a group, we've done pretty well with having to modify many different scripts in one commit in such a way that no one is locked out of work they need to do due to poor management in this refactoring.
 
+# Week 14
+
+## It's a Week
+
+### Talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+
+So I knew from the beginning that getting the display of the UI to go as smoothly as it does in Overcooked was going to be difficult, but the more I worked on it, the more difficult it seemed. I thought it would be over in about an hour, but I didn't really have something I 'liked' until about 3 hours in. It was basically an issue with the whole UI canvas unit numbers being entirely different than Unity units and different on different screen sizes... for a reason that technically makes sense but is annoying when you're trying to get stuff to, y'know, work.
+
+### Talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
+A pretty big misunderstanding I had was how the movement worked? I made a demo of it pretty early on and thought it worked kinda well but then realized that it would never actually work when two different players were in the same scene. After talking about it, we decided that the best solution was to put Jon on movement instead since he was better at that sort of thing. Delegation wins out.
 
 
