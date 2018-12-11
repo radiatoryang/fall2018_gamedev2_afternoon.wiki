@@ -144,3 +144,4 @@ I've been assigned to do the 3D models for the weapons for a while now, but I ha
 
 ### talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it? 
 
+I made lots of mistakes when I was making the original map layout. I didn't know about things like the impossible rooms (rooms that make no sense in the map, but exist within the game) until I was completely done with the layout. Other problems with scale, size of walls and ceiling height also emerged. McKenna fixed a lot of the issues later on so I am really grateful for such great teammates. 
