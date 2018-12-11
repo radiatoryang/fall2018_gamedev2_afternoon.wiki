@@ -48,7 +48,7 @@ HOMEWORK GOES BELOW HERE
 	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
 
 ### 2. documentation (1 per person), submit via Slack DM to me
-- 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I suspect you copy-and-pasted without any modification or understanding, then I will lower your grade and _make a note in your PERMANENT RECORD_
+- 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I find out you copy-and-pasted rando code without any modification or understanding, then I will lower your grade
 - 1 image of a model you made in Maya, with wireframe overlay enabled
 - 1 link to a page on your final project github wiki -- documentation that you wrote!
 	- 150+ words about how 1 "system" or feature of your game works
