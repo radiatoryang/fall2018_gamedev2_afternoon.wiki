@@ -64,6 +64,7 @@ link to pull requests below
 * [Ariana's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/30)
 * Jon's Pull Requests [1](https://github.com/rowanqueue/undercooked/pull/46) [2](https://github.com/rowanqueue/undercooked/pull/43)
 * [Emma's Pull Request](https://github.com/connorallenkilpatrick/SuperMayo64/pull/31)
+* [Teague's Pull Request](https://github.com/rowanqueue/undercooked/pull/48)
 
 
 ## WEEK 13 homework, due Dec 4
