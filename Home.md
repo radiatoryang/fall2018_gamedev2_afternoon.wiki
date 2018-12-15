@@ -46,6 +46,7 @@ HOMEWORK GOES BELOW HERE
 - 1 paragraph description with 2+ screenshots
 - link to game footage on youtube or whatever
 	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
+- **PASTE A LINK TO THE FINAL PROJECT ITCH IO PAGE BELOW!**
 
 ### 2. documentation (1 per person), submit via Slack DM to me
 - 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I find out you copy-and-pasted rando code without any modification or understanding, then I will lower your grade
@@ -55,7 +56,35 @@ HOMEWORK GOES BELOW HERE
         - try to explain as if someone else had to recreate your system without seeing your code or scene; be detailed and specific and use plain language
 	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", "how does it know when to play X sound", "how does the intro cutscene work", etc.
 	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
+***
+link to your final project itch io page below here, one link per group
+***
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
 ## WEEK 14 homework, due Dec 11
 
 ### playtest today on Dec 6; next/last playtest Dec 13
@@ -204,7 +233,6 @@ link to your github repo and/or your github fork below here (no WebGL required t
 - Connor: [GitHub Repo](https://github.com/connorallenkilpatrick/SuperMaio64)
 -Jon [Git Fork](https://github.com/JonBPoulter/othercooked)
 	
-<!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
 - introduce yourselves
 - what kinds of games do you like to play?
@@ -217,7 +245,6 @@ Jess, Kevin, Oliver
 Jon, Teague
 Inno, McKenna
 Mattias, Sisa</pre>
--->
 
 ## PROC GEN LAB, due October 30
 
@@ -257,7 +284,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 
 ***
 ***
-<!--
+
 ## MIDTERM PROJECT: autobiographical game (solo project)
 - choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
 - keep it **small** (you only have 3-4 weeks to do this), keep it **short (1-4 minutes long)**
