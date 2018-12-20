@@ -1,5 +1,15 @@
 Sup.
 
+# Dev Log 14: "Devlog cont'd cont'd cont'd cont'd"
+
+> Talk about one task you completed, and how long it took -- it probably took longer than you predicted... Why? Was anything surprisingly difficult or tricky?
+
+This is late, but better late than never? Definitely modeling and rigging Mario. Making Mario wasn't hard, it was more tedious than anything, since I was using the actual model open in another Maya window as reference, it was less about getting shapes to look how I wanted, but more me getting Maya to cooperate, especially when it came to rigging. The amount of times I re-rigged Mario is absurd, and that just was for the initial animation test! But I'll honest, some shapes really stumped me. For example, I was stuck on Mario's gloves since I couldn't figure out what the starting shape would be, and tried to macgyver it with a circle with low subdivisions and a cube, but in the end, it ended up being a cube I subdivided and extruded, with the vertices tweaked manually. Biggest time-sink, definitely.
+
+> Talk about a mistake you made or a misunderstanding you had about the project... When did you realize it, and how did you resolve it?
+
+And what do you know, it's back to Mario model. This time it's how I set the rig up. So me, not knowing how traditional rigs work, initially made Mario's chest joint the parent joint to every other joint in the rig. And only _after_ making several animations and exporting to Unity did I figure out that you're supposed to make the hip the parent joint. So I went back into Maya, the sweet, naive person I once was, thinking I could just make the hip joint the parent in the hierarchy. I was wrong, obviously. This created a cascade of failures throughout the model, with Mario's entire lower body stretched super far below everything else, forcing me to manually go through the timeline and manually edit each key frame to fix the mistake. :)
+
 # Dev Log 13: "Devlog cont'd cont'd cont'd"
 
 > Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited?... And why do you feel that way?
