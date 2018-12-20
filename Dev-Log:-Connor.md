@@ -8,7 +8,9 @@ This is late, but better late than never? Definitely modeling and rigging Mario.
 
 > Talk about a mistake you made or a misunderstanding you had about the project... When did you realize it, and how did you resolve it?
 
-And what do you know, it's back to Mario model. This time it's how I set the rig up. So me, not knowing how traditional rigs work, initially made Mario's chest joint the parent joint to every other joint in the rig. And only _after_ making several animations and exporting to Unity did I figure out that you're supposed to make the hip the parent joint. So I went back into Maya, the sweet, naive person I once was, thinking I could just make the hip joint the parent in the hierarchy. I was wrong, obviously. This created a cascade of failures throughout the model, with Mario's entire lower body stretched super far below everything else, forcing me to manually go through the timeline and manually edit each key frame to fix the mistake. :)
+And what do you know, it's back to Mario model. This time it's how I set the rig up. So me, not knowing how traditional rigs work, initially made Mario's chest joint the parent joint to every other joint in the rig. And only _after_ making several animations and exporting to Unity did I figure out that you're supposed to make the hip the parent joint. So I went back into Maya, the sweet, naive person I once was, thinking I could just make the hip joint the parent in the hierarchy. I was wrong, obviously. This created a cascade of failures throughout the model, with Mario's entire lower body stretched super far below everything else, forcing me to manually go through the timeline and manually edit each key frame to fix the mistake.
+
+:,^)
 
 # Dev Log 13: "Devlog cont'd cont'd cont'd"
 
