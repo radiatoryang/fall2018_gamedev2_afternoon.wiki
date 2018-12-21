@@ -65,6 +65,8 @@ Katamari Damacy: [Submission](https://0x90ml.itch.io/katamari-damacy-clone)
 
 Resident Evil: [Submission](https://innoart.itch.io/resident-evil-clone)
 
+Undercooked: [Submission](https://teague.itch.io/undercooked)
+
 
 
 
