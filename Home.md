@@ -63,6 +63,8 @@ Super Mayo 64: [Submission](https://alb886.itch.io/super-mario-64-recreation)
 
 Katamari Damacy: [Submission](https://0x90ml.itch.io/katamari-damacy-clone)
 
+Resident Evil: [Submission](https://innoart.itch.io/resident-evil-clone)
+
 
 
 
