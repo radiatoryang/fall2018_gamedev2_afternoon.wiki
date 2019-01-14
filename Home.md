@@ -1,5 +1,5 @@
 Class Slack: https://fall2018intermediate2.slack.com
-<!--
+
  - we will use this to communicate instead of e-mail
 - click the "signup" link at the bottom of the page, use your @nyu.edu email address
 - use your preferred first name / last name
@@ -8,7 +8,7 @@ Class Slack: https://fall2018intermediate2.slack.com
 - click the green "New Page" button in the upper-right
 - title your new wiki page with your name, e.g. "Devlog: Robert"
 - you are expected to update and maintain this devlog every week throughout this class
--->
+
  ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 - [tutorial slides (NYU login required)](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/)
  ### HOW TO USE GIT / GITHUB
@@ -22,7 +22,6 @@ HOMEWORK GOES BELOW HERE
 - Everyone is going to have to make at least 1 Maya model and code at least 1 system.
 - **You cannot use any asset ripped from the game.** You must paint every texture, model every object, record every song, etc.
 - **You obviously cannot clone the entire game.** Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
-<!--
 - Why are we doing this?
 	- take game design out of the equation, focus on game development
 	- art education involves copying / studying masterpieces
@@ -37,7 +36,6 @@ HOMEWORK GOES BELOW HERE
 	- Superhot (non-VR) (Steam)
 	- Overcooked (Steam) (2 player)
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
--->
 
 ## FINAL PROJECT DELIVERABLES, due Dec 20 at 11:59 PM EST
 
@@ -90,7 +88,7 @@ Undercooked: [Submission](https://teague.itch.io/undercooked)
 
 
 
-<!--
+
 ## WEEK 14 homework, due Dec 11
 
 ### playtest today on Dec 6; next/last playtest Dec 13
@@ -584,4 +582,3 @@ paste links to your WebGL player on itch.io below here!
 - Alex: https://alexandralu.itch.io/my-dorm-room
 - Sisa: https://sisa-chiang.itch.io/ny-subway
 - Christian https://haveacookie.itch.io/room2
--->
